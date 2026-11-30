@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Utilise des modèles d'IA pour le développement
+Fonction · Router Claude Code, Codex ou OpenCode vers d'autres fournisseurs.
+Avantages · Douze environnements pris en charge, terminal, IDE, téléphone ou navigateur.
+Gain · Utiliser ces assistants via des fournisseurs aux jetons gratuits.
 
 ## Métadonnées
 
@@ -23,8 +25,9 @@ Utilise des modèles d'IA pour le développement
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.coding domain.dev source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.ai.agents.coding domain.dev compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
 - Sujets : Intelligence artificielle > Agents IA > Agents de développement ; Développement logiciel
+- Compatibilités : Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

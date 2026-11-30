@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Désassembler, analyser et déboguer des binaires.
+Avantages · Fork de radare2, éditeur hexadécimal scriptable en ligne de commande.
+Gain · Mener une analyse forensique depuis un même outil.
 
 ## Identité
 

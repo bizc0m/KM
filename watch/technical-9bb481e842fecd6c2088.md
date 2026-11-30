@@ -10,7 +10,7 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
+Fonction · Vérifier statiquement les types d'un code Python.
 Avantages · Non établi par la source
 Gain · Non établi par la source
 
@@ -31,8 +31,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.dev compatibility.language.python source.noteplan source.github source.x lifecycle.active
-- Sujets : Développement logiciel
+- Identifiants : domain.dev.quality compatibility.language.python source.noteplan source.github source.x lifecycle.active
+- Sujets : Développement logiciel > Qualité du code
 - Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

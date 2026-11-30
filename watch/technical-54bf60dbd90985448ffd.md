@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Présenter quinze styles de motion design générés par code.
+Avantages · Chaque film fourni avec notes de style, prompt et source.
+Gain · Réutiliser un prompt pour reproduire un style d'animation.
 
 ## Identité
 

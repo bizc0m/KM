@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Bot de trading sur Solana et plateformes sociales.  
-Avantages · Stratégies prédéfinies : copy trading, arbitrage directionnel.  
-Gain · Lancer des tests en mode simulateur avant déploiement.
+Fonction · Décrire les stratégies prévues pour Hedgehog Markets sur Solana.
+Avantages · Copie de transactions et arbitrage directionnel, adaptateur pas encore branché.
+Gain · Non établi par la source
 
 ## Métadonnées
 

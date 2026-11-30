@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Intégration de jeux Phaser 3 dans Angular.  
-Avantages · Communication entre frameworks décentralisée.  
-Gain · Lancer des scènes de jeu via composants Angular.
+Fonction · Proposer un jeu d'aventure 2D sur grille.
+Avantages · Phaser 3 intégré dans Angular, logique de jeu découplée.
+Gain · Apprendre à intégrer Phaser dans une application Angular.
 
 ## Identité
 

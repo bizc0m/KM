@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exporte vidéos et images pour fonds d'écran animés.  
-Avantages · Intégre calendrier NotePlan pour planification.  
-Gain · Créer des fonds d'écran sans logiciel externe.
+Fonction · Créer des dégradés animés sur Mac et Windows.
+Avantages · Boucles parfaites, export MP4 H.264 ou WebM VP9 jusqu'en 4K.
+Gain · Produire un fond animé pour un site ou une présentation.
 
 ## Métadonnées
 

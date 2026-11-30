@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Agents pour automatiser des tâches via des principes 12-factor.  
-Avantages · Intégration avec des outils de DevOps et de CI/CD.  
-Gain · Déployer des agents sans configuration complexe.
+Fonction · Rassembler des agents appliquant les principes 12 factor agents.
+Avantages · Non établi par la source
+Gain · Non établi par la source
 
 ## Identité
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Recherche locale dans des documents markdown et notes.
-Avantages · Combinaison de BM25, vector search et reranking LLM.
-Gain · Exporter des résultats pour des agents sans interface.
+Fonction · Rechercher dans ses notes Markdown et documents localement.
+Avantages · BM25, recherche vectorielle et reclassement LLM via modèles GGUF.
+Gain · Retrouver une note en langage naturel sans service distant.
 
 ## Identité
 

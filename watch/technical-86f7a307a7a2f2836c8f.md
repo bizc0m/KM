@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Télécharger des polices Pan-CJK pour divers formats.
+Fonction · Fournir des polices OpenType pan-CJK.
+Avantages · Fichiers sources fournis, compilés avec les outils AFDKO.
+Gain · Choisir OTF, OTC ou police variable selon le déploiement.
 
 ## Identité
 

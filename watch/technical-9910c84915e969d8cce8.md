@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Créer des applications desktop multiplateformes.  
-Avantages · Utilise JavaScript, HTML et CSS.  
-Gain · Lancer des tâches sans configuration complexe.
+Fonction · Créer des applications de bureau multiplateformes en JavaScript.
+Avantages · Fondé sur Node.js et Chromium, interface en HTML et CSS.
+Gain · Réutiliser ses compétences web pour une application bureau.
 
 ## Identité
 
@@ -31,8 +31,8 @@ Gain · Lancer des tâches sans configuration complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified compatibility.interface.desktop compatibility.os.macos source.noteplan source.github source.x lifecycle.active
-- Sujets : À qualifier
+- Identifiants : domain.dev.desktop compatibility.interface.desktop compatibility.os.macos source.noteplan source.github source.x lifecycle.active
+- Sujets : Développement logiciel > Applications et interfaces de bureau
 - Compatibilités : Interfaces > Application de bureau ; Systèmes > macOS
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

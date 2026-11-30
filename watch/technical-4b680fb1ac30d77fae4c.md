@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Obtenir la position via Google Play Services sur Android.  
-Avantages · Gère les timeout de localisation sur Android.  
-Gain · Éviter les problèmes de précision GPS sans configuration complexe.
+Fonction · Obtenir la géolocalisation dans une app React Native.
+Avantages · Utilise FusedLocationProviderClient des services Google Play.
+Gain · Éviter l'expiration de localisation sur Android.
 
 ## Identité
 

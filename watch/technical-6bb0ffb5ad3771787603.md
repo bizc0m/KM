@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère les dépendances pour les outils utilisant node_modules.  
-Avantages · Installe rapidement avec peu de ressources.  
-Gain · Éviter de vérifier manuellement les mises à jour.
+Fonction · Installer les dépendances node_modules d'un projet.
+Avantages · Gestionnaire de paquets consommant moins de ressources que d'autres.
+Gain · Garder node_modules à jour sans y penser.
 
 ## Identité
 

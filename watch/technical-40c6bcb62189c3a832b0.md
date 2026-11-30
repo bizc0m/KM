@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Analyse de données cybernétiques avec modèle optimisé.  
-Avantages · Traitement efficace des informations complexes.  
-Gain · Éviter l'analyse manuelle des données critiques.
+Fonction · Fournir des quantifications GGUF d'un modèle Qwen orienté cybersécurité.
+Avantages · Matrice d'importance calibrée sur du trafic réel de codage agentique.
+Gain · Non établi par la source
 
 ## Métadonnées
 
@@ -25,8 +25,8 @@ Gain · Éviter l'analyse manuelle des données critiques.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.llm source.raindrop source.x lifecycle.active
-- Sujets : Intelligence artificielle > Modèles de langage
+- Identifiants : domain.ai.llm domain.ai.agents domain.dev.quality domain.security source.raindrop source.x lifecycle.active
+- Sujets : Intelligence artificielle > Modèles de langage ; Intelligence artificielle > Agents IA ; Développement logiciel > Qualité du code ; Cybersécurité
 - Provenance : Raindrop ; X / Twitter
 - État : Actif
 

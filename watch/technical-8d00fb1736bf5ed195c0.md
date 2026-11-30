@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Automate l'extraction et la transformation de données structurées.
-Avantages · Exécution isolée et réutilisable via des plans compilés.
-Gain · Intégrer directement des ressources applicatives dans les requêtes.
+Fonction · Automatiser des traitements de données par langage déclaratif embarqué.
+Avantages · Langage FQL, hôte choisissant fonctions et opérations autorisées.
+Gain · Intégrer un moteur d'automatisation contrôlé dans son application.
 
 ## Identité
 

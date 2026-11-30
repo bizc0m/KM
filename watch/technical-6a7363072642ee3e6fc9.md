@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Contrôle des appareils Android via un agent AI en temps réel
+Fonction · Transformer un téléphone Android en agent IA permanent.
+Avantages · Dialogue via Telegram ou Discord, modèle au choix.
+Gain · Programmer des actions et payer sur Solana dans des limites fixées.
 
 ## Métadonnées
 

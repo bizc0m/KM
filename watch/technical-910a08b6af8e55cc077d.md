@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Construire un moteur de recherche plein texte en Rust.
+Avantages · Bibliothèque inspirée de Lucene, pas un serveur prêt à l'emploi.
+Gain · Intégrer la recherche plein texte dans une application Rust.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified source.noteplan source.github source.x lifecycle.active
-- Sujets : À qualifier
+- Identifiants : domain.infrastructure source.noteplan source.github source.x lifecycle.active
+- Sujets : Infrastructure
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

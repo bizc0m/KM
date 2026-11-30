@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Donner à un agent MCP un accès web en direct.
+Avantages · Pages extraites en Markdown ou JSON, serveur distant ou auto-hébergé.
+Gain · Rechercher et extraire des pages par une seule connexion MCP.
 
 ## Identité
 

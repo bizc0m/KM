@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Convertir du texte brut en phonèmes IPA.
+Avantages · Dérivé de vPhon, normalisation via vinorm et underthesea.
+Gain · Préparer l'entrée d'un modèle TTS comme Tacotron2.
 
 ## Identité
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Lire des fichiers FBD, FBF et FBS.XML.  
-Avantages · Gestion des en-têtes et données encodées.  
-Gain · Analyser des images FLIM sans configuration complexe.
+Fonction · Lire les fichiers FLIMbox FBD, FBF et FBS.XML.
+Avantages · Bibliothèque Python pour données FLIM de microscopie confocale.
+Gain · Exploiter en Python des fichiers SimFCS ou VistaVision.
 
 ## Identité
 

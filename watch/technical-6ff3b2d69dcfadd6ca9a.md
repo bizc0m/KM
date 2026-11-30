@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Fitting de fonctions exponentielles et harmoniques.  
-Avantages · Algorithmes analytiques avec précision.  
-Gain · Analyser des images en domaine temporel sans prétraitement.
+Fonction · Ajuster des fonctions exponentielles et harmoniques par polynômes de Chebyshev.
+Avantages · Solutions analytiques publiées, bibliothèque Python sous licence BSD.
+Gain · Traiter des images de durée de vie en domaine fréquentiel.
 
 ## Identité
 

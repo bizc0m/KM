@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Construit un graphe de code pour les agents.  
-Avantages · Analyse structurelle et résolution inter-fichiers.  
-Gain · Éviter de synchroniser manuellement les changements.
+Fonction · Indexer le code en graphe de connaissances pour agents.
+Avantages · Synchronisation automatique, 100 % local, noyau Rust.
+Gain · Réduire jetons et appels d'outils des agents de code.
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Éviter de synchroniser manuellement les changements.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.memory capability.memory source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA > Mémoire des agents
-- Fonctions : Conserver le contexte
+- Identifiants : domain.ai.agents.memory domain.ai.agents.coding capability.memory capability.code.assist source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Mémoire des agents ; Intelligence artificielle > Agents IA > Agents de développement
+- Fonctions : Conserver le contexte ; Assister le développement
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

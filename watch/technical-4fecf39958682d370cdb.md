@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Affiche un contrôle segmenté pour iOS, Android et Web.  
-Avantages · Supporte les styles iOS 13 et personnalisations de design.  
-Gain · Éviter de coder des composants natifs pour les segments.
+Fonction · Afficher un contrôle segmenté dans une app React Native.
+Avantages · UISegmentedControl natif sur iOS, imitation JS sur Android et Web.
+Gain · Obtenir le style iOS 13 sur toutes les plateformes.
 
 ## Identité
 

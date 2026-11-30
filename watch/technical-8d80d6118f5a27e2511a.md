@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Analyser et segmenter des fichiers MP4 en JavaScript.
+Avantages · Analyse progressive, segmentation pour l'API Media Source Extensions.
+Gain · Extraire des échantillons média dans le navigateur ou Node.js.
 
 ## Identité
 

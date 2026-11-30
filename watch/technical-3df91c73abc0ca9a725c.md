@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Analyse des signaux luminescents et hyperspectraux.  
-Avantages · Conversion en coordonnées phasor et traitement des données.  
-Gain · Exporter des résultats vers des formats standards.
+Fonction · Analyser des images de durée de vie de luminescence et hyperspectrales.
+Avantages · Approche phasor, FLIM et HSI, lecture de nombreux formats de microscopie.
+Gain · Reproduire une analyse phasor en Python scientifique.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Exporter des résultats vers des formats standards.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.image source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.media.image compatibility.language.python source.noteplan source.github source.x lifecycle.active
 - Sujets : Audio, vidéo et création > Images et graphisme
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

@@ -12,40 +12,49 @@ Gain · Créer des animations sans erreur, sans configuration complexe.
 - [Motion Design Skill](../../watch/technical-17c9d333777b6545efcf.md) — Fonction · Enseigner aux agents IA les principes du motion design.
 Avantages · Timing, courbes d’accélération, chorégraphie ; tout système d’animation.
 Gain · Ajouter la skill à Claude Code, Cursor ou Codex.
-- [oxylabs/web-api-skills](../../watch/technical-ae44b7c5c77979957073.md)
+- [oxylabs/web-api-skills](../../watch/technical-ae44b7c5c77979957073.md) — Fonction · Apprendre à un agent de code l'API web Oxylabs.
+Avantages · Extension Claude Code avec serveur MCP hébergé, ou compétences seules.
+Gain · Rechercher et récupérer des pages web depuis Cursor ou Codex.
 - [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md) — Fonction · Installer les bonnes pratiques Remotion pour agents de code.
 Avantages · Compatible Claude Code, Codex, Cursor, Kimi Code et OpenCode.
 Gain · Ajouter les skills Remotion à un projet en une commande.
-- [skills](../../watch/technical-6ec106f9407cdfec724a.md)
+- [skills](../../watch/technical-6ec106f9407cdfec724a.md) — Fonction · Guider la conception d'interfaces et d'animations par compétences d'agent.
+Avantages · Issues de l'expérience de l'auteur chez Vercel et Linear.
+Gain · Trancher un choix d'animation ou de design.
 - [Agent Skills](../../watch/technical-48dbbdd8fd0d302995a7.md) — Définir un format ouvert pour partager les compétences des agents.
 - [Anthropic-Cybersecurity-Skills](../../watch/technical-a2235eb2a97eb8aaa5cb.md) — Fonction · Mappage des compétences en cybersécurité aux frameworks MITRE.
 Avantages · Alignement des compétences avec des modèles de menace standardisés.
 Gain · Adapter les agents IA à des scénarios de sécurité spécifiques.
-- [Anthropic/skills](../../watch/technical-4ebbe613827a1ffc3c29.md) — Fonction · Chargement dynamique de compétences pour tâches spécialisées.
-Avantages · Instructions, scripts et ressources prédéfinis.
-Gain · Exécuter des tâches répétitives avec précision.
+- [Anthropic/skills](../../watch/technical-4ebbe613827a1ffc3c29.md) — Fonction · Fournir des compétences Claude prêtes à l'emploi.
+Avantages · Dossiers d'instructions, scripts et ressources chargés dynamiquement.
+Gain · Répéter une tâche spécialisée de façon reproductible avec Claude.
 - [book-to-skill](../../watch/book-to-skill.md) — Fonction · Transformer un livre technique en skill d’agent.
 Avantages · Lecture via MCP, 24 à 51 fois moins de jetons.
 Gain · Consulter un livre dans Claude Code ou Codex sans le copier.
 - [book-to-skill](../../watch/technical-389040200a86ce208431.md) — Fonction · Convertir un livre en compétence pour usage concret.
 Avantages · Données précises sur le format et les tokens générés.
 Gain · Éviter de redéfinir les étapes de traitement du document.
-- [Claude SEO](../../watch/technical-2ac64d2afb7018ac9ff2.md) — Fonction · Audit SEO complet en 10 à 15 minutes.
-Avantages · 26 sous-compétences et 19 agents spécialisés.
-Gain · Lancer des tâches d'optimisation rapidement.
-- [skills_feed](../../watch/technical-57435869059c16d7e579.md) — Fonction · Recherche, installation, copie et partage de compétences AI.
-Avantages · Intégration avec des outils de codage comme Claude Code et Cursor.
-Gain · Accéder directement aux compétences via URL GitHub.
-- [Skills For Real Engineers](../../watch/technical-637c99109af31ed2fe7b.md) — Fonction · Installer et configurer des compétences pour agents.
-Avantages · Adaptation par projet, mise à jour automatique.
-Gain · Configurer le suivi des tickets, lancer les tâches rapidement.
+- [Claude SEO](../../watch/technical-2ac64d2afb7018ac9ff2.md) — Fonction · Auditer le référencement d'un site depuis Claude Code.
+Avantages · 26 sous-compétences, 19 sous-agents, schema, GEO et E-E-A-T couverts.
+Gain · Produire un rapport d'audit SEO en PDF ou Excel.
+- [skills_feed](../../watch/technical-57435869059c16d7e579.md) — Fonction · Recenser des compétences d'agents IA sélectionnées.
+Avantages · Recherche, installation, copie et partage via application web.
+Gain · Trouver une compétence compatible Claude Code, Cursor ou OpenClaw.
+- [NotFair Plugin](../../watch/technical-614a514ae65ec429804d.md) — Fonction · Fournir des compétences SEO, GEO et marketing aux agents IA.
+Avantages · Analyse GA4, pilotage des comptes WordPress et GoHighLevel connectés.
+Gain · Repérer les dépenses publicitaires gaspillées sur Google, Meta ou LinkedIn.
+- [Skills For Real Engineers](../../watch/technical-637c99109af31ed2fe7b.md) — Fonction · Partager des compétences d'agent pour l'ingénierie logicielle.
+Avantages · Petites, adaptables, composables et indépendantes du modèle.
+Gain · Garder le contrôle du processus de développement.
 - [muapi-skills](../../watch/technical-b8cbc6e661d7a948ed3d.md) — Fonction · Générer, éditer et afficher des médias professionnels via muapi-cli.
 Avantages · Accès à 100+ modèles AI et outils MCP pour agents.
 Gain · Lancer des workflows en un clic avec des recettes prêtes à exécuter.
 - [huashu-design](../../watch/technical-1a4e40e8e8763b4b6a1a.md) — Fonction · Produire un design livrable depuis une consigne à un agent.
 Avantages · Animations, prototypes d’app, présentations et infographies ; 92 styles.
 Gain · Installer la skill dans Claude Code, Cursor ou Codex.
-- [Awesome Agent Skills](../../watch/technical-42c5a49b8cf68812c97a.md) — Créez des compétences agent pour des outils comme Claude, Gemini, Cursor.
+- [Awesome Agent Skills](../../watch/technical-42c5a49b8cf68812c97a.md) — Fonction · Recenser plus de 1000 compétences d'agent officielles et communautaires.
+Avantages · Compatible Claude Code, Codex, Gemini CLI, Cursor, Windsurf.
+Gain · Trouver une compétence publiée par l'équipe de l'outil concerné.
 - [Anthropic Cybersecurity Skills](../../watch/technical-02d73009ec03d24b2e22.md) — Fonction · Donner des compétences de sécurité à un agent AI.
 Avantages · Mappage à 6 frameworks de sécurité.
 Gain · Exécuter des tâches de sécurité en quelques secondes.
@@ -55,9 +64,9 @@ Gain · Exécuter des tâches de cybersécurité en temps réel.
 - [last30days-skill](../../watch/technical-b88590c43555a909e1ff.md) — Fonction · Recherche d'informations via des sources sociales et techniques.
 Avantages · Synthèse basée sur l'engagement réel des utilisateurs.
 Gain · Comparer des outils ou comprendre des sujets en 30 secondes.
-- [awesome-seo-agent-skills](../../watch/technical-2eb5b1b4690cd51d126c.md) — Fonction · Analyse SEO, audits techniques, recherches de mots-clés.
-Avantages · Intégration avec des agents comme Claude Code et OpenClaw.
-Gain · Automatiser les tâches SEO sans configuration complexe.
+- [awesome-seo-agent-skills](../../watch/technical-2eb5b1b4690cd51d126c.md) — Fonction · Recenser des compétences d'agent dédiées au SEO.
+Avantages · Audits techniques, mots-clés, schema, GEO pour Claude Code, Codex, Cursor.
+Gain · Trouver une compétence SEO prête à charger dans son agent.
 - [awesome-seo-agent-skills](../../watch/technical-ff4abb9b63459f4d12ec.md) — Fonction · Agent Skills pour SEO, audits techniques, recherches de mots-clés.
 Avantages · Support multi-agents avec documentation des API.
 Gain · Déployer des tâches SEO sans configuration complexe.
@@ -76,18 +85,18 @@ Gain · Éviter des tests manuels, accélérer l'apprentissage des agents.
 - [Find Skills](../../watch/technical-81d6a7fc9d142fbd431c.md) — Fonction · Installer des compétences pour répondre aux demandes spécifiques.
 Avantages · Adaptation aux besoins via des compétences prédéfinies.
 Gain · Éviter de créer des scripts depuis zéro.
-- [Metis](../../watch/technical-a5ff978d18723ab2dc78.md) — Fonction · Agent de codage open source, exécutable en desktop, terminal ou comme Skill.
-Avantages · Architecture agent personnalisable par projet, workflow modifiable.
-Gain · Lancer des tâches sans Node.js, gérer des commits et fichiers modifiés.
-- [Modern Web Guidance](../../watch/technical-ae8fda4548bf05d5f5ed.md) — Fonction · Installer ou rechercher des guides pour coder avec les dernières APIs web.
-Avantages · Éviter les patterns obsolètes grâce à des conseils experts.
-Gain · Lancer des tâches sans polyfill grâce à des solutions natives.
-- [Outils et compétences pour la production vidéo automatisée et agente](../../watch/technical-88c715df4dbe74ef0c5a.md) — Fonction · Créer des vidéos MP4 à partir de textes avec des agents AI.
-Avantages · Génère des contenus vidéo sans intervention manuelle.
-Gain · Éviter la phase de montage pour lancer rapidement des vidéos.
-- [Pi](../../watch/technical-82645e8b1caf587e92d6.md) — Fonction · Personnaliser les workflows via extensions et modèles.
-Avantages · Configurations prédéfinies pour les compétences des agents.
-Gain · Éviter la répétition de tâches de configuration.
+- [Metis](../../watch/technical-a5ff978d18723ab2dc78.md) — Fonction · Coder avec un agent open source en bureau ou terminal.
+Avantages · Architecture d'agent propre à chaque projet, utilisable comme Skill.
+Gain · Installer l'agent sur macOS sans Node.js.
+- [Modern Web Guidance](../../watch/technical-ae8fda4548bf05d5f5ed.md) — Fonction · Guider les agents de code vers le web moderne.
+Avantages · Compatibilité navigateurs, portée par Chrome, Edge, Firefox et MDN.
+Gain · Éviter que l'agent produise des modèles hérités.
+- [Outils et compétences pour la production vidéo automatisée et agente](../../watch/technical-88c715df4dbe74ef0c5a.md) — Fonction · Lister des outils et compétences d'agent pour la production vidéo.
+Avantages · HyperFrames, FFmpeg et OpenMontage avec commandes d'installation.
+Gain · Installer les compétences vidéo d'un agent par npx skills.
+- [Pi](../../watch/technical-82645e8b1caf587e92d6.md) — Fonction · Piloter un agent de code personnalisable en terminal.
+Avantages · Compétences, fichiers AGENTS.md, invite système minimale.
+Gain · Revenir à un message antérieur et créer une branche de session.
 - [Agent Rules Books](../../watch/agent-rules-books.md) — Fonction · Fournir des règles d’agents tirées de livres de génie logiciel.
 Avantages · Versions mini, nano et complète selon le budget de contexte.
 Gain · Installer les règles dans Codex, Claude Code ou Cursor.

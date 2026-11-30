@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Facilite la planification et la révision du code avec un workflow structuré.
+Fonction · Encadrer les agents de codage par un flux en sept phases.
+Avantages · TDD rouge/vert imposé, sous-agents parallèles en worktrees git isolés.
+Gain · Obtenir des tests passants avant d'écrire le code.
 
 ## Métadonnées
 

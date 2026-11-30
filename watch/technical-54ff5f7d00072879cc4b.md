@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Installe des outils OSINT et de sécurité sur plusieurs systèmes.  
-Avantages · Intégration de sources comme GitHub et Raindrop.  
-Gain · Éviter la configuration manuelle des outils OSINT.
+Fonction · Installer plus de 750 outils de renseignement en sources ouvertes.
+Avantages · Installateurs en une commande pour Kali, Debian, Ubuntu et Termux.
+Gain · Non établi par la source
 
 ## Métadonnées
 

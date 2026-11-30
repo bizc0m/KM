@@ -10,7 +10,9 @@
 
 ## Intérêts
 
-Analyser un texte en une passe pour identifier des décisions typées.
+Fonction · Prendre des décisions typées sur un texte en une passe.
+Avantages · Modèle non autorégressif, plus de 100 langues, probabilités calibrées.
+Gain · Classer, noter ou trancher oui/non localement pour un agent.
 
 ## Métadonnées
 
@@ -25,8 +27,8 @@ Analyser un texte en une passe pour identifier des décisions typées.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified risk.offensive source.raindrop source.github
-- Sujets : À qualifier
+- Identifiants : domain.ai.agents risk.offensive source.raindrop source.github
+- Sujets : Intelligence artificielle > Agents IA
 - Risques : Usage offensif explicite
 - Provenance : Raindrop ; GitHub
 

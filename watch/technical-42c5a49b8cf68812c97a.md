@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Créez des compétences agent pour des outils comme Claude, Gemini, Cursor.
+Fonction · Recenser plus de 1000 compétences d'agent officielles et communautaires.
+Avantages · Compatible Claude Code, Codex, Gemini CLI, Cursor, Windsurf.
+Gain · Trouver une compétence publiée par l'équipe de l'outil concerné.
 
 ## Identité
 
@@ -29,9 +31,10 @@ Créez des compétences agent pour des outils comme Claude, Gemini, Cursor.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.skills domain.ai.llm capability.skills source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA > Compétences des agents ; Intelligence artificielle > Modèles de langage
+- Identifiants : domain.ai.agents.skills domain.ai.llm domain.ai.agents.coding capability.skills compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Compétences des agents ; Intelligence artificielle > Modèles de langage ; Intelligence artificielle > Agents IA > Agents de développement
 - Fonctions : Étendre les compétences d’un agent
+- Compatibilités : Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

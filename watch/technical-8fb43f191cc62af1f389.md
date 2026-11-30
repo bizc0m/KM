@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère et diffuse des médias via un serveur.  
-Avantages · Support multiplateforme et licence libre.  
-Gain · Éviter les frais d'abonnement et contrôler les données.
+Fonction · Héberger et diffuser sa médiathèque personnelle.
+Avantages · Alternative libre à Emby et Plex, sans licence premium.
+Gain · Diffuser ses médias vers plusieurs appareils depuis son serveur.
 
 ## Identité
 

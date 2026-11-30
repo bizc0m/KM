@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Générer des logos et identités visuelles à partir de textes ou d'esquisses.  
-Avantages · Intégration Stripe, gestion des crédits et historique des créations.  
-Gain · Lancer des générations en quelques secondes sans configuration complexe.
+Fonction · Générer des logos et identités de marque par IA.
+Avantages · SaaS Next.js avec Prisma, PostgreSQL, NextAuth et Stripe.
+Gain · Créer un logo depuis un texte ou un croquis.
 
 ## Identité
 
@@ -31,8 +31,8 @@ Gain · Lancer des générations en quelques secondes sans configuration complex
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai domain.media.image capability.generate.image source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle ; Audio, vidéo et création > Images et graphisme
+- Identifiants : domain.ai domain.media.image domain.infrastructure.database capability.generate.image source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle ; Audio, vidéo et création > Images et graphisme ; Infrastructure > Bases de données
 - Fonctions : Générer des contenus > Générer une image
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

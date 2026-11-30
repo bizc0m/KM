@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Rechercher et écouter de la musique gratuite en flux.
+Avantages · Sans publicité ni pistage, Windows, macOS et Linux.
+Gain · Créer des listes de lecture avec paroles synchronisées.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.unclassified compatibility.os.windows compatibility.os.macos source.noteplan source.github source.x lifecycle.active
 - Sujets : À qualifier
+- Compatibilités : Systèmes > Windows ; Systèmes > macOS
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

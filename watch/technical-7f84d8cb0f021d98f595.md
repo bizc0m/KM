@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Permet d'éditer des vidéos sur plusieurs plateformes.
+Fonction · Monter des vidéos sur web, bureau et mobile.
+Avantages · Réécriture en cours avec cœur Rust, extensions et serveur MCP.
+Gain · Non établi par la source
 
 ## Métadonnées
 
@@ -25,9 +27,9 @@ Permet d'éditer des vidéos sur plusieurs plateformes.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.video domain.media.image compatibility.interface.desktop source.noteplan source.x source.github lifecycle.active
-- Sujets : Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Images et graphisme
-- Compatibilités : Interfaces > Application de bureau
+- Identifiants : domain.media.video domain.media.image domain.infrastructure domain.ai.agents.integration compatibility.interface.desktop compatibility.protocol.mcp source.noteplan source.x source.github lifecycle.active
+- Sujets : Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Images et graphisme ; Infrastructure ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents
+- Compatibilités : Interfaces > Application de bureau ; Protocoles > MCP
 - Provenance : NotePlan Calendar ; X / Twitter ; GitHub
 - État : Actif
 

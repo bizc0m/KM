@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Transcription avec timestamps et confiance par mot.  
-Avantages · Estimation précise des segments sans détection de VAD.  
-Gain · Éviter les hallucinations avec détection VAD intégrée.
+Fonction · Transcrire la parole avec horodatage par mot.
+Avantages · Fondé sur Whisper, multilingue, score de confiance par mot.
+Gain · Aligner sous-titres ou texte mot à mot sur l'audio.
 
 ## Identité
 

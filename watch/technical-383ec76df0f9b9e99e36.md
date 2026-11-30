@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Génère des propositions de forme 3D pour segmenter des objets dans un nuage de points.
+Fonction · Segmenter des instances 3D dans des nuages de points.
+Avantages · Propositions de formes génératives intégrées au cadre R-PointNet.
+Gain · Réutiliser code et modèle préentraîné évalués sur ScanNet.
 
 ## Identité
 

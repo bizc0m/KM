@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère les mises à jour des templates Obsidian.
-Avantages · Distingue fichiers modifiés et non modifiés.
-Gain · Éviter de perdre les modifications lors des mises à jour.
+Fonction · Gérer les modèles de coffres Obsidian comme des paquets.
+Avantages · Sépare modèles et valeurs saisies par l'utilisateur.
+Gain · Mettre à jour un coffre sans perdre ses modifications.
 
 ## Identité
 

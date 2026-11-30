@@ -10,9 +10,9 @@
 
 ## Intérêts
 
-Fonction · Serveur de connaissance hors ligne avec outils AI et bibliothèques.  
-Avantages · Contenu médical, encyclopédique et éducatif préinstallé.  
-Gain · Accéder aux ressources sans connexion, gérer des modèles LLM localement.
+Fonction · Héberger un serveur de connaissances et de formation hors ligne.
+Avantages · Wikipedia, livres, cours, cartes et IA locale optionnelle.
+Gain · Consulter ces ressources sans connexion internet sur son matériel.
 
 ## Métadonnées
 

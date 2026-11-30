@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Export PDF, PNG et PowerPoint avec modèles prédéfinis.  
-Avantages · Templates de documents et de présentations multilingues.  
-Gain · Créer des visuels professionnels sans paramétrage complexe.
+Fonction · Exporter des documents PDF, PNG ou PowerPoint depuis un agent IA.
+Avantages · Règles de mise en page et neuf modèles de documents intégrés.
+Gain · Obtenir un PowerPoint modifiable sans mise en page manuelle.
 
 ## Identité
 

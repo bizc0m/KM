@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Analyse utilisateurs Snapchat, extraction contenus.  
-Avantages · Téléchargement stories, bitmojis, lenses.  
-Gain · Générer heatmap, filtrer données via options.
+Fonction · Collecter des informations sur des utilisateurs Snapchat.
+Avantages · Liste et télécharge stories, spotlights et lenses publiés.
+Gain · Générer une carte de chaleur des dates de publication.
 
 ## Identité
 

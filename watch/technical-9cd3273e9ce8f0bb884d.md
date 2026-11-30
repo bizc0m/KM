@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Afficher des notes toujours au premier plan sur Mac.
+Avantages · Visibles en plein écran, liées aux applications, synchro iCloud.
+Gain · Masquer ses notes privées lors d'un partage d'écran.
 
 ## Métadonnées
 

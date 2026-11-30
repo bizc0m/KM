@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Contrôler l'ordre d'événements multiples dans une vidéo générée.
+Avantages · Routage des prompts au moment de l'inférence, appliqué à WAN2.2.
+Gain · Fixer quand un concept apparaît et combien de temps il dure.
 
 ## Identité
 

@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Permet d'afficher du texte multilingue dans World of Warcraft
+Fonction · Remplacer les polices de World of Warcraft et WoW Classic.
+Avantages · Toutes langues du client, dérivée de Noto Sans.
+Gain · Choisir parmi quatre graisses et cinq variantes régionales.
 
 ## Identité
 

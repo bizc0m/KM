@@ -6,10 +6,12 @@ Gain · Exécuter des recherches parallèles avec coordination d'agents.
 - [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md) — Fonction · Recherche automatisée avec LLM pour rapports cités.
 Avantages · Filtrage contextuel Jev plus pertinent.
 Gain · Générer images inline avec Gemini pour visuels.
-- [geo-seo-claude](../../watch/technical-a3b183624a359158d2f2.md) — Fonction · Audit et optimisation SEO pour moteurs AI et moteurs traditionnels.
-Avantages · Analyse de citabilité, balayage de crawlers AI, détection de mentions de marque.
-Gain · Générer rapports PDF, optimiser pour plateformes spécifiques en 60 secondes.
-- [maigret](../../watch/technical-6d84c860baa5311d1e0f.md) — Recherche d'informations sur un utilisateur via des sites web.
+- [geo-seo-claude](../../watch/technical-a3b183624a359158d2f2.md) — Fonction · Optimiser un site pour les moteurs de recherche IA.
+Avantages · Cible ChatGPT, Claude, Perplexity et Google AI Overviews.
+Gain · Conserver les bases SEO tout en visant la recherche IA.
+- [maigret](../../watch/technical-6d84c860baa5311d1e0f.md) — Fonction · Constituer un dossier sur une personne depuis son pseudonyme.
+Avantages · Vérification de comptes sur de très nombreux sites, sans clé API.
+Gain · Rassembler les informations publiques de profils en une recherche.
 - [OpenOSINT](../../watch/technical-0be614d8a1eb180e4b8a.md) — Fonction · Orchestre des recherches OSINT avec modèle LLM.
 Avantages · Génère rapport structuré à partir de sources ouvertes.
 Gain · Éviter de compiler manuellement des informations.

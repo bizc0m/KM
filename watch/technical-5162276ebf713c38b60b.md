@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Suivi des marchés, analyse des actions, alertes de prix.  
-Avantages · Données en temps réel avec TradingView et Finnhub.  
-Gain · Configurer un serveur, lancer des alertes par email.
+Fonction · Suivre les cours des marchés en temps réel.
+Avantages · Alertes personnalisées et fiches entreprises, auto-hébergeable.
+Gain · Surveiller ses valeurs sans plateforme payante.
 
 ## Métadonnées
 

@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Contrôle des modèles de diffusion via des conditions externes.
-Avantages · Préservation du modèle original grâce aux poids verrouillés.
-Gain · Utiliser des petits jeux de données sans altérer le modèle de base.
+Fonction · Contrôler des modèles de diffusion par conditions supplémentaires.
+Avantages · Copie verrouillée et copie entraînable des poids du réseau.
+Gain · Apprendre une condition avec un petit jeu de données.
 
 ## Identité
 

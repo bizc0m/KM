@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Vérifie les types en Rust, serveur de langage.  
-Avantages · 10x plus rapide que mypy et Pyright.  
-Gain · Éviter de recompiler sans cache, analyses incrémentales.
+Fonction · Vérifier les types Python et servir de serveur de langage.
+Avantages · Écrit en Rust par Astral, niveaux de règles configurables.
+Gain · Typer progressivement un code partiellement annoté.
 
 ## Identité
 

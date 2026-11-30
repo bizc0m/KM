@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Génère des modèles 3D à partir d'images ou de textes.
+Fonction · Générer des modèles 3D depuis un texte ou une image.
+Avantages · Sorties en champs de radiance, gaussiennes 3D ou maillages.
+Gain · Obtenir un actif 3D exploitable dans plusieurs formats.
 
 ## Identité
 

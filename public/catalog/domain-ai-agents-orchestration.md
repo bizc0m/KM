@@ -6,20 +6,24 @@ Gain · Lancer des tâches sans modifier les scripts existants.
 - [deep_research_from_scratch](../../watch/technical-c6da3fadca4d3b47a86c.md) — Fonction · Créer un système de recherche approfondie avec agent.
 Avantages · Intégration de serveurs MCP et outils de recherche externes.
 Gain · Exécuter des recherches parallèles avec coordination d'agents.
-- [oxylabs/web-api-skills](../../watch/technical-ae44b7c5c77979957073.md)
-- [Awesome Codex CLI](../../watch/technical-8e516fbfe344018b3245.md) — Fonction · Génère du code, refactore, débogue via terminal.
-Avantages · Intégre sandbox, orchestration multi-agents, MCP.
-Gain · Lancer des tâches sans interface graphique.
-- [Raven](../../watch/technical-991d8b9d9433d93423eb.md) — Orchestre des agents pour exécuter des tâches complexes
+- [oxylabs/web-api-skills](../../watch/technical-ae44b7c5c77979957073.md) — Fonction · Apprendre à un agent de code l'API web Oxylabs.
+Avantages · Extension Claude Code avec serveur MCP hébergé, ou compétences seules.
+Gain · Rechercher et récupérer des pages web depuis Cursor ou Codex.
+- [Open AI Design Agent](../../watch/technical-34d5505e0a9890ad64f6.md) — Fonction · Produire affiches, kits de marque et publicités via un agent IA.
+Avantages · Orchestration de plus de 200 modèles d'image et vidéo, licence MIT.
+Gain · Assembler une campagne créative complète en auto-hébergement.
+- [Raven](../../watch/technical-991d8b9d9433d93423eb.md) — Fonction · Orchestrer plusieurs agents spécialisés par graphes de tâches.
+Avantages · Vue de trajectoire multi-agents en cascade sur une chronologie.
+Gain · Réunir agents intégrés et tiers sous un agent hôte.
 - [Génération automatique de micro-dramas vidéo](../../watch/technical-041ee9bffa76ace2d6ef.md) — Fonction · Génère des micro-dramas vidéo à partir d'idées ou de scripts.
 Avantages · Intégration de MuAPI pour image et vidéo.
 Gain · Éviter la fragmentation des outils et créer des scènes cohérentes.
 - [awesome-seo-agent-skills](../../watch/technical-ff4abb9b63459f4d12ec.md) — Fonction · Agent Skills pour SEO, audits techniques, recherches de mots-clés.
 Avantages · Support multi-agents avec documentation des API.
 Gain · Déployer des tâches SEO sans configuration complexe.
-- [Open Multi-Agent (OMA)](../../watch/technical-b1a37537c70048612638.md) — Fonction · Exécute des agents avec approbation et journalisation.
-Avantages · Contrôle des modèles et des fournisseurs locaux ou distants.
-Gain · Lancer des tâches sans clé API ni appel de modèle.
+- [Open Multi-Agent (OMA)](../../watch/technical-b1a37537c70048612638.md) — Fonction · Coordonner des agents avec validation humaine.
+Avantages · Environnement TypeScript auto-hébergé, sans télémétrie, modèles locaux possibles.
+Gain · Inspecter les exécutions d'agents hors ligne.
 - [Ruflo](../../watch/technical-1b635fdf72be259a562c.md) — Fonction · Coordonner un essaim d’agents autour de Claude Code.
 Avantages · Plus de 100 agents spécialisés, mémoire persistante avec RAG.
 Gain · Ajouter l’orchestration sans changer l’usage de Claude Code.

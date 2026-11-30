@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécuter des tâches de codage via terminal, éditeur, chat ou application.  
-Avantages · Intégration avec VS Code, Zed, JetBrains, Telegram, WeChat.  
-Gain · Lancer des tâches sans configuration, utiliser des modèles Qwen locaux ou distants.
+Fonction · Coder avec un agent IA en terminal, éditeur ou navigateur.
+Avantages · Agent open source disponible aussi sur bureau et messagerie.
+Gain · Non établi par la source
 
 ## Identité
 

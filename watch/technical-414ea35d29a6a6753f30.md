@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécute un modèle de 2,78万亿 paramètres sur CPU.
-Avantages · Charge le modèle en 8,24 GB sans GPU.
-Gain · Génère du texte en 26 secondes avec 8 GB de RAM.
+Fonction · Exécuter l'inférence Kimi K3 sur un seul processeur.
+Avantages · C99 portable, ni BLAS, ni cadriciel, ni GPU.
+Gain · Faire tourner ce modèle géant avec 8 Go de RAM.
 
 ## Identité
 

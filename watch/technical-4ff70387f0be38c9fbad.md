@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Crée une vidéo expliquée en style Vox avec collage papier.
+Fonction · Produire une vidéo explicative style Vox à partir d'un sujet.
+Avantages · Script, images clés collage, animation, voix off, musique et sous-titres.
+Gain · Éviter d'enchaîner des outils séparés pour chaque étape.
 
 ## Métadonnées
 
@@ -25,8 +27,8 @@ Crée une vidéo expliquée en style Vox avec collage papier.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai domain.media.video domain.media.image capability.generate.video capability.generate.image source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle ; Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Images et graphisme
+- Identifiants : domain.ai domain.media.video domain.media.image domain.media.audio capability.generate.video capability.generate.image source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle ; Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Images et graphisme ; Audio, vidéo et création > Audio
 - Fonctions : Générer des contenus > Générer une vidéo ; Générer des contenus > Générer une image
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

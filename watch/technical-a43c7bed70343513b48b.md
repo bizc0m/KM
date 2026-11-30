@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Contrôle audio et apps via le Car Thing.
-Avantages · Gestion des boutons et paramètres via interface.
-Gain · Lancer des tâches sans config complexe.
+Fonction · Remplacer le système du Spotify Car Thing.
+Avantages · Applications communautaires chargeables sur l'appareil.
+Gain · Réutiliser un Car Thing comme assistant de bureau.
 
 ## Identité
 

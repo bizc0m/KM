@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Orchestre des agents pour exécuter des tâches complexes
+Fonction · Orchestrer plusieurs agents spécialisés par graphes de tâches.
+Avantages · Vue de trajectoire multi-agents en cascade sur une chronologie.
+Gain · Réunir agents intégrés et tiers sous un agent hôte.
 
 ## Identité
 

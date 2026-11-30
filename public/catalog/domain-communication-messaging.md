@@ -6,11 +6,15 @@ Gain · Changer de modèle sans reconfigurer l’assistant.
 - [Pixal3D](../../watch/technical-1158f7d0b091e0866c17.md) — Fonction · Générer un objet 3D à partir d’une seule image.
 Avantages · Projection inverse des pixels en 3D ; publié à SIGGRAPH 2026.
 Gain · Non établi par la source
-- [T3Bench](../../watch/technical-763a276cbab62cfc7a39.md) — Comparer les performances des modèles de génération 3D.
-- [TRELLIS.2](../../watch/technical-8a1d416625950ae0abb8.md) — Convertit des maillages texturés en voxel O-Voxel en quelques secondes.
-- [Open Claude Tag](../../watch/technical-79b08dab72dcf263294d.md) — Fonction · Agent IA auto-configure pour Slack par canal.
-Avantages · Mémoire curatée et création automatique de compétences.
-Gain · Éviter les logs bruyants, lancer des tâches en contexte.
+- [T3Bench](../../watch/technical-763a276cbab62cfc7a39.md) — Fonction · Évaluer la génération 3D à partir de texte.
+Avantages · 300 prompts sur trois niveaux, métriques qualité et alignement automatiques.
+Gain · Comparer des méthodes texte vers 3D sur une base commune.
+- [TRELLIS.2](../../watch/technical-8a1d416625950ae0abb8.md) — Fonction · Générer des actifs 3D haute fidélité depuis une image.
+Avantages · Modèle 4B fondé sur la structure voxel creuse O-Voxel.
+Gain · Obtenir des objets texturés avec matériaux PBR complets.
+- [Open Claude Tag](../../watch/technical-79b08dab72dcf263294d.md) — Fonction · Ajouter un coéquipier IA auto-hébergé dans Slack.
+Avantages · Un agent partagé par canal, mémoire persistante, LLM au choix.
+Gain · Remplacer Claude Tag sans dépendre d'Anthropic.
 - [TweetClaw](../../watch/technical-1916507fd0ec17c5d818.md) — Fonction · Rechercher, exporter et publier sur X depuis OpenClaw.
 Avantages · Chaque écriture attend une approbation ; données via Xquik.
 Gain · Exporter les abonnés d’un compte X depuis l’assistant.

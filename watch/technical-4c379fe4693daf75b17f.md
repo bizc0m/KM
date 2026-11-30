@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Rédige des textes précis pour des tâches de bureau.  
-Avantages · Améliore la productivité quotidienne.  
-Gain · Éviter de rédiger manuellement des textes utiles.
+Fonction · Accéder au modèle MiniMax M2.5 via OpenRouter.
+Avantages · Génère et manipule fichiers Word, Excel et PowerPoint.
+Gain · Confier codage et travail bureautique à un même modèle.
 
 ## Métadonnées
 
@@ -25,8 +25,8 @@ Gain · Éviter de rédiger manuellement des textes utiles.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified source.raindrop lifecycle.active
-- Sujets : À qualifier
+- Identifiants : domain.dev.quality source.raindrop lifecycle.active
+- Sujets : Développement logiciel > Qualité du code
 - Provenance : Raindrop
 - État : Actif
 

@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Extrait des données depuis des pages web statiques ou dynamiques
+Fonction · Extraire des données web en Python.
+Avantages · Requêtes HTTP, navigateurs furtifs, rotation de proxys, serveur MCP.
+Gain · Reprendre une exploration interrompue grâce aux sessions réutilisables.
 
 ## Identité
 
@@ -29,10 +31,10 @@ Extrait des données depuis des pages web statiques ou dynamiques
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.data.web capability.scraping compatibility.language.python source.noteplan source.github source.x lifecycle.active
-- Sujets : Données et connaissances > Collecte web
+- Identifiants : domain.data.web domain.infrastructure domain.ai.agents.integration capability.scraping compatibility.language.python compatibility.protocol.mcp source.noteplan source.github source.x lifecycle.active
+- Sujets : Données et connaissances > Collecte web ; Infrastructure ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents
 - Fonctions : Extraire des données web
-- Compatibilités : Langages > Python
+- Compatibilités : Langages > Python ; Protocoles > MCP
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

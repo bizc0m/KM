@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Analyse des données stéréoscopiques avec des modèles préentraînés.
+Fonction · Estimer profondeurs et normales de surface en stéréo multivue.
+Avantages · Solveur itératif fondé sur la confiance, article ICCV 2021.
+Gain · Reproduire les résultats avec le modèle préentraîné fourni.
 
 ## Identité
 

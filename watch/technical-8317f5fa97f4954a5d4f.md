@@ -10,8 +10,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Animer une image humaine en préservant la première image.
+Avantages · Cadre fondé sur la génération image vers vidéo.
 Gain · Non établi par la source
 
 ## Identité

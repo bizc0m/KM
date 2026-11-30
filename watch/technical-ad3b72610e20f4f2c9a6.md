@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Génère et édite des vidéos AI avec Seedance 2.0 et Mini.  
-Avantages · Interface responsive et gestion des crédits intégrée.  
-Gain · Lancer des tâches de génération sans configuration complexe.
+Fonction · Générer et gérer des vidéos IA avec Seedance 2.0.
+Avantages · Modèle SaaS Next.js autonome et open source, accès via MuAPI.
+Gain · Non établi par la source
 
 ## Identité
 

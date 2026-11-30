@@ -10,8 +10,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Transformer des contenus web en flux RSS.
+Avantages · S'associe au lecteur Folo pour la découverte de flux.
 Gain · Non établi par la source
 
 ## Identité

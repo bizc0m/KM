@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Chargement dynamique de compétences pour tâches spécialisées.  
-Avantages · Instructions, scripts et ressources prédéfinis.  
-Gain · Exécuter des tâches répétitives avec précision.
+Fonction · Fournir des compétences Claude prêtes à l'emploi.
+Avantages · Dossiers d'instructions, scripts et ressources chargés dynamiquement.
+Gain · Répéter une tâche spécialisée de façon reproductible avec Claude.
 
 ## Métadonnées
 
@@ -383,6 +383,4 @@ Source : https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-
 
 ### Protocole de contexte du modèle (MCP)
 
-Protocole ouvert permettant aux applications IA de se connecter à des systèmes externes.
-
-- Permet au
+Protocole ouvert permettant aux applications IA de se connecter à des système

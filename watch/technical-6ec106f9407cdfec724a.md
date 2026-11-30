@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Guider la conception d'interfaces et d'animations par compétences d'agent.
+Avantages · Issues de l'expérience de l'auteur chez Vercel et Linear.
+Gain · Trancher un choix d'animation ou de design.
 
 ## Identité
 

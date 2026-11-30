@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Permet d'acquérir des images avec une caméra Lumenera via Python.
+Fonction · Piloter les caméras USB Lumenera depuis Python.
+Avantages · Interface ctypes bas niveau et objet haut niveau avec numpy.
+Gain · Non établi par la source
 
 ## Identité
 

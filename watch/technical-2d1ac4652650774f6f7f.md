@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Le bot gère les ordres et ajuste les prix.
+Fonction · Surveiller et réajuster ses ordres ouverts sur Polymarket.
+Avantages · Garde, annule ou replace selon carnet d'ordres et demi-largeur incitative.
+Gain · Maintenir ses ordres manuels éligibles aux récompenses de liquidité.
 
 ## Métadonnées
 

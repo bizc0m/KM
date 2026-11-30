@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Lire des fichiers d'images Leica (LIF, LOF, XLIF, etc.).  
-Avantages · Support des formats XML et TIFF avec décodage avancé.  
-Gain · Analyser et visualiser des données de microscopie sans conversion.
+Fonction · Lire images et métadonnées des fichiers Leica LIF et dérivés.
+Avantages · Formats LOF, XLIF, XLEF et LIFEXT produits par LAS X.
+Gain · Exploiter en Python des expériences de microscopie Leica.
 
 ## Identité
 
@@ -31,8 +31,8 @@ Gain · Analyser et visualiser des données de microscopie sans conversion.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.image domain.dev.quality compatibility.language.python source.noteplan source.github source.x lifecycle.active
-- Sujets : Audio, vidéo et création > Images et graphisme ; Développement logiciel > Qualité du code
+- Identifiants : domain.media.image compatibility.language.python source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Images et graphisme
 - Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

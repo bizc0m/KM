@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère les fichiers en dehors du système de fichiers local.
-Avantages · Intègre plusieurs backends de stockage.
-Gain · Configurer un stockage externe sans modifier le code.
+Fonction · Brancher divers stockages de fichiers à Django.
+Avantages · Plusieurs moteurs de stockage réunis dans une seule bibliothèque.
+Gain · Non établi par la source
 
 ## Identité
 

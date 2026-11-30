@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Lancer plusieurs instances d'une app Mac.
+Avantages · Raccourcis natifs indépendants, icône Dock et conteneur de données optionnel.
+Gain · Séparer les configurations d'une même app sans scripts.
 
 ## Métadonnées
 

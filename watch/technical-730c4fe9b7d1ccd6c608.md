@@ -10,8 +10,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Utiliser OpenJTalk depuis Python.
+Avantages · Traitement du texte OpenJTalk et synthèse vocale HTSEngine.
 Gain · Non établi par la source
 
 ## Identité

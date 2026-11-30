@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Génère des images via des modèles de diffusion basés sur des transformateurs.
-Avantages · Performances élevées sur des benchmarks ImageNet avec FID réduit.
-Gain · Éviter la configuration complexe pour des modèles pré-entraînés.
+Fonction · Entraîner des modèles de diffusion latente à base de transformeurs.
+Avantages · Transformeur sur patchs latents au lieu du U-Net.
+Gain · Réutiliser poids préentraînés et code d'échantillonnage PyTorch.
 
 ## Identité
 

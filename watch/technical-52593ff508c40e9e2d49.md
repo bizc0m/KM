@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Lire des vidéos YouTube via CLI.  
-Avantages · Support audio seul et vidéos courtes.  
-Gain · Exécuter des requêtes sans navigateur.
+Fonction · Regarder YouTube via mov-cli.
+Avantages · Extracteur yt-dlp ou pytube selon le lecteur utilisé.
+Gain · Lire des vidéos YouTube depuis le terminal.
 
 ## Identité
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Installer et configurer des compétences pour agents.  
-Avantages · Adaptation par projet, mise à jour automatique.  
-Gain · Configurer le suivi des tickets, lancer les tâches rapidement.
+Fonction · Partager des compétences d'agent pour l'ingénierie logicielle.
+Avantages · Petites, adaptables, composables et indépendantes du modèle.
+Gain · Garder le contrôle du processus de développement.
 
 ## Identité
 
@@ -31,8 +31,8 @@ Gain · Configurer le suivi des tickets, lancer les tâches rapidement.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.skills capability.skills source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA > Compétences des agents
+- Identifiants : domain.ai.agents.skills domain.dev capability.skills source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Compétences des agents ; Développement logiciel
 - Fonctions : Étendre les compétences d’un agent
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

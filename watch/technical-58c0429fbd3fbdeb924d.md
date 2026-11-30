@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Extraire des données et automatiser des tâches web.
-Avantages · Gère HTTP, Puppeteer, Playwright et proxy.
-Gain · Lancer des crawlers sans config complexe.
+Fonction · Explorer et extraire des données de sites web en Node.js.
+Avantages · Puppeteer, Playwright, Cheerio, JSDOM ou HTTP brut, rotation de proxys.
+Gain · Télécharger HTML, PDF et images pour alimenter un LLM.
 
 ## Identité
 
@@ -31,9 +31,10 @@ Gain · Lancer des crawlers sans config complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai domain.dev.runtime domain.data.web domain.dev.browser capability.scraping capability.automation.browser source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle ; Développement logiciel > Environnements d’exécution ; Données et connaissances > Collecte web ; Développement logiciel > Outils de navigateur
+- Identifiants : domain.dev.runtime domain.data.web domain.dev.browser domain.ai.llm domain.media.image capability.scraping capability.automation.browser compatibility.format.pdf source.noteplan source.github source.x lifecycle.active
+- Sujets : Développement logiciel > Environnements d’exécution ; Données et connaissances > Collecte web ; Développement logiciel > Outils de navigateur ; Intelligence artificielle > Modèles de langage ; Audio, vidéo et création > Images et graphisme
 - Fonctions : Extraire des données web ; Automatiser des actions > Automatiser le navigateur
+- Compatibilités : Formats > PDF
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

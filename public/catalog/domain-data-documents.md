@@ -1,15 +1,17 @@
 # Documents
 
-- [mcp-retrieval](../../watch/technical-91de4f59eb790e03de9e.md)
+- [mcp-retrieval](../../watch/technical-91de4f59eb790e03de9e.md) — Fonction · Donner à un LLM recherche web, images et extraction de pages.
+Avantages · Serveur MCP écrit en Go, sans clé API.
+Gain · Brancher la recherche web sur Claude Desktop.
 - [huashu-md-html](../../watch/technical-02e627709adedd541e23.md) — Fonction · Convertir tout fichier en Markdown, puis en HTML ou DOCX.
 Avantages · Basé sur markitdown, Pandoc et trafilatura ; quatre thèmes HTML.
 Gain · Produire un DOCX éditorial depuis du Markdown en une commande.
 - [markdown-to-image](../../watch/technical-10eda570000d9c7eeda1.md) — Fonction · Convertir Markdown en images pour réseaux sociaux.
 Avantages · Templates prédéfinis et personnalisation des thèmes.
 Gain · Générer des images en un clic sans outil externe.
-- [Stirling PDF](../../watch/technical-6b15eaf11d9b70cfb83f.md) — Fonction · Editer, signer, rediger, convertir PDF localement ou en ligne.
-Avantages · Outils de traitement PDF sans dépendance externe.
-Gain · Automatiser workflows sans coder via interface graphique.
+- [Stirling PDF](../../watch/technical-6b15eaf11d9b70cfb83f.md) — Fonction · Éditer, signer, caviarder et convertir des PDF.
+Avantages · Application bureau, navigateur ou serveur auto-hébergé avec API privée.
+Gain · Traiter des PDF sans les envoyer à un service externe.
 - [Firecrawl](../../watch/technical-08ba60d0377016e9eb0a.md) — Fonction · Convertir des sites web en Markdown pour agents IA.
 Avantages · Binaire local, serveur MCP et API, ou service hébergé.
 Gain · Brancher un agent sur le web sans écrire de scraper.

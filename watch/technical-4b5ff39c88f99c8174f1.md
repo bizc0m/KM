@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Héberger un serveur compatible avec les clients Bitwarden.
+Avantages · Réimplémentation légère en Rust de l'API client Bitwarden.
+Gain · Garder ses mots de passe sur son serveur sans service officiel.
 
 ## Identité
 

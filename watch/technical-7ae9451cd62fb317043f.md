@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère les contenus reproduits via des règles définies.  
-Avantages · Sujets et provenance documentés.  
-Gain · Éviter la duplication manuelle des contenus.
+Fonction · Présenter les outils YouTube de gestion des droits d'auteur.
+Avantages · Procédure d'appel contre une réclamation pour atteinte aux droits.
+Gain · Non établi par la source
 
 ## Métadonnées
 

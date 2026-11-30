@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Extraire des données structurées ou contrôler un navigateur.
-Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
-Gain · Lancer des tâches de scraping sans configuration complexe.
+Fonction · Explorer et extraire des données de sites web en Python.
+Avantages · BeautifulSoup, Parsel, Playwright ou HTTP brut, rotation de proxys incluse.
+Gain · Télécharger HTML, PDF et images depuis un même robot.
 
 ## Identité
 
@@ -31,10 +31,10 @@ Gain · Lancer des tâches de scraping sans configuration complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.llm domain.data.web domain.dev.browser capability.scraping capability.automation.browser compatibility.language.python source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Modèles de langage ; Données et connaissances > Collecte web ; Développement logiciel > Outils de navigateur
+- Identifiants : domain.ai.llm domain.data.web domain.dev.browser domain.media.image capability.scraping capability.automation.browser compatibility.language.python compatibility.format.pdf source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Modèles de langage ; Données et connaissances > Collecte web ; Développement logiciel > Outils de navigateur ; Audio, vidéo et création > Images et graphisme
 - Fonctions : Extraire des données web ; Automatiser des actions > Automatiser le navigateur
-- Compatibilités : Langages > Python
+- Compatibilités : Langages > Python ; Formats > PDF
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

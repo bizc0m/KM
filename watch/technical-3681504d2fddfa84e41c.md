@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Intégre Firebase services via modules natifs.  
-Avantages · Typage intégré, documentation complète.  
-Gain · Éviter configuration manuelle des SDK Firebase.
+Fonction · Connecter une app React Native aux services Firebase.
+Avantages · Modules légers sur SDK natifs iOS et Android, typés TypeScript.
+Gain · Appeler les SDK Firebase natifs depuis du JavaScript.
 
 ## Identité
 

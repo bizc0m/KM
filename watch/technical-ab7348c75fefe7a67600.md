@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécution locale de modèles LLM via terminal.  
-Avantages · Performance sur benchmarks avec 12 Go de mémoire.  
-Gain · Lancer des tâches d'inférence sans serveur distant.
+Fonction · Exécuter localement OrcaSAQ-2, variante de Qwen3.8 pour agents.
+Avantages · Version quantifiée pour agents de code, terminal et navigateur.
+Gain · Non établi par la source
 
 ## Métadonnées
 
@@ -27,8 +27,9 @@ Gain · Lancer des tâches d'inférence sans serveur distant.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.llm domain.infrastructure compatibility.deployment.local compatibility.interface.terminal source.raindrop source.x lifecycle.active
-- Sujets : Intelligence artificielle > Modèles de langage ; Infrastructure
+- Identifiants : domain.ai.llm domain.infrastructure domain.ai.agents.coding capability.code.assist compatibility.deployment.local compatibility.interface.terminal source.raindrop source.x lifecycle.active
+- Sujets : Intelligence artificielle > Modèles de langage ; Infrastructure ; Intelligence artificielle > Agents IA > Agents de développement
+- Fonctions : Assister le développement
 - Compatibilités : Exécution > Exécution locale ; Interfaces > Terminal
 - Provenance : Raindrop ; X / Twitter
 - État : Actif

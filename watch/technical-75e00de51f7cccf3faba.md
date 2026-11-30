@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Créer des campagnes de phishing et formations.  
-Avantages · Interface web et gestion des cibles.  
-Gain · Lancer des attaques sans configuration complexe.
+Fonction · Mener des campagnes d'hameçonnage simulées en entreprise.
+Avantages · Binaires pour Windows, Mac et Linux, écrit en Go.
+Gain · Sensibiliser les équipes à la sécurité par des exercices.
 
 ## Métadonnées
 

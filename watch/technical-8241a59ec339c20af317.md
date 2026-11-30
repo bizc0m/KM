@@ -8,8 +8,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Exécuter l'inférence du modèle LTXVideo quantifié FP8.
+Avantages · Noyaux Q8 dédiés, intégration ComfyUI, CUDA 12.8 requis.
 Gain · Non établi par la source
 
 ## Identité

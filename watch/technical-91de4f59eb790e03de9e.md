@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Donner à un LLM recherche web, images et extraction de pages.
+Avantages · Serveur MCP écrit en Go, sans clé API.
+Gain · Brancher la recherche web sur Claude Desktop.
 
 ## Identité
 
@@ -31,10 +31,10 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.image domain.infrastructure domain.data.web domain.data.documents domain.ai.agents.integration capability.scraping capability.documents.convert compatibility.protocol.mcp source.noteplan source.github source.x lifecycle.active
-- Sujets : Audio, vidéo et création > Images et graphisme ; Infrastructure ; Données et connaissances > Collecte web ; Données et connaissances > Documents ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents
+- Identifiants : domain.media.image domain.infrastructure domain.data.web domain.data.documents domain.ai.agents.integration domain.ai.llm capability.scraping capability.documents.convert compatibility.protocol.mcp compatibility.interface.desktop source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Images et graphisme ; Infrastructure ; Données et connaissances > Collecte web ; Données et connaissances > Documents ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents ; Intelligence artificielle > Modèles de langage
 - Fonctions : Extraire des données web ; Traiter des documents > Convertir des documents
-- Compatibilités : Protocoles > MCP
+- Compatibilités : Protocoles > MCP ; Interfaces > Application de bureau
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

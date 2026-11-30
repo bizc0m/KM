@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Échange de visage dans images et vidéos.  
-Avantages · Support des modèles DFL et restauration faciale.  
-Gain · Lancer des tâches en temps réel sans configuration complexe.
+Fonction · Échanger et retoucher des visages dans images et vidéos.
+Avantages · Compatible modèles DeepFaceLab DFM, masquage par partie du visage.
+Gain · Remplacer plusieurs visages avec masques d'occultation.
 
 ## Identité
 

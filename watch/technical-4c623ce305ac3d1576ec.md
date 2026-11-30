@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Inverser et éditer images et vidéos par flux rectifié.
+Avantages · Solveur ODE réduisant l'erreur, appliqué à FLUX et HunyuanVideo.
+Gain · Améliorer la précision d'inversion et de reconstruction des modèles.
 
 ## Identité
 

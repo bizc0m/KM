@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Structurer la collaboration pour améliorer la précision du code.  
-Avantages · Précision accrue grâce à la structuration des tâches.  
-Gain · Réduire les erreurs en organisant les interactions entre les agents.
+Fonction · Structurer le codage par IA à partir de spécifications.
+Avantages · Étapes règles, spécification, clarification, plan puis implémentation.
+Gain · Faire clarifier le besoin avant toute écriture de code.
 
 ## Métadonnées
 

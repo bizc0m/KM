@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Vérifie et corrige le code Python rapidement avec une grande couverture de règles.
+Fonction · Analyser et formater du code Python.
+Avantages · Écrit en Rust, plus de 900 règles, parité avec Flake8, isort, Black.
+Gain · Corriger automatiquement des erreurs comme les imports inutilisés.
 
 ## Identité
 

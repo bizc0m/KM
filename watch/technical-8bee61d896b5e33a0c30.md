@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Cloner, doubler, dicter et transcrire la voix localement.
+Avantages · 646 langues, sur ordinateur, serveur, téléphone ou tablette.
+Gain · Narrer un texte sans service en ligne.
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.audio.voice capability.voice.clone source.noteplan source.github lifecycle.active
-- Sujets : Audio, vidéo et création > Audio > Voix
-- Fonctions : Traitement de la voix > Cloner une voix
+- Identifiants : domain.media.audio.voice domain.infrastructure capability.voice.clone capability.voice.transcribe source.noteplan source.github lifecycle.active
+- Sujets : Audio, vidéo et création > Audio > Voix ; Infrastructure
+- Fonctions : Traitement de la voix > Cloner une voix ; Traitement de la voix > Transcrire
 - Provenance : NotePlan Calendar ; GitHub
 - État : Actif
 

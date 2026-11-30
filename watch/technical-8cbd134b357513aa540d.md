@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Intègre des améliorations récentes pour Android
+Fonction · Utiliser MPAndroidChart dans des applications .NET pour Android.
+Avantages · Liaison du code master postérieur à la version 3.1.0.
+Gain · Non établi par la source
 
 ## Identité
 

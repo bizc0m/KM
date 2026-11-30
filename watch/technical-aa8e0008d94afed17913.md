@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Gère automatiquement les réponses et commandes sur Xianyu.
+Fonction · Gérer plusieurs comptes, réponses par mots-clés et livraison automatique.
+Avantages · FastAPI, SQLite et Playwright, déploiement Docker, licence AGPL-3.0.
+Gain · Répondre aux acheteurs par IA sans intervention manuelle.
 
 ## Métadonnées
 
@@ -23,8 +25,8 @@ Gère automatiquement les réponses et commandes sur Xianyu.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai domain.infrastructure.deployment source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle ; Infrastructure > Déploiement et hébergement
+- Identifiants : domain.ai domain.infrastructure.deployment domain.infrastructure.database source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle ; Infrastructure > Déploiement et hébergement ; Infrastructure > Bases de données
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

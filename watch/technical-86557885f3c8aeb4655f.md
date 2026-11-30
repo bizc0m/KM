@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère la navigation native dans React Native.  
-Avantages · Intégré à react-navigation et Expo.  
-Gain · Éviter les crashes sur Android avec override.
+Fonction · Exposer les conteneurs de navigation natifs à React Native.
+Avantages · iOS, Android, tvOS, visionOS, Windows et Web.
+Gain · Non établi par la source
 
 ## Identité
 

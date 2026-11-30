@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Ingestion de documents pour créer un wiki interconnecté.  
-Avantages · Contradictions détectées à l'ingestion, pas à la recherche.  
-Gain · Générer automatiquement des pages d'entités et de concepts.
+Fonction · Construire un wiki interconnecté à partir de documents sources.
+Avantages · Compétence d'agent, références croisées et contradictions signalées.
+Gain · Ingérer un document sans rédiger soi-même le wiki.
 
 ## Identité
 

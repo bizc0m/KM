@@ -10,36 +10,48 @@ Gain · Reconstruction précise de plans 3D à partir de vidéos monoculaires.
 - [Assembler3d](../../watch/technical-674690abd042252d5376.md) — Fonction · Assembler 3D via diffusion de points d'ancrage.
 Avantages · Génère des assemblages à partir de modèles et d'images de référence.
 Gain · Éviter la modélisation manuelle des assemblages 3D.
-- [CHARM](../../watch/technical-4f72d6274858ca1e8190.md) — Fonction · Génère des styles de cheveux 3D anime via des points de contrôle.
-Avantages · Modèle préentraîné et données de test disponibles.
-Gain · Exécuter des générations et évaluations sans configuration complexe.
-- [DI-PCG](../../watch/technical-80c1535b6e69bb84082c.md) — Crée des modèles 3D à partir d'images avec des modèles pré-entraînés.
+- [CHARM](../../watch/technical-4f72d6274858ca1e8190.md) — Fonction · Générer des coiffures 3D d'anime par points de contrôle.
+Avantages · Modélisation autorégressive, jeu de données AnimeHair fourni.
+Gain · Réutiliser code, données et modèles préentraînés publiés.
+- [DI-PCG](../../watch/technical-80c1535b6e69bb84082c.md) — Fonction · Générer des actifs 3D par génération procédurale inverse.
+Avantages · Approche par diffusion, article CVPR 2025.
+Gain · Non établi par la source
 - [diffusers](../../watch/technical-f977c26fe64e30184a6f.md) — Fonction · Générer des images, audio, 3D moléculaires via modèles diffusion.
 Avantages · Pipelines prêts à l'emploi, modèles et schedulers interchangeables.
 Gain · Lancer des générations en quelques lignes de code.
 - [Direct3D-S2](../../watch/technical-f1fa1897837db4db2e4d.md) — Fonction · Génère des formes 3D haute résolution à partir d'images.
 Avantages · Vitesse d'inférence 12,2× plus rapide grâce à SSA.
 Gain · Créer des modèles 1024³ avec 8 GPU au lieu de 32.
-- [Génération d'actifs 3D structurés](../../watch/technical-37356cc78499d8e4af94.md) — Génère des modèles 3D à partir d'images ou de textes.
-- [GSPN](../../watch/technical-383ec76df0f9b9e99e36.md) — Génère des propositions de forme 3D pour segmenter des objets dans un nuage de points.
-- [NerfingMVS](../../watch/technical-7e07682fe36ee14ea7b5.md) — Fonction · Reconstruction 3D à partir de plusieurs vues.
-Avantages · Intégration de masques pour chaque vue.
-Gain · Éviter recalcul de poses et reconstruction.
+- [Génération d'actifs 3D structurés](../../watch/technical-37356cc78499d8e4af94.md) — Fonction · Générer des modèles 3D depuis un texte ou une image.
+Avantages · Sorties en champs de radiance, gaussiennes 3D ou maillages.
+Gain · Obtenir un actif 3D exploitable dans plusieurs formats.
+- [GSPN](../../watch/technical-383ec76df0f9b9e99e36.md) — Fonction · Segmenter des instances 3D dans des nuages de points.
+Avantages · Propositions de formes génératives intégrées au cadre R-PointNet.
+Gain · Réutiliser code et modèle préentraîné évalués sur ScanNet.
+- [NerfingMVS](../../watch/technical-7e07682fe36ee14ea7b5.md) — Fonction · Reconstruire la profondeur de scènes intérieures en stéréo multivue.
+Avantages · Optimisation guidée de champs de radiance neuronaux, ICCV 2021.
+Gain · Non établi par la source
 - [O2-Recon](../../watch/technical-712121d9735431107601.md) — Fonction · Reconstruire 3D d'objets masqués via un modèle diffusion 2D.
 Avantages · Utilise un SDF cascade et une perte de cohérence sémantique CLIP.
 Gain · Éviter de recréer les zones invisibles via un modèle pré-entraîné.
 - [Pixal3D](../../watch/technical-1158f7d0b091e0866c17.md) — Fonction · Générer un objet 3D à partir d’une seule image.
 Avantages · Projection inverse des pixels en 3D ; publié à SIGGRAPH 2026.
 Gain · Non établi par la source
-- [Pixal3D-ComfyUI](../../watch/technical-62ff8b189d833243b52d.md) — Permet de générer des modèles 3D à partir d'images 2D
+- [Pixal3D-ComfyUI](../../watch/technical-62ff8b189d833243b52d.md) — Fonction · Générer des modèles 3D depuis une image dans ComfyUI.
+Avantages · Export GLB texturé, choix FlashAttention, prise en charge Windows.
+Gain · Produire un objet 3D texturé localement.
 - [StdGEN](../../watch/technical-39708b126c037da50e56.md) — Fonction · Génère des personnages 3D à partir d'une image 2D.
 Avantages · Découpage sémantique et génération multi-vue.
 Gain · Éviter la modélisation manuelle, lancer la génération en plusieurs étapes.
 - [SuperSplat Editor](../../watch/technical-f7ea866b53ea3110371c.md) — Fonction · Editeur web pour splats gaussiens 3D.
 Avantages · Outils WebMCP pour inspection et édition.
 Gain · Modifier et publier des scènes sans installation.
-- [T3Bench](../../watch/technical-763a276cbab62cfc7a39.md) — Comparer les performances des modèles de génération 3D.
-- [TRELLIS.2](../../watch/technical-8a1d416625950ae0abb8.md) — Convertit des maillages texturés en voxel O-Voxel en quelques secondes.
+- [T3Bench](../../watch/technical-763a276cbab62cfc7a39.md) — Fonction · Évaluer la génération 3D à partir de texte.
+Avantages · 300 prompts sur trois niveaux, métriques qualité et alignement automatiques.
+Gain · Comparer des méthodes texte vers 3D sur une base commune.
+- [TRELLIS.2](../../watch/technical-8a1d416625950ae0abb8.md) — Fonction · Générer des actifs 3D haute fidélité depuis une image.
+Avantages · Modèle 4B fondé sur la structure voxel creuse O-Voxel.
+Gain · Obtenir des objets texturés avec matériaux PBR complets.
 - [WanGP](../../watch/technical-37a1c9a401fe305b58a5.md) — Fonction · Générer et explorer des vidéos, images, 3D et mondes interactifs.
 Avantages · Support de modèles comme Hunyuan Video, MiniMax H3, Qwen Image.
 Gain · Créer des mondes, les explorer et les sauvegarder directement.
@@ -52,9 +64,9 @@ Gain · Générer des fichiers HDF5 visualisables avec Chimera.
 - [dnacurve](../../watch/technical-9e1242d02e9fdde47335.md) — Fonction · Calculer la courbure 3D d'une molécule d'ADN à partir de sa séquence.
 Avantages · Modèle dinucléotidique pour angles de courbure locaux et macroscopiques.
 Gain · Exporter en PDB, CSV ou PNG pour visualisation et analyse.
-- [icsdll](../../watch/technical-79a417ee1a4c860c72f7.md) — Fonction · Interface Python pour ICSx64.dll d'analyse de données fluorescence.
-Avantages · Analyse 1D/2D/3D de corrélations et MSD avec bibliothèque Intel.
-Gain · Exécuter des calculs scientifiques sans compiler du code C++.
+- [icsdll](../../watch/technical-79a417ee1a4c860c72f7.md) — Fonction · Interfacer Python avec la bibliothèque ICSx64.dll.
+Avantages · Auto et intercorrélation 1D, 2D, 3D de séries de fluorescence.
+Gain · Analyser des séries temporelles de fluorescence depuis Python.
 - [psf](../../watch/technical-0a61327e7795d4222c1f.md) — Fonction · Calculer les fonctions de réponse d'impulsions (PSF) pour microscopie fluorescence.
 Avantages · Implémente des modèles optiques et des calculs de diffraction.
 Gain · Générer des volumes d'observation 3D pour analyse ou visualisation.

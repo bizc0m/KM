@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Analyse SEO, audits techniques, recherches de mots-clés.  
-Avantages · Intégration avec des agents comme Claude Code et OpenClaw.  
-Gain · Automatiser les tâches SEO sans configuration complexe.
+Fonction · Recenser des compétences d'agent dédiées au SEO.
+Avantages · Audits techniques, mots-clés, schema, GEO pour Claude Code, Codex, Cursor.
+Gain · Trouver une compétence SEO prête à charger dans son agent.
 
 ## Métadonnées
 

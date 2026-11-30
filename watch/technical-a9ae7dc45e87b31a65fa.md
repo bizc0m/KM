@@ -8,9 +8,8 @@ actif
 
 ## Intérêts
 
-Fonction · Thème moderne pour l'administration Django.
-Avantages · Interface responsive avec mode sombre et personnalisation.
-Gain · Configurer rapidement l'admin avec des composants prêts à l'emploi.
+Fonction · Moderniser l'interface d'administration Django.
+Gain · Remplacer ModelAdmin par celui d'Unfold en une ligne.
 
 ## Identité
 

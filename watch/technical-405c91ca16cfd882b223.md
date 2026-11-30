@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Fonte variable avec variations de rondeur et poids.  
-Avantages · Support multi-langue et configurations adaptées aux systèmes.  
-Gain · Déployer des polices optimisées pour Windows, macOS et Linux.
+Fonction · Fournir une famille de polices arrondies dérivée de Source Han Sans.
+Avantages · Police variable OpenType/CFF2, licence SIL Open Font License.
+Gain · Utiliser une version au nom court dans Microsoft Office.
 
 ## Identité
 

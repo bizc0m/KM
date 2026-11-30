@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Crawler et scraper web en Rust avec rendu JavaScript.
-Avantages · Streaming en temps réel et gestion de proxies intégrée.
-Gain · Lancer des tâches de scraping sans configuration complexe.
+Fonction · Explorer et extraire des sites web en Rust.
+Avantages · Moteur concurrent, JavaScript rendu seulement si nécessaire.
+Gain · Passer d'un script local à une flotte distribuée sans changer le code.
 
 ## Identité
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Gérer paquets, projets et versions Python.
+Avantages · Écrit en Rust, fichier de verrouillage universel, interface compatible pip.
+Gain · Remplacer pip, pipx, poetry, pyenv et virtualenv par un outil.
 
 ## Identité
 

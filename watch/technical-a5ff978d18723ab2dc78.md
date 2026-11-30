@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Agent de codage open source, exécutable en desktop, terminal ou comme Skill.  
-Avantages · Architecture agent personnalisable par projet, workflow modifiable.  
-Gain · Lancer des tâches sans Node.js, gérer des commits et fichiers modifiés.
+Fonction · Coder avec un agent open source en bureau ou terminal.
+Avantages · Architecture d'agent propre à chaque projet, utilisable comme Skill.
+Gain · Installer l'agent sur macOS sans Node.js.
 
 ## Métadonnées
 

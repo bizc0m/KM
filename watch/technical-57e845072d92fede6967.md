@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Recherche d'informations sur des comptes et canaux Telegram.  
-Avantages · Utilisation de plusieurs APIs avec suivi d'usage.  
-Gain · Exécuter des requêtes sans configuration complexe.
+Fonction · Collecter des renseignements sur Telegram via plusieurs API.
+Avantages · Recherches gratuites automatisées et opérations payantes à l'unité.
+Gain · Suivre l'usage des API depuis un seul outil terminal.
 
 ## Identité
 
@@ -31,8 +31,9 @@ Gain · Exécuter des requêtes sans configuration complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.osint source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.osint compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
 - Sujets : Cybersécurité > Renseignement en sources ouvertes
+- Compatibilités : Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

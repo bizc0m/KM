@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Bot de trading météo sur Polymarket.  
-Avantages · Analyse prédictions NWS et simulateur de trades.  
-Gain · Lancer des trades avec seuils et balances définis.
+Fonction · Repérer les marchés météo mal cotés sur Polymarket.
+Avantages · Prévisions NWS et dimensionnement par critère de Kelly.
+Gain · Simuler les transactions dans simulation.json pour affiner sa stratégie.
 
 ## Métadonnées
 

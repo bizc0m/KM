@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Parser JavaScript conforme à ECMAScript 2024.  
-Avantages · Support des propositions TC39 stage 3 via l'option "next".  
-Gain · Analyser du code sans dépendance externe.
+Fonction · Analyser du code JavaScript en arbre syntaxique.
+Avantages · Conforme ECMAScript 2024, JSX en option, sortie compatible ESTree.
+Gain · Suivre la position de chaque nœud dans le code source.
 
 ## Identité
 

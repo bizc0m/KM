@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Intégrer Capsolver dans des frameworks web.
-Avantages · Configurer Capsolver via clé API sans téléchargement.
-Gain · Automatiser la résolution de CAPTCHA sans paramétrage complexe.
+Fonction · Intégrer l'extension Capsolver à Botasaurus, Selenium ou Playwright.
+Avantages · Configuration par clé API, sans télécharger l'extension.
+Gain · Éviter de modifier les fichiers de configuration de l'extension.
 
 ## Identité
 

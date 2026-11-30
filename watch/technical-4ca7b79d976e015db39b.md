@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécute des scripts JavaScript/Wasm en tant que serveur ou proxy.  
-Avantages · Isolation des workers avec configuration par capacités.  
-Gain · Déployer des nanoservices sans infrastructure complexe.
+Fonction · Exécuter des Cloudflare Workers en auto-hébergement.
+Avantages · Environnement JavaScript et WebAssembly, Durable Objects distribués.
+Gain · Développer des Workers localement, comme le fait Wrangler.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Déployer des nanoservices sans infrastructure complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure domain.dev.runtime source.noteplan source.github source.x lifecycle.active
-- Sujets : Infrastructure ; Développement logiciel > Environnements d’exécution
+- Identifiants : domain.dev.runtime domain.infrastructure.deployment source.noteplan source.github source.x lifecycle.active
+- Sujets : Développement logiciel > Environnements d’exécution ; Infrastructure > Déploiement et hébergement
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

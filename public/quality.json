@@ -1,16 +1,16 @@
 {
-  "at": "2026-11-30T18:32:50.346Z",
+  "at": "2026-11-30T19:33:32.156Z",
   "scope": "public-index-only",
   "fiches": 853,
   "sourceReferences": 3403,
   "sourceCap": null,
   "verifiedCorrections": 4,
   "primaryDuplicateGroups": [],
-  "pendingReview": 805,
+  "pendingReview": 803,
   "counts": {
-    "interest-missing": 101,
-    "keywords-missing": 125,
-    "domain-unqualified": 176,
+    "interest-missing": 45,
+    "keywords-missing": 118,
+    "domain-unqualified": 168,
     "primary-identity-unqualified": 23,
     "nature-unqualified": 795
   },
@@ -606,6 +606,7 @@
       "id": "watch-technical-4644da68394e9f31c315-md",
       "title": "httpx-aiohttp",
       "reasons": [
+        "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
       ]
@@ -707,7 +708,6 @@
       "id": "watch-technical-85cf39efea4c32d2ef3c-md",
       "title": "jieba",
       "reasons": [
-        "interest-missing",
         "domain-unqualified",
         "nature-unqualified"
       ]
@@ -823,7 +823,6 @@
       "id": "watch-technical-8c429240f3eff91a1b36-md",
       "title": "LTX-Video (Legacy)",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -839,7 +838,6 @@
       "id": "watch-technical-8241a59ec339c20af317-md",
       "title": "LTXVideo-Q8-Kernels",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
@@ -849,7 +847,6 @@
       "id": "watch-technical-4f826eb69fc40d075e63-md",
       "title": "lucide",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -857,7 +854,6 @@
       "id": "watch-technical-552480b4f83f4b977645-md",
       "title": "Lynx",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -865,7 +861,6 @@
       "id": "watch-technical-3f4da86ca48d8383534f-md",
       "title": "MASShortcut",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
@@ -882,7 +877,6 @@
       "id": "watch-technical-91de4f59eb790e03de9e-md",
       "title": "mcp-retrieval",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -890,7 +884,6 @@
       "id": "watch-technical-6b0d6844a1825aa4d5da-md",
       "title": "mcp-webresearch",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -898,7 +891,6 @@
       "id": "watch-technical-54bf60dbd90985448ffd-md",
       "title": "mg-styles-15",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
@@ -908,7 +900,6 @@
       "id": "watch-technical-4e715c3f16486f85f74e-md",
       "title": "misaki",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
@@ -918,8 +909,6 @@
       "id": "watch-technical-a5fbf010e2dbefb1d73d-md",
       "title": "mitmproxy",
       "reasons": [
-        "interest-missing",
-        "domain-unqualified",
         "nature-unqualified"
       ]
     },
@@ -950,7 +939,6 @@
       "id": "watch-technical-9f9a1fce536e61f94e79-md",
       "title": "moonlight-qt",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -966,7 +954,6 @@
       "id": "watch-technical-8850110282c0b220a399-md",
       "title": "moviepy",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -974,7 +961,6 @@
       "id": "watch-technical-8d80d6118f5a27e2511a-md",
       "title": "mp4box.js",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
@@ -991,7 +977,6 @@
       "id": "watch-technical-9bb481e842fecd6c2088-md",
       "title": "mypy",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1026,8 +1011,6 @@
       "id": "watch-technical-6087a9e93e8370bfdf37-md",
       "title": "Nuclear",
       "reasons": [
-        "interest-missing",
-        "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
       ]
@@ -1081,7 +1064,6 @@
       "id": "watch-technical-a9b556051dc6e3270941-md",
       "title": "OpenMausBot",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1098,7 +1080,6 @@
       "id": "watch-technical-9d73bfe0d8c7ab5fcbad-md",
       "title": "OpenShorts.app",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1106,7 +1087,6 @@
       "id": "watch-technical-900a21d15cb137a3898f-md",
       "title": "Opus 5.5 Video Prompts",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1122,23 +1102,13 @@
       "id": "watch-technical-4d03aa0eeecb3abfcbad-md",
       "title": "oxylabs/web-api-mcp",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
-      ]
-    },
-    {
-      "id": "watch-technical-ae44b7c5c77979957073-md",
-      "title": "oxylabs/web-api-skills",
-      "reasons": [
-        "interest-missing"
       ]
     },
     {
       "id": "watch-technical-93152872bca09aedc930-md",
       "title": "p5.brush.js",
       "reasons": [
-        "interest-missing",
-        "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
       ]
@@ -1157,7 +1127,6 @@
       "id": "watch-technical-4a0a9b6b8e6fee613315-md",
       "title": "Parall",
       "reasons": [
-        "interest-missing",
         "domain-unqualified",
         "nature-unqualified"
       ]
@@ -1173,9 +1142,6 @@
       "id": "watch-technical-43735442ecee44ff00c4-md",
       "title": "Photopea",
       "reasons": [
-        "interest-missing",
-        "keywords-missing",
-        "domain-unqualified",
         "nature-unqualified"
       ]
     },
@@ -1183,7 +1149,6 @@
       "id": "watch-technical-34a75990427dfeb34af2-md",
       "title": "photopea/photopea",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1191,7 +1156,6 @@
       "id": "watch-technical-b16a853fd3330c5eaa09-md",
       "title": "Pillow",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1215,7 +1179,6 @@
       "id": "watch-technical-917d0189f02f4a95ace6-md",
       "title": "Prompt Relay",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1223,7 +1186,6 @@
       "id": "watch-technical-730c4fe9b7d1ccd6c608-md",
       "title": "pyopenjtalk",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1256,7 +1218,6 @@
       "id": "watch-technical-5ff4bf30ae94874f6dd3-md",
       "title": "RAGFlow",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1264,7 +1225,6 @@
       "id": "watch-technical-a66af6d2d5c829831791-md",
       "title": "REA",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "primary-identity-unqualified",
@@ -1275,7 +1235,6 @@
       "id": "watch-technical-3d9501686f55868429dd-md",
       "title": "react/react",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1306,7 +1265,6 @@
       "id": "watch-technical-2c74ee779bcf31fff06d-md",
       "title": "ReVanced Manager",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
@@ -1316,7 +1274,6 @@
       "id": "watch-technical-4c623ce305ac3d1576ec-md",
       "title": "RF-Solver-Edit",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1324,7 +1281,6 @@
       "id": "watch-technical-70ff8bdbf014c453ce45-md",
       "title": "Rizin",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
@@ -1334,7 +1290,6 @@
       "id": "watch-technical-72571386dedd29ef3483-md",
       "title": "RPCS3",
       "reasons": [
-        "interest-missing",
         "domain-unqualified",
         "nature-unqualified"
       ]
@@ -1343,7 +1298,6 @@
       "id": "watch-technical-aaeae79aa98dad0bf683-md",
       "title": "RSSHub",
       "reasons": [
-        "interest-missing",
         "domain-unqualified",
         "nature-unqualified"
       ]
@@ -1381,13 +1335,6 @@
       ]
     },
     {
-      "id": "watch-technical-6ec106f9407cdfec724a-md",
-      "title": "skills",
-      "reasons": [
-        "interest-missing"
-      ]
-    },
-    {
       "id": "watch-technical-12ae97bc3c76d07b5b3e-md",
       "title": "spaCy",
       "reasons": [
@@ -1417,7 +1364,6 @@
       "id": "watch-technical-8317f5fa97f4954a5d4f-md",
       "title": "SteadyDancer",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1433,7 +1379,6 @@
       "id": "watch-technical-9393728b99ba6f234816-md",
       "title": "supermetry",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1449,8 +1394,6 @@
       "id": "watch-technical-988f8f7e5e6a1cde515f-md",
       "title": "TanStack Query",
       "reasons": [
-        "interest-missing",
-        "keywords-missing",
         "nature-unqualified"
       ]
     },
@@ -1458,9 +1401,7 @@
       "id": "watch-technical-910a08b6af8e55cc077d-md",
       "title": "tantivy",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
-        "domain-unqualified",
         "nature-unqualified"
       ]
     },
@@ -1468,7 +1409,6 @@
       "id": "watch-technical-818b97133e861836a34b-md",
       "title": "Tasmota",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
@@ -1512,7 +1452,6 @@
       "id": "watch-technical-30e283a9b3f70e35d81a-md",
       "title": "uv",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1520,7 +1459,6 @@
       "id": "watch-technical-99074f996dd3d4c228ea-md",
       "title": "uvicorn",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1536,7 +1474,6 @@
       "id": "watch-technical-4b5ff39c88f99c8174f1-md",
       "title": "vaultwarden",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "nature-unqualified"
       ]
@@ -1545,7 +1482,6 @@
       "id": "watch-technical-7fc5c927ea623c45d807-md",
       "title": "viphoneme",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1560,7 +1496,6 @@
       "id": "watch-technical-4f061292f12439d8c314-md",
       "title": "Wan2.2",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1610,7 +1545,6 @@
       "id": "watch-technical-511a5089717fad8aad51-md",
       "title": "yt-dlp",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1618,8 +1552,6 @@
       "id": "watch-technical-47f46a69b01e4f3d3d09-md",
       "title": "Zero-Breach-Toolkit",
       "reasons": [
-        "interest-missing",
-        "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
       ]
@@ -1628,7 +1560,6 @@
       "id": "watch-technical-75279b216fe826400d21-md",
       "title": "zustand",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1636,7 +1567,6 @@
       "id": "watch-technical-a6b69a3250888a50d354-md",
       "title": "DemoForge V23.21",
       "reasons": [
-        "interest-missing",
         "keywords-missing",
         "domain-unqualified",
         "nature-unqualified"
@@ -1646,7 +1576,6 @@
       "id": "watch-technical-9cd3273e9ce8f0bb884d-md",
       "title": "Noticky",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1654,7 +1583,6 @@
       "id": "watch-technical-863adbb8c03ef3ea3d6b-md",
       "title": "SideNotes",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -1662,7 +1590,6 @@
       "id": "watch-technical-8bee61d896b5e33a0c30-md",
       "title": "VoiceStudio",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -2562,7 +2489,6 @@
       "id": "watch-technical-812162d99641f3f436b1-md",
       "title": "FreeLLMAPI",
       "reasons": [
-        "interest-missing",
         "nature-unqualified"
       ]
     },
@@ -2900,7 +2826,6 @@
       "id": "watch-technical-3c2306185b130359af3a-md",
       "title": "Protintelligence",
       "reasons": [
-        "domain-unqualified",
         "nature-unqualified"
       ]
     },
@@ -3068,7 +2993,6 @@
       "id": "watch-technical-36af88678b68da293751-md",
       "title": "Decisions for the provided content",
       "reasons": [
-        "interest-missing",
         "domain-unqualified",
         "nature-unqualified"
       ]
@@ -3480,7 +3404,6 @@
       "id": "watch-technical-9910c84915e969d8cce8-md",
       "title": "electron/electron",
       "reasons": [
-        "domain-unqualified",
         "nature-unqualified"
       ]
     },
@@ -4188,7 +4111,6 @@
       "id": "watch-technical-987ba513f79cc0f52b4c-md",
       "title": "awesome-technical-marketing",
       "reasons": [
-        "keywords-missing",
         "nature-unqualified"
       ]
     },
@@ -4565,8 +4487,6 @@
       "id": "watch-technical-38ffa19f0aa61b7d0805-md",
       "title": "Laya",
       "reasons": [
-        "keywords-missing",
-        "domain-unqualified",
         "nature-unqualified"
       ]
     },
@@ -4637,8 +4557,6 @@
       "id": "watch-technical-4c379fe4693daf75b17f-md",
       "title": "MiniMax M2.5",
       "reasons": [
-        "keywords-missing",
-        "domain-unqualified",
         "nature-unqualified"
       ]
     },
@@ -4954,7 +4872,6 @@
       "id": "watch-technical-4911737ece418414569d-md",
       "title": "yabai",
       "reasons": [
-        "domain-unqualified",
         "nature-unqualified"
       ]
     },

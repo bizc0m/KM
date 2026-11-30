@@ -1,49 +1,56 @@
 # Collecte web
 
-- [Crawlab](../../watch/technical-6056740628cf01a1e192.md) — Fonction · Gestion de spiders via interface web.
-Avantages · Support multi-langues et frameworks.
-Gain · Lancer des tâches sans configuration MongoDB.
-- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md) — Fonction · Extraire des données et automatiser des tâches web.
-Avantages · Gère HTTP, Puppeteer, Playwright et proxy.
-Gain · Lancer des crawlers sans config complexe.
-- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Extraire des données structurées ou contrôler un navigateur.
-Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
-Gain · Lancer des tâches de scraping sans configuration complexe.
+- [Crawlab](../../watch/technical-6056740628cf01a1e192.md) — Fonction · Administrer des robots d'exploration web distribués.
+Avantages · Tout langage ou cadre, dépôt archivé sans correctifs de sécurité.
+Gain · Non établi par la source
+- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md) — Fonction · Explorer et extraire des données de sites web en Node.js.
+Avantages · Puppeteer, Playwright, Cheerio, JSDOM ou HTTP brut, rotation de proxys.
+Gain · Télécharger HTML, PDF et images pour alimenter un LLM.
+- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Explorer et extraire des données de sites web en Python.
+Avantages · BeautifulSoup, Parsel, Playwright ou HTTP brut, rotation de proxys incluse.
+Gain · Télécharger HTML, PDF et images depuis un même robot.
 - [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md) — Fonction · Automatiser des actions sur le navigateur.
 Avantages · Intégration avec NotePlan et GitHub.
 Gain · Exécuter des tâches sans interface graphique.
-- [scrapy-playwright](../../watch/technical-2e317194feb446319292.md) — Fonction · Gère les requêtes avec Playwright dans Scrapy.
-Avantages · Traite les pages nécessitant JavaScript.
-Gain · Éviter d'implémenter manuellement le rendu.
-- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md) — Fonction · Crawler et scraper web en Rust avec rendu JavaScript.
-Avantages · Streaming en temps réel et gestion de proxies intégrée.
-Gain · Lancer des tâches de scraping sans configuration complexe.
+- [scrapy-playwright](../../watch/technical-2e317194feb446319292.md) — Fonction · Exécuter les requêtes Scrapy via Playwright pour Python.
+Avantages · Gestionnaire de téléchargement respectant l'ordonnancement Scrapy habituel.
+Gain · Extraire des pages JavaScript sans quitter le flux Scrapy.
+- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md) — Fonction · Explorer et extraire des sites web en Rust.
+Avantages · Moteur concurrent, JavaScript rendu seulement si nécessaire.
+Gain · Passer d'un script local à une flotte distribuée sans changer le code.
 - [trafilatura](../../watch/technical-aa8ca5206f8b696337e9.md) — Fonction · Extraire texte et métadonnées depuis le Web.
 Avantages · Reconnaissance de headers, footers et boilerplate.
 Gain · Exporter en JSON, CSV ou HTML sans manipulation manuelle.
-- [mcp-retrieval](../../watch/technical-91de4f59eb790e03de9e.md)
-- [mcp-webresearch](../../watch/technical-6b0d6844a1825aa4d5da.md)
+- [mcp-retrieval](../../watch/technical-91de4f59eb790e03de9e.md) — Fonction · Donner à un LLM recherche web, images et extraction de pages.
+Avantages · Serveur MCP écrit en Go, sans clé API.
+Gain · Brancher la recherche web sur Claude Desktop.
+- [mcp-webresearch](../../watch/technical-6b0d6844a1825aa4d5da.md) — Fonction · Effectuer des recherches web depuis Claude via MCP.
+Avantages · Recherche Google, extraction de pages, captures d'écran.
+Gain · Suivre les pages visitées et requêtes d'une session.
 - [research-mcp](../../watch/technical-ffc05a5b982c09b92791.md)
-- [oxylabs/web-api-mcp](../../watch/technical-4d03aa0eeecb3abfcbad.md)
+- [oxylabs/web-api-mcp](../../watch/technical-4d03aa0eeecb3abfcbad.md) — Fonction · Donner à un agent MCP un accès web en direct.
+Avantages · Pages extraites en Markdown ou JSON, serveur distant ou auto-hébergé.
+Gain · Rechercher et extraire des pages par une seule connexion MCP.
 - [scrapecreators-cli](../../watch/technical-fcf0bfc48ab0ce73e30a.md)
 - [web-scout-mcp](../../watch/technical-e54359e32dffb4db43b7.md)
-- [yt-dlp](../../watch/technical-511a5089717fad8aad51.md)
-- [ani-cli](../../watch/technical-2993f5bd5143a68eff85.md) — Fonction · CLI pour parcourir et visionner des anime via hianime.
-Avantages · Scrapes hianime pour accéder aux épisodes.
-Gain · Lancer des séances de visionnage sans navigateur.
-- [animdl](../../watch/technical-42965a7ae63080ec3407.md) — Fonction · Télécharge et stream des anime via des fournisseurs.
-Avantages · Supporte des paramètres de qualité et de plage d'épisodes.
-Gain · Lancer le streaming ou la téléchargement sans configuration.
+- [yt-dlp](../../watch/technical-511a5089717fad8aad51.md) — Fonction · Télécharger audio et vidéo depuis des milliers de sites.
+Avantages · Fork de youtube-dl, options de format, sous-titres et géorestriction.
+Gain · Récupérer une vidéo au format choisi en ligne de commande.
+- [ani-cli](../../watch/technical-2993f5bd5143a68eff85.md) — Fonction · Rechercher et lire des animés depuis le terminal.
+Avantages · Récupère les liens de diffusion depuis Miruro.
+Gain · Regarder un animé seul ou entre amis en ligne de commande.
+- [animdl](../../watch/technical-42965a7ae63080ec3407.md) — Fonction · Télécharger ou regarder des animés en ligne de commande.
+Avantages · Plusieurs fournisseurs, choix de qualité et du lecteur, intégration fzf.
+Gain · Récupérer une plage d'épisodes en une commande.
 - [mov-cli](../../watch/technical-9e0cc8c5c3c327b3c50b.md) — Fonction · Streamer des médias via des plugins.
 Avantages · Plugins externes pour scraping et lecture.
 Gain · Lancer une recherche et lecture en quelques commandes.
-- [Scrapling](../../watch/technical-a352cd98ee30cd20d69a.md) — Extrait des données depuis des pages web statiques ou dynamiques
-- [AICLIPS Studio](../../watch/technical-937b200dbfd957aae460.md) — Fonction · Extraire des highlights viraux de vidéos YouTube.
-Avantages · Gestion automatique des crédits et durées.
-Gain · Lancer la génération sans configuration complexe.
-- [Ominis-OSINT](../../watch/technical-4d65fd0e0a726a41e3d2.md) — Fonction · Recherche web et analyse de mentions.
-Avantages · Résultats complets avec métadonnées et URLs.
-Gain · Éviter de scraper manuellement les pages.
+- [Scrapling](../../watch/technical-a352cd98ee30cd20d69a.md) — Fonction · Extraire des données web en Python.
+Avantages · Requêtes HTTP, navigateurs furtifs, rotation de proxys, serveur MCP.
+Gain · Reprendre une exploration interrompue grâce aux sessions réutilisables.
+- [AICLIPS Studio](../../watch/technical-937b200dbfd957aae460.md) — Fonction · Extraire des extraits viraux de vidéos YouTube.
+Avantages · SaaS Next.js complet, formats TikTok, Reels et Shorts.
+Gain · Non établi par la source
 - [TikTok-User-Info-Scraper](../../watch/technical-0a0ff4b87cf292fe8c93.md) — Fonction · Récupérer les informations publiques d’un compte TikTok.
 Avantages · Sans connexion ni clé d’API ; abonnés, vidéos, mentions j’aime.
 Gain · Non établi par la source
@@ -53,9 +60,9 @@ Gain · Générer un rapport pour analyser les données.
 - [WebDiver](../../watch/technical-8a4e0d1ee4f13f3119dd.md) — Fonction · Extraire titres, liens, métadonnées et emails.
 Avantages · Analyser structure et flux d'informations.
 Gain · Identifier contacts et localiser serveurs ciblés.
-- [Cabal Stealth Checker](../../watch/technical-736ba7730a16f99e6717.md) — Fonction · Vérifie si un IP est un proxy, VPN, TOR ou serveur.
-Avantages · Détecte anonymat, type de réseau et fournisseur.
-Gain · Analyser rapidement un IP sans interface graphique.
+- [Cabal Stealth Checker](../../watch/technical-736ba7730a16f99e6717.md) — Fonction · Identifier si une adresse IP est proxy, VPN ou nœud TOR.
+Avantages · Outil terminal reposant sur proxycheck.io v3.
+Gain · Attribuer une IP en ligne de commande.
 - [H4X-Tools](../../watch/technical-2005809e9644ca2d23ec.md) — Fonction · Obtenir géolocalisation et informations réseau d’une adresse IP.
 Avantages · Données ASN, géolocalisation, opérateur mobile et détection d’anonymisation.
 Gain · Non établi par la source

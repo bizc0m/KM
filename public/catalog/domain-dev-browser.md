@@ -1,14 +1,14 @@
 # Outils de navigateur
 
-- [agent-browser](../../watch/technical-401c6af5b51d16a5ed2f.md) — Fonction · Automate le navigateur via des commandes CLI pour les agents AI.
-Avantages · Capture la page en texte compact avec des références d'éléments.
-Gain · Interagir directement sur les éléments via leurs références sans interface graphique.
-- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md) — Fonction · Extraire des données et automatiser des tâches web.
-Avantages · Gère HTTP, Puppeteer, Playwright et proxy.
-Gain · Lancer des crawlers sans config complexe.
-- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Extraire des données structurées ou contrôler un navigateur.
-Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
-Gain · Lancer des tâches de scraping sans configuration complexe.
+- [agent-browser](../../watch/technical-401c6af5b51d16a5ed2f.md) — Fonction · Piloter un navigateur depuis le shell pour agents IA.
+Avantages · CLI Rust native, page lue en arbre d'accessibilité avec références.
+Gain · Manipuler un élément par commande courte, navigateur maintenu ouvert.
+- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md) — Fonction · Explorer et extraire des données de sites web en Node.js.
+Avantages · Puppeteer, Playwright, Cheerio, JSDOM ou HTTP brut, rotation de proxys.
+Gain · Télécharger HTML, PDF et images pour alimenter un LLM.
+- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Explorer et extraire des données de sites web en Python.
+Avantages · BeautifulSoup, Parsel, Playwright ou HTTP brut, rotation de proxys incluse.
+Gain · Télécharger HTML, PDF et images depuis un même robot.
 - [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md) — Fonction · Automatiser des actions sur le navigateur.
 Avantages · Intégration avec NotePlan et GitHub.
 Gain · Exécuter des tâches sans interface graphique.

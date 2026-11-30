@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Cryptographie bas niveau en Python.  
-Avantages · Primitives sécurisées et API cohérente.  
-Gain · Installer en 1 commande, exécuter sans dépendances.
+Fonction · Fournir des primitives cryptographiques bas niveau en Python.
+Avantages · AES, RSA, HPKE et signatures post-quantiques ML-DSA, SLH-DSA.
+Gain · Chiffrer sans dépendre de bibliothèques système.
 
 ## Identité
 

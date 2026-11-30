@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécute des tâches de codage dans le terminal.  
-Avantages · Intégre les modèles de codage d'OpenAI.  
-Gain · Lancer des tâches sans interface graphique.
+Fonction · Coder avec l'agent OpenAI exécuté localement.
+Avantages · CLI, extension VS Code, Cursor, Windsurf ou application bureau.
+Gain · Non établi par la source
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Lancer des tâches sans interface graphique.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.coding domain.dev.quality domain.dev.ui compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.ai.agents.coding domain.dev.quality domain.dev.ui compatibility.interface.terminal compatibility.interface.desktop source.noteplan source.github source.x lifecycle.active
 - Sujets : Intelligence artificielle > Agents IA > Agents de développement ; Développement logiciel > Qualité du code ; Développement logiciel > Conception d’interfaces
-- Compatibilités : Interfaces > Terminal
+- Compatibilités : Interfaces > Terminal ; Interfaces > Application de bureau
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

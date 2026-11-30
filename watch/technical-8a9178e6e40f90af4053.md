@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Bot de trading sur Interactive Brokers pour événements financiers.  
-Avantages · Stratégies prédéfinies : sniper, farming, market making.  
-Gain · Lancer des trades en mode simulation avant déploiement réel.
+Fonction · Décrire les stratégies prévues pour Interactive Brokers ForecastTrader.
+Avantages · Adaptateur pas encore branché ; code dans la boîte à outils principale.
+Gain · Non établi par la source
 
 ## Métadonnées
 

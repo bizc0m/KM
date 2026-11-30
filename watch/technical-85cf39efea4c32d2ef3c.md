@@ -10,9 +10,9 @@
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Segmenter du texte chinois en mots avec Python.
+Avantages · Quatre modes de segmentation, dictionnaire personnalisé, licence MIT.
+Gain · Préparer du texte chinois pour analyse ou moteur de recherche.
 
 ## Identité
 

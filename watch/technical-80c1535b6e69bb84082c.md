@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Crée des modèles 3D à partir d'images avec des modèles pré-entraînés.
+Fonction · Générer des actifs 3D par génération procédurale inverse.
+Avantages · Approche par diffusion, article CVPR 2025.
+Gain · Non établi par la source
 
 ## Identité
 

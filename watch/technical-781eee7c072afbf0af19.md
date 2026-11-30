@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Lire et écrire des fichiers QDA de KaleidaGraph.  
-Avantages · Support Python 3.14 et NumPy 2.4.0.  
-Gain · Générer des fichiers QDA avec des données et en-têtes.
+Fonction · Lire et écrire les fichiers QDA de KaleidaGraph 3.x.
+Avantages · Bibliothèque Python BSD, plus développée activement.
+Gain · Non établi par la source
 
 ## Identité
 

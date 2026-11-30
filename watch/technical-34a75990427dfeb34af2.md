@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Éditer des images matricielles et vectorielles dans le navigateur.
+Avantages · Ouvre PSD, AI, Sketch, XCF, FIG et formats RAW comme DNG.
+Gain · Modifier un fichier PSD sans installer de logiciel.
 
 ## Identité
 

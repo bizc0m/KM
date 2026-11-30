@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Recherche de contenu viral via des filtres d'engagement
+Fonction · Rechercher et analyser des contenus X depuis un agent MCP.
+Avantages · Lecture seule via twitterapi.io, aucune publication ni message privé.
+Gain · Repérer contenus viraux et tendances sans quitter Claude ou Cursor.
 
 ## Identité
 

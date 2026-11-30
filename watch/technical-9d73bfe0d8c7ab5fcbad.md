@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Découper de longues vidéos en Shorts, TikToks et Reels.
+Avantages · Licence MIT, auto-hébergeable par Docker, API et serveur MCP.
+Gain · Produire des clips verticaux sans filigrane en auto-hébergement.
 
 ## Identité
 
@@ -31,9 +31,10 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai domain.media.video domain.communication capability.automation.publish capability.generate.video source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle ; Audio, vidéo et création > Vidéo ; Communication et publication
-- Fonctions : Automatiser des actions > Publier sur plusieurs réseaux ; Générer des contenus > Générer une vidéo
+- Identifiants : domain.media.video domain.communication domain.infrastructure.deployment domain.ai.agents.integration capability.automation.publish capability.generate.video capability.edit.video compatibility.protocol.mcp source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Vidéo ; Communication et publication ; Infrastructure > Déploiement et hébergement ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents
+- Fonctions : Automatiser des actions > Publier sur plusieurs réseaux ; Générer des contenus > Générer une vidéo ; Monter une vidéo
+- Compatibilités : Protocoles > MCP
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

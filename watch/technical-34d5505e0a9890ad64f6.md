@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Orchestre 200+ modèles AI pour générer des campagnes graphiques
+Fonction · Produire affiches, kits de marque et publicités via un agent IA.
+Avantages · Orchestration de plus de 200 modèles d'image et vidéo, licence MIT.
+Gain · Assembler une campagne créative complète en auto-hébergement.
 
 ## Identité
 
@@ -29,9 +31,9 @@ Orchestre 200+ modèles AI pour générer des campagnes graphiques
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents domain.media.video domain.media.image capability.generate.video source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA ; Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Images et graphisme
-- Fonctions : Générer des contenus > Générer une vidéo
+- Identifiants : domain.media.video domain.media.image domain.infrastructure.deployment domain.ai.agents.orchestration capability.generate.video capability.automation.orchestrate source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Images et graphisme ; Infrastructure > Déploiement et hébergement ; Intelligence artificielle > Agents IA > Orchestration des agents
+- Fonctions : Générer des contenus > Générer une vidéo ; Automatiser des actions > Coordonner des agents
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

@@ -18,22 +18,24 @@ Gain · Lancer des trades en mode simulation avant de déployer.
 - [Fanatics Markets Trading Bot](../../watch/technical-b837a3f7fa0f746e59c5.md) — Fonction · Exécuter des trades sur Fanatics Markets via un moteur partagé.
 Avantages · Adapte aux sports et loisirs avec un moteur de risque unifié.
 Gain · Lancer des trades en mode simulation avant de déployer en live.
-- [Hedgehog Markets Trading Bot](../../watch/technical-2c77d6ac468e756216f6.md) — Fonction · Bot de trading sur Solana et plateformes sociales.
-Avantages · Stratégies prédéfinies : copy trading, arbitrage directionnel.
-Gain · Lancer des tests en mode simulateur avant déploiement.
-- [Hermes WeatherBot](../../watch/technical-4f5360b51f5e48b701f2.md) — Fonction · Analyse les prévisions météo pour détecter les écarts de prix sur Polymarket.
-Avantages · Calcul de valeur attendue et ajustement automatique du risque.
-Gain · Exécuter des paris sans intervention humaine, en temps réel.
-- [Interactive Brokers ForecastTrader](../../watch/technical-8a9178e6e40f90af4053.md) — Fonction · Bot de trading sur Interactive Brokers pour événements financiers.
-Avantages · Stratégies prédéfinies : sniper, farming, market making.
-Gain · Lancer des trades en mode simulation avant déploiement réel.
-- [Kelly Weather Trading Bot](../../watch/technical-3de5fe321bc7be772fd3.md) — Fonction · Bot de trading météo sur Polymarket.
-Avantages · Analyse prédictions NWS et simulateur de trades.
-Gain · Lancer des trades avec seuils et balances définis.
+- [Hedgehog Markets Trading Bot](../../watch/technical-2c77d6ac468e756216f6.md) — Fonction · Décrire les stratégies prévues pour Hedgehog Markets sur Solana.
+Avantages · Copie de transactions et arbitrage directionnel, adaptateur pas encore branché.
+Gain · Non établi par la source
+- [Hermes WeatherBot](../../watch/technical-4f5360b51f5e48b701f2.md) — Fonction · Parier sur des marchés Polymarket mal cotés grâce à la météo.
+Avantages · Prévisions ECMWF, auto-amélioration via le cadre Hermes Agent.
+Gain · Non établi par la source
+- [Interactive Brokers ForecastTrader](../../watch/technical-8a9178e6e40f90af4053.md) — Fonction · Décrire les stratégies prévues pour Interactive Brokers ForecastTrader.
+Avantages · Adaptateur pas encore branché ; code dans la boîte à outils principale.
+Gain · Non établi par la source
+- [Kelly Weather Trading Bot](../../watch/technical-3de5fe321bc7be772fd3.md) — Fonction · Repérer les marchés météo mal cotés sur Polymarket.
+Avantages · Prévisions NWS et dimensionnement par critère de Kelly.
+Gain · Simuler les transactions dans simulation.json pour affiner sa stratégie.
 - [Oddpool](../../watch/technical-e966a9e737e6ac681d51.md) — Fonction · Aggregateur de données de marchés de prévision.
 Avantages · Données en temps réel, liquidité, arbitrage.
 Gain · Analyser et trader sans attendre les plateformes.
-- [polymarket_lp_tool](../../watch/technical-2d1ac4652650774f6f7f.md) — Le bot gère les ordres et ajuste les prix.
+- [polymarket_lp_tool](../../watch/technical-2d1ac4652650774f6f7f.md) — Fonction · Surveiller et réajuster ses ordres ouverts sur Polymarket.
+Avantages · Garde, annule ou replace selon carnet d'ordres et demi-largeur incitative.
+Gain · Maintenir ses ordres manuels éligibles aux récompenses de liquidité.
 - [prediction-markets-trading-bot-toolkits](../../watch/technical-e7e75eb94cdcb10fd9a8.md) — Fonction · Exécute des stratégies de trading sur des marchés de prévision.
 Avantages · Adapte un seul moteur à plusieurs plateformes via des adaptateurs.
 Gain · Lancer des trades sans réécrire le code pour chaque marché.
@@ -46,15 +48,15 @@ Gain · Analyser les comportements et prix en temps réel sans dépendances exte
 - [Polymarket Trading Bot](../../watch/technical-b7dba4ff7fb5c82d8a8c.md) — Fonction · Exécute des stratégies de trading sur Polymarket et d'autres marchés.
 Avantages · Adapte aux marchés via un seul adaptateur.
 Gain · Lancer des stratégies sans réécrire le bot.
-- [Projection Finance Trading Bot](../../watch/technical-9430291e7ebea78d5bfa.md) — Fonction · Exécute des stratégies de trading sur des marchés de prévision.
-Avantages · Adapte aux marchés Predict.fun et Polymarket.
-Gain · Lancer des tests de trading sans dépenser de capital.
+- [Projection Finance Trading Bot](../../watch/technical-9430291e7ebea78d5bfa.md) — Fonction · Décrire les stratégies prévues pour Projection Finance.
+Avantages · Adaptateur pas encore branché ; code dans la boîte à outils principale.
+Gain · Non établi par la source
 - [polymarket-mcp-server](../../watch/technical-dabb4187a6c2e7d576c7.md) — Fonction · Server pour trader, analyser et gérer des positions sur Polymarket.
 Avantages · Outils AI pour analyse, ordres et gestion de portefeuille.
 Gain · Exécuter des ordres sans interface, gérer des positions en temps réel.
 - [automated-trading-system-kalshi-weather-model](../../watch/technical-4c3271bfa169fba76b45.md) — Fonction · Prédire la température maximale quotidienne via XGBoost.
 Avantages · Optimisation des hyperparamètres pour réduire l'erreur MSE.
 Gain · Automatiser les trades via l'API Kalshi avec des prédictions.
-- [polymarket-kalshi-weather-bot](../../watch/technical-83811fe337d142092d4c.md) — Fonction · Bot de trading sur des marchés de prévision météo et BTC.
-Avantages · Analyse microstructure BTC + prévisions météo probabilistes.
-Gain · Lancer des trades en temps réel sans API payante.
+- [polymarket-kalshi-weather-bot](../../watch/technical-83811fe337d142092d4c.md) — Fonction · Repérer des écarts de prix sur Kalshi et Polymarket.
+Avantages · Microstructure BTC à 5 minutes et prévisions météo d'ensemble.
+Gain · Suivre les stratégies dans un tableau de bord React.

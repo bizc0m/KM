@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Détecte les bots sur les applications web sans serveur.
+Fonction · Détecter les robots dans une application web.
+Avantages · Exécution côté navigateur, sans serveur, licence MIT.
+Gain · Repérer les outils d'automatisation sans service payant.
 
 ## Métadonnées
 
@@ -25,9 +27,9 @@ Détecte les bots sur les applications web sans serveur.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure domain.security.web capability.security.detectbots source.raindrop source.github lifecycle.active
+- Identifiants : domain.infrastructure domain.security.web capability.security.detectbots capability.automation source.raindrop source.github lifecycle.active
 - Sujets : Infrastructure ; Cybersécurité > Sécurité web
-- Fonctions : Détecter les bots
+- Fonctions : Détecter les bots ; Automatiser des actions
 - Provenance : Raindrop ; GitHub
 - État : Actif
 

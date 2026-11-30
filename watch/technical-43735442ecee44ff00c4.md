@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Retoucher des photos dans le navigateur.
+Avantages · Traitement local sur processeur et GPU, aucun envoi de fichiers.
+Gain · Éditer une image sans installer de logiciel.
 
 ## Métadonnées
 
@@ -25,8 +25,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified source.noteplan lifecycle.active
-- Sujets : À qualifier
+- Identifiants : domain.media.image source.noteplan lifecycle.active
+- Sujets : Audio, vidéo et création > Images et graphisme
 - Provenance : NotePlan Calendar
 - État : Actif
 

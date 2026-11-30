@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Interface Python pour ICSx64.dll d'analyse de données fluorescence.  
-Avantages · Analyse 1D/2D/3D de corrélations et MSD avec bibliothèque Intel.  
-Gain · Exécuter des calculs scientifiques sans compiler du code C++.
+Fonction · Interfacer Python avec la bibliothèque ICSx64.dll.
+Avantages · Auto et intercorrélation 1D, 2D, 3D de séries de fluorescence.
+Gain · Analyser des séries temporelles de fluorescence depuis Python.
 
 ## Identité
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · CLI pour parcourir et visionner des anime via hianime.  
-Avantages · Scrapes hianime pour accéder aux épisodes.  
-Gain · Lancer des séances de visionnage sans navigateur.
+Fonction · Rechercher et lire des animés depuis le terminal.
+Avantages · Récupère les liens de diffusion depuis Miruro.
+Gain · Regarder un animé seul ou entre amis en ligne de commande.
 
 ## Identité
 

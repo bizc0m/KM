@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Évalue les agents de recherche profonde via RACE et FACT.
-Avantages · Comparaison des performances avec des modèles GPT-5.5 et Gemini.
-Gain · Soumettre des résultats pour obtenir un classement officiel.
+Fonction · Évaluer les agents de recherche approfondie.
+Avantages · Évaluations RACE et FACT avec juge officiel.
+Gain · Non établi par la source
 
 ## Identité
 

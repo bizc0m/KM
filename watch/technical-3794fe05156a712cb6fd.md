@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Convertir du texte ou des images en vidéos longues.
+Fonction · Générer des vidéos depuis texte, image ou vidéo existante.
+Avantages · Modèle de 13,6 milliards de paramètres, architecture unique multi-tâches.
+Gain · Produire de longues vidéos avec un seul modèle.
 
 ## Métadonnées
 

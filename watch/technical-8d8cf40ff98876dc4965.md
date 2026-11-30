@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Génère des vidéos avec un visage animé à partir d'un sujet.  
-Avantages · Utilise GPT pour le script, gTTS pour la voix, SadTalker pour l'animation.  
-Gain · Créer une vidéo complète en quelques étapes sans visage réel.
+Fonction · Générer des vidéos d'avatar parlant depuis un sujet.
+Avantages · Script OpenAI GPT, voix gTTS et animation SadTalker.
+Gain · Produire une vidéo complète en un seul enchaînement.
 
 ## Métadonnées
 

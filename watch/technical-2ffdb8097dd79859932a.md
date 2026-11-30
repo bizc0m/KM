@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Remplace Playwright/Puppeteer pour naviguer en mode furtif.  
-Avantages · Passe 50+ tests de détection anti-bot.  
-Gain · Lancer des tâches sans config, avec un seul import.
+Fonction · Fournir un Chromium modifié contre la détection de robots.
+Avantages · Empreintes modifiées au niveau du code source C++.
+Gain · Remplacer Playwright ou Puppeteer en changeant seulement l'import.
 
 ## Identité
 

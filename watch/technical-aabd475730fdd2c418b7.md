@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécute l'API WhatsApp sur un serveur interne.  
-Avantages · Nécessite pas de dépendre de tiers.  
-Gain · Éviter l'utilisation de services externes.
+Fonction · Exposer une API WhatsApp sur son propre serveur.
+Avantages · Multi-comptes, webhooks authentifiés, tableau de bord React.
+Gain · Envoyer des messages sans payer à l'unité.
 
 ## Métadonnées
 

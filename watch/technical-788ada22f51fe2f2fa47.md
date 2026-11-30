@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Génère des vidéos à partir d'images ou de textes avec LTX-2.
-Avantages · Intègre des modèles pré-entraînés et des workflows prêts à l'emploi.
-Gain · Lancer des tâches de génération sans configuration complexe.
+Fonction · Étendre ComfyUI pour le modèle vidéo LTX-2.
+Avantages · Nœuds et flux supplémentaires en plus de l'intégration native.
+Gain · Non établi par la source
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Lancer des tâches de génération sans configuration complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.video domain.media.image capability.generate.video capability.generate.image source.noteplan source.github source.x lifecycle.active
-- Sujets : Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Images et graphisme
-- Fonctions : Générer des contenus > Générer une vidéo ; Générer des contenus > Générer une image
+- Identifiants : domain.media.video capability.generate.video source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Vidéo
+- Fonctions : Générer des contenus > Générer une vidéo
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

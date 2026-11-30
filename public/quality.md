@@ -1,12 +1,12 @@
 # Qualité des fiches KM
 
-853 fiches publiées. 4 corrections sémantiques explicitement vérifiées. 805 fiches ont au moins un point à qualifier ; les critères se chevauchent.
+853 fiches publiées. 4 corrections sémantiques explicitement vérifiées. 803 fiches ont au moins un point à qualifier ; les critères se chevauchent.
 
 - Sources : aucun plafond silencieux ; toutes les références publiques autorisées restent accessibles dans le détail.
 - Doublons de dépôt principal identifié : 0 groupe(s). Ce compte ne certifie pas toutes les identités encore inconnues.
-- interest-missing : 101
-- keywords-missing : 125
-- domain-unqualified : 176
+- interest-missing : 45
+- keywords-missing : 118
+- domain-unqualified : 168
 - primary-identity-unqualified : 23
 - nature-unqualified : 795
 

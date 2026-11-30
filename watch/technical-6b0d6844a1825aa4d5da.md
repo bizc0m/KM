@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Effectuer des recherches web depuis Claude via MCP.
+Avantages · Recherche Google, extraction de pages, captures d'écran.
+Gain · Suivre les pages visitées et requêtes d'une session.
 
 ## Identité
 
@@ -31,8 +31,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure domain.data.web domain.ai.agents.integration capability.scraping compatibility.protocol.mcp source.noteplan source.github source.x lifecycle.active
-- Sujets : Infrastructure ; Données et connaissances > Collecte web ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents
+- Identifiants : domain.infrastructure domain.data.web domain.ai.agents.integration domain.dev.desktop capability.scraping compatibility.protocol.mcp source.noteplan source.github source.x lifecycle.active
+- Sujets : Infrastructure ; Données et connaissances > Collecte web ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents ; Développement logiciel > Applications et interfaces de bureau
 - Fonctions : Extraire des données web
 - Compatibilités : Protocoles > MCP
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter

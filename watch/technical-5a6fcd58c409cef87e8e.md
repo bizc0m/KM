@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Gère les attributs étendus des fichiers sans dépendance externe.
+Fonction · Accéder aux attributs étendus du système de fichiers en Python.
+Avantages · Module d'extension Python, compatible PyPy.
+Gain · Non établi par la source
 
 ## Identité
 

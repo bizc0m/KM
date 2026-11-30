@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère les agents AI pour tâches spécifiques.  
-Avantages · Intégration de modèles et outils de recherche.  
-Gain · Lancer des workflows sans configuration complexe.
+Fonction · Recenser des dépôts IA open source par catégorie.
+Avantages · Agents, cadres d'agents, applications LLM et serveurs MCP.
+Gain · Trouver un dépôt open source selon son usage.
 
 ## Métadonnées
 
@@ -25,8 +25,9 @@ Gain · Lancer des workflows sans configuration complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents domain.ai.llm domain.dev.quality source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA ; Intelligence artificielle > Modèles de langage ; Développement logiciel > Qualité du code
+- Identifiants : domain.ai.llm domain.dev.quality domain.infrastructure domain.ai.agents.integration compatibility.protocol.mcp source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Modèles de langage ; Développement logiciel > Qualité du code ; Infrastructure ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents
+- Compatibilités : Protocoles > MCP
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

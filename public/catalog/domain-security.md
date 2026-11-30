@@ -3,16 +3,19 @@
 - [android-security-awesome](../../watch/technical-217eac1f0a13e9255392.md) — Fonction · Recenser des ressources de sécurité Android.
 Avantages · Analyseurs en ligne, publications, exploits et vulnérabilités.
 Gain · Trouver un outil d’analyse d’app Android par catégorie.
+- [mitmproxy](../../watch/technical-a5fbf010e2dbefb1d73d.md) — Fonction · Intercepter et inspecter le trafic HTTP, chiffré ou non.
+Avantages · Console interactive, version ligne de commande et interface web.
+Gain · Déboguer des échanges HTTP/2 et WebSockets.
 - [x64dbg](../../watch/technical-c7bd63cd66a1c90c4285.md)
 - [Anthropic-Cybersecurity-Skills](../../watch/technical-a2235eb2a97eb8aaa5cb.md) — Fonction · Mappage des compétences en cybersécurité aux frameworks MITRE.
 Avantages · Alignement des compétences avec des modèles de menace standardisés.
 Gain · Adapter les agents IA à des scénarios de sécurité spécifiques.
-- [Bark](../../watch/technical-994bb8c95881181b98b3.md) — Fonction · Envoyer des notifications personnalisées sur iPhone.
-Avantages · Supporte les groupes et les sons personnalisés.
-Gain · Lancer des tâches sans interface graphique.
-- [CloakBrowser](../../watch/technical-2ffdb8097dd79859932a.md) — Fonction · Remplace Playwright/Puppeteer pour naviguer en mode furtif.
-Avantages · Passe 50+ tests de détection anti-bot.
-Gain · Lancer des tâches sans config, avec un seul import.
+- [Bark](../../watch/technical-994bb8c95881181b98b3.md) — Fonction · Envoyer des notifications iOS par simple requête URL.
+Avantages · Repose sur APNs, serveur auto-hébergeable, notifications chiffrées.
+Gain · Recevoir alertes critiques et groupées sans vider la batterie.
+- [CloakBrowser](../../watch/technical-2ffdb8097dd79859932a.md) — Fonction · Fournir un Chromium modifié contre la détection de robots.
+Avantages · Empreintes modifiées au niveau du code source C++.
+Gain · Remplacer Playwright ou Puppeteer en changeant seulement l'import.
 - [PromptZero](../../watch/technical-ca7cb887e2ca56aa74cb.md) — Protection des données sensibles avant l'envoi vers un API non contrôlé
 - [undetected-chromedriver](../../watch/technical-270127c4040820721fee.md) — Fonction · Piloter Chrome avec Selenium sans déclencher les anti-bots.
 Avantages · Pilote téléchargé et corrigé automatiquement ; Brave et Chromium.
@@ -26,13 +29,15 @@ Gain · Exécuter des requêtes rapidement, traiter des fichiers divers.
 - [Eyes](../../watch/technical-acd9eb29cb67574c16ec.md) — Fonction · Rechercher des comptes existants à partir d'une adresse email.
 Avantages · Analyse des profils sans alerte du ciblé.
 Gain · Identifier des comptes via reconnaissance faciale sur GitHub.
-- [FreeLLMAPI](../../watch/technical-812162d99641f3f436b1.md)
+- [FreeLLMAPI](../../watch/technical-812162d99641f3f436b1.md) — Fonction · Router ses questions vers des modèles IA gratuits sur mobile.
+Avantages · Choix automatique d'un modèle avec quota, bascule si occupé.
+Gain · Ajouter ses clés Google AI Studio, Groq ou Cerebras.
 - [google_dorker](../../watch/technical-d924e27b47fa985d6e04.md) — Fonction · Ouvrir des requêtes Google Dork aléatoires ou personnalisées.
 Avantages · Fournir des exemples de requêtes pour l'OSINT et l'apprentissage.
 Gain · Lancer des recherches sans saisir manuellement les requêtes.
-- [Ominis-OSINT](../../watch/technical-4d65fd0e0a726a41e3d2.md) — Fonction · Recherche web et analyse de mentions.
-Avantages · Résultats complets avec métadonnées et URLs.
-Gain · Éviter de scraper manuellement les pages.
+- [Ominis-OSINT](../../watch/technical-4d65fd0e0a726a41e3d2.md) — Fonction · Rechercher les mentions en ligne d'une requête ou d'un pseudonyme.
+Avantages · Interroge Google, extrait titres et URL, licence MIT.
+Gain · Cartographier profils sociaux et forums liés à un pseudonyme.
 - [OSINT Cabal Live Center](../../watch/technical-1049081f67e5576ca9e6.md) — Fonction · Pister une adresse électronique en OSINT avec Zehef.
 Avantages · Comptes compromis, réseaux sociaux et variantes d’adresse.
 Gain · Non établi par la source
@@ -40,35 +45,40 @@ Gain · Non établi par la source
 Avantages · Fonctionnalités de suivi en temps réel et analyse de réseau.
 Gain · Comparer des comptes pour identifier des connexions partagées.
 - [SubCat](../../watch/technical-c67a2647c3e09c338891.md) — Découvre des sous-domaines et génère des rapports web avec captures d'écran.
-- [TeleGramSint](../../watch/technical-57e845072d92fede6967.md) — Fonction · Recherche d'informations sur des comptes et canaux Telegram.
-Avantages · Utilisation de plusieurs APIs avec suivi d'usage.
-Gain · Exécuter des requêtes sans configuration complexe.
+- [TeleGramSint](../../watch/technical-57e845072d92fede6967.md) — Fonction · Collecter des renseignements sur Telegram via plusieurs API.
+Avantages · Recherches gratuites automatisées et opérations payantes à l'unité.
+Gain · Suivre l'usage des API depuis un seul outil terminal.
 - [WhatsMyName](../../watch/technical-d6babbc48c72c3692516.md) — Fonction · Vérifie l'existence d'un nom d'utilisateur sur des sites web.
 Avantages · Données actualisées et structurées pour des recherches précises.
 Gain · Éviter des faux positifs en utilisant des critères de validation clairs.
 - [Cabal Proxy Harvester](../../watch/technical-dee6cae45f8c3798057c.md) — Fonction · Collecte et vérification continue de proxys HTTP/SOCKS5.
 Avantages · Tests parallèles et sauvegarde des proxys validés.
 Gain · Lancer la collecte sans configuration complexe.
-- [Cabal Stealth Checker](../../watch/technical-736ba7730a16f99e6717.md) — Fonction · Vérifie si un IP est un proxy, VPN, TOR ou serveur.
-Avantages · Détecte anonymat, type de réseau et fournisseur.
-Gain · Analyser rapidement un IP sans interface graphique.
-- [Cabal Weather Check](../../watch/technical-a194ad9339f6df4c73ea.md) — Fonction · Recherche météo via API NWS avec alertes, prévisions, observations.
-Avantages · Données en temps réel sans clé API, interface terminal.
-Gain · Lancer des requêtes météo sans configuration complexe.
+- [Cabal Stealth Checker](../../watch/technical-736ba7730a16f99e6717.md) — Fonction · Identifier si une adresse IP est proxy, VPN ou nœud TOR.
+Avantages · Outil terminal reposant sur proxycheck.io v3.
+Gain · Attribuer une IP en ligne de commande.
+- [Cabal Weather Check](../../watch/technical-a194ad9339f6df4c73ea.md) — Fonction · Consulter l'API du National Weather Service en terminal.
+Avantages · Sans clé API, alertes par État, zone et région marine.
+Gain · Obtenir prévisions sur 7 jours et alertes en ligne de commande.
 - [CoronavirOSINT](../../watch/technical-19c0251e942e91d7ee33.md) — Fonction · Suivre les données mondiales COVID-19 depuis le terminal.
 Avantages · Surveillance en temps réel et analyses comparatives par pays.
 Gain · Non établi par la source
-- [Sublist3r](../../watch/technical-91a4ed33e0fa4b66d349.md) — Fonction · Enumère des sous-domaines via des moteurs de recherche.
-Avantages · Intègre subbrute pour force brute avec liste de mots.
-Gain · Lancer l'analyse de sous-domaines sans configuration complexe.
+- [Protintelligence](../../watch/technical-3c2306185b130359af3a.md) — Fonction · Collecter des informations sur des utilisateurs Protonmail.
+Avantages · Script Python destiné à la communauté OSINT.
+Gain · Confirmer qu'un domaine personnalisé passe par Protonmail pour ses courriels.
+- [Sublist3r](../../watch/technical-91a4ed33e0fa4b66d349.md) — Fonction · Énumérer les sous-domaines d'un site.
+Avantages · Moteurs Google, Bing, Baidu et sources Virustotal, DNSdumpster.
+Gain · Compléter la recherche par force brute via subbrute.
 - [VIN-Number-OSINT](../../watch/technical-ca8e59013ec56e1d2be5.md) — Analyse VIN pour extraire données techniques et de fabrication
-- [Web-Check](../../watch/technical-654478eba9c74251531f.md) — Fonction · Analyse technique d'un site web pour détecter des vulnérabilités.
-Avantages · Intègre des API pour vérifier la sécurité et les serveurs.
-Gain · Lancer une analyse sans configuration complexe.
+- [Web-Check](../../watch/technical-654478eba9c74251531f.md) — Fonction · Auditer un site web par renseignement en sources ouvertes.
+Avantages · Outil tout-en-un, déployable sur Netlify, Vercel ou Docker.
+Gain · Réunir en une vue les informations publiques d'un site.
 - [H4X-Tools](../../watch/technical-2005809e9644ca2d23ec.md) — Fonction · Obtenir géolocalisation et informations réseau d’une adresse IP.
 Avantages · Données ASN, géolocalisation, opérateur mobile et détection d’anonymisation.
 Gain · Non établi par la source
-- [Faker](../../watch/technical-72da768867f7d20473e6.md) — Génère des données fictives pour remplir des bases de données
+- [Faker](../../watch/technical-72da768867f7d20473e6.md) — Fonction · Générer de fausses données en PHP.
+Avantages · Formateurs personnes, adresses, téléphones, sociétés ; projet archivé.
+Gain · Remplir une base pour tests de charge ou anonymiser des données.
 - [Analyse et détection du malware sur macOS](../../watch/technical-53b65313df1efd7a5d72.md) — Fonction · Analyser les processus pour détecter des anomalies.
 Avantages · Identifier des comportements suspects en temps réel.
 Gain · Éviter les attaques malveillantes sans expertise technique.
@@ -81,9 +91,9 @@ Gain · Lancer des vidéos directement depuis le navigateur.
 - [OpenOSINT](../../watch/technical-0be614d8a1eb180e4b8a.md) — Fonction · Orchestre des recherches OSINT avec modèle LLM.
 Avantages · Génère rapport structuré à partir de sources ouvertes.
 Gain · Éviter de compiler manuellement des informations.
-- [pycryptodome](../../watch/technical-a5feada860be84441918.md) — Fonction · Cryptographie bas niveau en Python.
-Avantages · Primitives sécurisées et API cohérente.
-Gain · Installer en 1 commande, exécuter sans dépendances.
+- [pycryptodome](../../watch/technical-a5feada860be84441918.md) — Fonction · Fournir des primitives cryptographiques bas niveau en Python.
+Avantages · AES, RSA, HPKE et signatures post-quantiques ML-DSA, SLH-DSA.
+Gain · Chiffrer sans dépendre de bibliothèques système.
 - [realm-swift](../../watch/technical-2174eaf93f622d57be86.md) — Fonction · Stocker des données dans une base locale sur iOS et macOS.
 Avantages · Modèle objet sans ORM, conçu pour l’usage hors ligne.
 Gain · Garder une app fonctionnelle sans connexion réseau.
@@ -106,7 +116,9 @@ Gain · Éviter les outils payants pour obtenir des informations IP.
 - [Aliens_eye](../../watch/technical-b36267bf0446d3c6c504.md) — Fonction · Collecte d'informations via 840 plateformes.
 Avantages · Analyse de données en temps réel avec IA.
 Gain · Identifier des menaces sans outil externe.
-- [BotD](../../watch/technical-5de7dfd42a2301a6c06e.md) — Détecte les bots sur les applications web sans serveur.
+- [BotD](../../watch/technical-5de7dfd42a2301a6c06e.md) — Fonction · Détecter les robots dans une application web.
+Avantages · Exécution côté navigateur, sans serveur, licence MIT.
+Gain · Repérer les outils d'automatisation sans service payant.
 - [ECC](../../watch/technical-cac46266b186a438c4a0.md) — Fonction · Détecter des vulnérabilités et étendre les compétences des agents IA.
 Avantages · Intégration de tests de sécurité et de compétences prédéfinies.
 Gain · Éviter des tests manuels, accélérer l'apprentissage des agents.
@@ -119,14 +131,17 @@ Gain · Accéder rapidement à des informations sans partage.
 - [OpenCodeReview](../../watch/technical-2c64eee2496753661f63.md) — Fonction · Détecter vulnérabilités et erreurs de code.
 Avantages · Analyse automatisée avec IA pour tests de sécurité.
 Gain · Éviter les failles critiques sans expertise manuelle.
-- [OSINT & Recon Toolkit avec Installateur Unifié](../../watch/technical-54ff5f7d00072879cc4b.md) — Fonction · Installe des outils OSINT et de sécurité sur plusieurs systèmes.
-Avantages · Intégration de sources comme GitHub et Raindrop.
-Gain · Éviter la configuration manuelle des outils OSINT.
+- [OSINT & Recon Toolkit avec Installateur Unifié](../../watch/technical-54ff5f7d00072879cc4b.md) — Fonction · Installer plus de 750 outils de renseignement en sources ouvertes.
+Avantages · Installateurs en une commande pour Kali, Debian, Ubuntu et Termux.
+Gain · Non établi par la source
 - [Osintgram v2.0](../../watch/technical-e95daab6824047f93490.md) — Fonction · Collecte de données publiques d’un compte Instagram via son pseudo.
 Avantages · Analyse des interactions et métadonnées des publications.
 Gain · Éviter de scraper manuellement les informations du compte.
 - [Outils de cybersécurité basés sur l'IA pour les développeurs](../../watch/technical-266021fd17b5258b3da7.md) — Fonction · Recenser sept outils IA de cybersécurité.
 Avantages · PentestGPT, BurpGPT, Garak, Lakera Guard : offensif, défensif, LLM.
+Gain · Non établi par la source
+- [Qwen3.8-27B-Uncensored-Cyber](../../watch/technical-40c6bcb62189c3a832b0.md) — Fonction · Fournir des quantifications GGUF d'un modèle Qwen orienté cybersécurité.
+Avantages · Matrice d'importance calibrée sur du trafic réel de codage agentique.
 Gain · Non établi par la source
 - [ShadowDorks](../../watch/technical-007dad49f4c2947287e5.md) — Fonction · Générer des Google dorks pour un domaine cible.
 Avantages · Plus de 1000 requêtes : sous-domaines, panneaux exposés, fuites d’API.

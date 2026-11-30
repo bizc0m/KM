@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Extraire des highlights viraux de vidéos YouTube.  
-Avantages · Gestion automatique des crédits et durées.  
-Gain · Lancer la génération sans configuration complexe.
+Fonction · Extraire des extraits viraux de vidéos YouTube.
+Avantages · SaaS Next.js complet, formats TikTok, Reels et Shorts.
+Gain · Non établi par la source
 
 ## Identité
 

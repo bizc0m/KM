@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Prendre des notes dans un panneau latéral sur Mac.
+Avantages · Bloc-notes escamotable pour idées, tâches et liens.
+Gain · Noter sans changer d'application.
 
 ## Métadonnées
 

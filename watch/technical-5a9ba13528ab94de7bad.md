@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère les métadonnées audio avec Python.  
-Avantages · Supporte divers formats et ID3v2.  
-Gain · Modifier tags sans changer le fichier audio.
+Fonction · Lire et modifier les métadonnées de fichiers audio.
+Avantages · FLAC, MP3, MP4, Ogg, AIFF et toutes versions ID3v2.
+Gain · Éditer les étiquettes ID3 ou APEv2 quel que soit le format.
 
 ## Identité
 

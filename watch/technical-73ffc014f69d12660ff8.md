@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Génère des vidéos à partir de prompts textuels ou multimodaux
+Fonction · Rassembler prompts et guide pour l'API Seedance 2.5.
+Avantages · Couvre 72 routes, contrôles de caméra, accès via MuAPI.
+Gain · Rédiger un prompt vidéo Seedance à partir d'exemples.
 
 ## Identité
 

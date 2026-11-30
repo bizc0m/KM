@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Générer vidéo à partir de texte, image ou mouvement.  
-Avantages · API unifiée pour différents workflows.  
-Gain · Lancer création vidéo sans configuration complexe.
+Fonction · Comparer les modes vidéo Kling via l'API unifiée Muapi.
+Avantages · Texte vers vidéo, image vers vidéo et contrôle du mouvement.
+Gain · Non établi par la source
 
 ## Identité
 

@@ -10,8 +10,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Traiter des images en Python.
+Avantages · Fork de PIL, large prise en charge de formats de fichiers.
 Gain · Non établi par la source
 
 ## Identité

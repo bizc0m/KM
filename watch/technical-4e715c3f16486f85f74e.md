@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Convertir du texte en phonèmes pour modèles Kokoro.
+Avantages · Moteur G2P avec repli optionnel sur espeak.
+Gain · Choisir anglais américain ou britannique, avec ou sans transformeur.
 
 ## Identité
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Télécharger audio et vidéo depuis des milliers de sites.
+Avantages · Fork de youtube-dl, options de format, sous-titres et géorestriction.
+Gain · Récupérer une vidéo au format choisi en ligne de commande.
 
 ## Identité
 

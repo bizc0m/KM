@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Agent IA auto-configure pour Slack par canal.  
-Avantages · Mémoire curatée et création automatique de compétences.  
-Gain · Éviter les logs bruyants, lancer des tâches en contexte.
+Fonction · Ajouter un coéquipier IA auto-hébergé dans Slack.
+Avantages · Un agent partagé par canal, mémoire persistante, LLM au choix.
+Gain · Remplacer Claude Tag sans dépendre d'Anthropic.
 
 ## Identité
 

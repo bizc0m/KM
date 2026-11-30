@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Convertit des maillages texturés en voxel O-Voxel en quelques secondes.
+Fonction · Générer des actifs 3D haute fidélité depuis une image.
+Avantages · Modèle 4B fondé sur la structure voxel creuse O-Voxel.
+Gain · Obtenir des objets texturés avec matériaux PBR complets.
 
 ## Identité
 

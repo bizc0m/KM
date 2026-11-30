@@ -9,27 +9,33 @@ Gain · Reprendre une session sans réexpliquer objectifs et décisions.
 - [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md) — Fonction · Recherche automatisée avec LLM pour rapports cités.
 Avantages · Filtrage contextuel Jev plus pertinent.
 Gain · Générer images inline avec Gemini pour visuels.
-- [RAGFlow](../../watch/technical-5ff4bf30ae94874f6dd3.md)
+- [RAGFlow](../../watch/technical-5ff4bf30ae94874f6dd3.md) — Fonction · Construire des applications de génération augmentée par récupération.
+Avantages · Moteur RAG open source doté de capacités d'agent.
+Gain · Non établi par la source
 - [agency-agents](../../watch/technical-1e83b6596b947b071d50.md) — Fonction · Installer des personas d’agents IA dans ses outils de code.
 Avantages · Catalogue filtrable par division, registre local des installations.
 Gain · Déployer un persona vers chaque outil depuis une app native.
 - [agentmemory](../../watch/technical-ea311829e667eb1acdcc.md) — Fonction · Capture · Recall · Continue · Inspect
 Avantages · Secret scrubbing · Recherche sémantique · Graph fusion · Export
 Gain · Productivité · Réutilisation · Contexte · Collaboration
-- [headroom](../../watch/technical-668711a6e10728221dfc.md) — Fonction · Comprime les entrées avant l'LLM pour réduire les tokens.
-Avantages · Réduction de 21-57% des tokens selon les scénarios.
-Gain · Éviter d'envoyer des données redondantes sans altérer les réponses.
+- [headroom](../../watch/technical-668711a6e10728221dfc.md) — Fonction · Compresser sorties d'outils, journaux et extraits RAG avant le LLM.
+Avantages · Bibliothèque, proxy ou serveur MCP, sur PyPI et npm.
+Gain · Réduire les jetons consommés par les agents de code.
 - [Hermes Agent](../../watch/nousresearch-hermes-agent.md) — Fonction · Agent IA auto-optimisant avec boucle d'apprentissage.
 Avantages · Mémoire curatée par l'agent avec rappels réguliers.
 Gain · Lancer des tâches complexes sans configuration initiale.
-- [Open Claude Tag](../../watch/technical-79b08dab72dcf263294d.md) — Fonction · Agent IA auto-configure pour Slack par canal.
-Avantages · Mémoire curatée et création automatique de compétences.
-Gain · Éviter les logs bruyants, lancer des tâches en contexte.
-- [Raven](../../watch/technical-991d8b9d9433d93423eb.md) — Orchestre des agents pour exécuter des tâches complexes
-- [CodeGraph](../../watch/technical-5ae8aede20b527323884.md) — Fonction · Construit un graphe de code pour les agents.
-Avantages · Analyse structurelle et résolution inter-fichiers.
-Gain · Éviter de synchroniser manuellement les changements.
-- [SeekerClaw](../../watch/technical-6a7363072642ee3e6fc9.md) — Contrôle des appareils Android via un agent AI en temps réel
+- [Open Claude Tag](../../watch/technical-79b08dab72dcf263294d.md) — Fonction · Ajouter un coéquipier IA auto-hébergé dans Slack.
+Avantages · Un agent partagé par canal, mémoire persistante, LLM au choix.
+Gain · Remplacer Claude Tag sans dépendre d'Anthropic.
+- [Raven](../../watch/technical-991d8b9d9433d93423eb.md) — Fonction · Orchestrer plusieurs agents spécialisés par graphes de tâches.
+Avantages · Vue de trajectoire multi-agents en cascade sur une chronologie.
+Gain · Réunir agents intégrés et tiers sous un agent hôte.
+- [CodeGraph](../../watch/technical-5ae8aede20b527323884.md) — Fonction · Indexer le code en graphe de connaissances pour agents.
+Avantages · Synchronisation automatique, 100 % local, noyau Rust.
+Gain · Réduire jetons et appels d'outils des agents de code.
+- [SeekerClaw](../../watch/technical-6a7363072642ee3e6fc9.md) — Fonction · Transformer un téléphone Android en agent IA permanent.
+Avantages · Dialogue via Telegram ou Discord, modèle au choix.
+Gain · Programmer des actions et payer sur Solana dans des limites fixées.
 - [Architecture de mémoire pour les agents IA : Mémoires de travail, épisodique, sémantique, procédimentale et oubli](../../watch/technical-20a53ace05cd6a858833.md) — Fonction · Gérer les mémoires de travail, épisodique, sémantique, procédimentale et oubli.
 Avantages · Permettre aux agents de conserver et de retrouver des informations contextuelles.
 Gain · Éviter de répéter des tâches en utilisant des données mémorisées.
@@ -37,6 +43,9 @@ Gain · Éviter de répéter des tâches en utilisant des données mémorisées.
 Avantages · Permet de réutiliser le contexte dans d'autres sessions.
 Gain · Éviter de réexpliquer le contexte à chaque nouvelle session.
 - [ECC](../../watch/technical-edb3a626875732de5c9b.md) — Améliore la productivité en optimisant les tâches de codage.
+- [Loopx](../../watch/technical-7ae06cb99d6d4f9f7551.md) — Fonction · Conserver objectifs, progrès et décisions d'agents entre sessions.
+Avantages · Plan de contrôle neutre pour Codex, Claude Code et DeepSeek.
+Gain · Reprendre un travail d'agent long sans perdre le contexte.
 - [Memanto](../../watch/technical-ebada2f628c8d599c07b.md) — Fonction · Sauvegarder et organiser le contexte des sessions IA.
 Avantages · Permet de retrouver facilement l'historique des interactions.
 Gain · Éviter de répéter des informations déjà fournies.

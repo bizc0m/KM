@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Fournir une bibliothèque d'icônes vectorielles SVG.
+Avantages · Plus de 1600 icônes cohérentes, paquets officiels.
+Gain · Intégrer des icônes dans un projet via un paquet officiel.
 
 ## Identité
 

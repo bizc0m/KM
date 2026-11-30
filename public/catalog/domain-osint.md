@@ -12,40 +12,43 @@ Gain · Identifier des comptes via reconnaissance faciale sur GitHub.
 - [google_dorker](../../watch/technical-d924e27b47fa985d6e04.md) — Fonction · Ouvrir des requêtes Google Dork aléatoires ou personnalisées.
 Avantages · Fournir des exemples de requêtes pour l'OSINT et l'apprentissage.
 Gain · Lancer des recherches sans saisir manuellement les requêtes.
-- [Ominis-OSINT](../../watch/technical-4d65fd0e0a726a41e3d2.md) — Fonction · Recherche web et analyse de mentions.
-Avantages · Résultats complets avec métadonnées et URLs.
-Gain · Éviter de scraper manuellement les pages.
+- [Ominis-OSINT](../../watch/technical-4d65fd0e0a726a41e3d2.md) — Fonction · Rechercher les mentions en ligne d'une requête ou d'un pseudonyme.
+Avantages · Interroge Google, extrait titres et URL, licence MIT.
+Gain · Cartographier profils sociaux et forums liés à un pseudonyme.
 - [OSINT Cabal Live Center](../../watch/technical-1049081f67e5576ca9e6.md) — Fonction · Pister une adresse électronique en OSINT avec Zehef.
 Avantages · Comptes compromis, réseaux sociaux et variantes d’adresse.
 Gain · Non établi par la source
 - [OSINTSky](../../watch/technical-cdbdf85699a704f19664.md) — Fonction · Recherche et analyse d'informations sur BlueSky/AT Protocol.
 Avantages · Fonctionnalités de suivi en temps réel et analyse de réseau.
 Gain · Comparer des comptes pour identifier des connexions partagées.
-- [TeleGramSint](../../watch/technical-57e845072d92fede6967.md) — Fonction · Recherche d'informations sur des comptes et canaux Telegram.
-Avantages · Utilisation de plusieurs APIs avec suivi d'usage.
-Gain · Exécuter des requêtes sans configuration complexe.
+- [TeleGramSint](../../watch/technical-57e845072d92fede6967.md) — Fonction · Collecter des renseignements sur Telegram via plusieurs API.
+Avantages · Recherches gratuites automatisées et opérations payantes à l'unité.
+Gain · Suivre l'usage des API depuis un seul outil terminal.
 - [WhatsMyName](../../watch/technical-d6babbc48c72c3692516.md) — Fonction · Vérifie l'existence d'un nom d'utilisateur sur des sites web.
 Avantages · Données actualisées et structurées pour des recherches précises.
 Gain · Éviter des faux positifs en utilisant des critères de validation clairs.
 - [Cabal Proxy Harvester](../../watch/technical-dee6cae45f8c3798057c.md) — Fonction · Collecte et vérification continue de proxys HTTP/SOCKS5.
 Avantages · Tests parallèles et sauvegarde des proxys validés.
 Gain · Lancer la collecte sans configuration complexe.
-- [Cabal Stealth Checker](../../watch/technical-736ba7730a16f99e6717.md) — Fonction · Vérifie si un IP est un proxy, VPN, TOR ou serveur.
-Avantages · Détecte anonymat, type de réseau et fournisseur.
-Gain · Analyser rapidement un IP sans interface graphique.
-- [Cabal Weather Check](../../watch/technical-a194ad9339f6df4c73ea.md) — Fonction · Recherche météo via API NWS avec alertes, prévisions, observations.
-Avantages · Données en temps réel sans clé API, interface terminal.
-Gain · Lancer des requêtes météo sans configuration complexe.
+- [Cabal Stealth Checker](../../watch/technical-736ba7730a16f99e6717.md) — Fonction · Identifier si une adresse IP est proxy, VPN ou nœud TOR.
+Avantages · Outil terminal reposant sur proxycheck.io v3.
+Gain · Attribuer une IP en ligne de commande.
+- [Cabal Weather Check](../../watch/technical-a194ad9339f6df4c73ea.md) — Fonction · Consulter l'API du National Weather Service en terminal.
+Avantages · Sans clé API, alertes par État, zone et région marine.
+Gain · Obtenir prévisions sur 7 jours et alertes en ligne de commande.
 - [CoronavirOSINT](../../watch/technical-19c0251e942e91d7ee33.md) — Fonction · Suivre les données mondiales COVID-19 depuis le terminal.
 Avantages · Surveillance en temps réel et analyses comparatives par pays.
 Gain · Non établi par la source
-- [Sublist3r](../../watch/technical-91a4ed33e0fa4b66d349.md) — Fonction · Enumère des sous-domaines via des moteurs de recherche.
-Avantages · Intègre subbrute pour force brute avec liste de mots.
-Gain · Lancer l'analyse de sous-domaines sans configuration complexe.
+- [Protintelligence](../../watch/technical-3c2306185b130359af3a.md) — Fonction · Collecter des informations sur des utilisateurs Protonmail.
+Avantages · Script Python destiné à la communauté OSINT.
+Gain · Confirmer qu'un domaine personnalisé passe par Protonmail pour ses courriels.
+- [Sublist3r](../../watch/technical-91a4ed33e0fa4b66d349.md) — Fonction · Énumérer les sous-domaines d'un site.
+Avantages · Moteurs Google, Bing, Baidu et sources Virustotal, DNSdumpster.
+Gain · Compléter la recherche par force brute via subbrute.
 - [VIN-Number-OSINT](../../watch/technical-ca8e59013ec56e1d2be5.md) — Analyse VIN pour extraire données techniques et de fabrication
-- [Web-Check](../../watch/technical-654478eba9c74251531f.md) — Fonction · Analyse technique d'un site web pour détecter des vulnérabilités.
-Avantages · Intègre des API pour vérifier la sécurité et les serveurs.
-Gain · Lancer une analyse sans configuration complexe.
+- [Web-Check](../../watch/technical-654478eba9c74251531f.md) — Fonction · Auditer un site web par renseignement en sources ouvertes.
+Avantages · Outil tout-en-un, déployable sur Netlify, Vercel ou Docker.
+Gain · Réunir en une vue les informations publiques d'un site.
 - [H4X-Tools](../../watch/technical-2005809e9644ca2d23ec.md) — Fonction · Obtenir géolocalisation et informations réseau d’une adresse IP.
 Avantages · Données ASN, géolocalisation, opérateur mobile et détection d’anonymisation.
 Gain · Non établi par la source
@@ -67,9 +70,9 @@ Gain · Identifier des menaces sans outil externe.
 - [GhostTrack](../../watch/technical-b65fc5880997df07fd20.md) — Fonction · Traçage d'informations liées à un utilisateur en ligne.
 Avantages · Identification de plateformes associées à une cible.
 Gain · Éviter de rechercher manuellement des liens.
-- [OSINT & Recon Toolkit avec Installateur Unifié](../../watch/technical-54ff5f7d00072879cc4b.md) — Fonction · Installe des outils OSINT et de sécurité sur plusieurs systèmes.
-Avantages · Intégration de sources comme GitHub et Raindrop.
-Gain · Éviter la configuration manuelle des outils OSINT.
+- [OSINT & Recon Toolkit avec Installateur Unifié](../../watch/technical-54ff5f7d00072879cc4b.md) — Fonction · Installer plus de 750 outils de renseignement en sources ouvertes.
+Avantages · Installateurs en une commande pour Kali, Debian, Ubuntu et Termux.
+Gain · Non établi par la source
 - [Osintgram v2.0](../../watch/technical-e95daab6824047f93490.md) — Fonction · Collecte de données publiques d’un compte Instagram via son pseudo.
 Avantages · Analyse des interactions et métadonnées des publications.
 Gain · Éviter de scraper manuellement les informations du compte.

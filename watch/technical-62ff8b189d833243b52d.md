@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Permet de générer des modèles 3D à partir d'images 2D
+Fonction · Générer des modèles 3D depuis une image dans ComfyUI.
+Avantages · Export GLB texturé, choix FlashAttention, prise en charge Windows.
+Gain · Produire un objet 3D texturé localement.
 
 ## Identité
 

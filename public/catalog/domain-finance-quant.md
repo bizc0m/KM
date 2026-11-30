@@ -1,8 +1,8 @@
 # Simulation et analyse quantitative
 
-- [freqtrade](../../watch/technical-538bbf2ca517deb942ba.md) — Fonction · Automate trades sur exchanges crypto via Python.
-Avantages · Backtesting et optimisation par machine learning.
-Gain · Lancer des stratégies sans risque financier.
+- [freqtrade](../../watch/technical-538bbf2ca517deb942ba.md) — Fonction · Automatiser le trading de cryptomonnaies en Python.
+Avantages · Tests rétrospectifs, optimisation par apprentissage automatique, contrôle Telegram.
+Gain · Tester une stratégie en mode Dry-Run avant d'engager de l'argent.
 - [prediction-market-backtesting](../../watch/technical-c68d8c6560271f81a81f.md) — Fonction · Backtest de stratégies sur des marchés de prévision.
 Avantages · Simulations avec visualisation de performances.
 Gain · Exécuter des tests sans déployer de code.

@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Calculer masse moléculaire, composition élémentaire, spectre de masse.  
-Avantages · Données isotopiques et masses atomiques à jour.  
-Gain · Analyser formule chimique, obtenir résultats sans configuration.
+Fonction · Calculer la masse moléculaire depuis une formule chimique.
+Avantages · Bibliothèque, script console et application web Python.
+Gain · Obtenir composition élémentaire et spectre de distribution de masse.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Analyser formule chimique, obtenir résultats sans configuration.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure.database source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.infrastructure.database compatibility.language.python source.noteplan source.github source.x lifecycle.active
 - Sujets : Infrastructure > Bases de données
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Détecte et décrit des caractéristiques dans des images RAW très sombres.  
-Avantages · Résistant au bruit et adapté aux conditions extrêmes.  
-Gain · Éviter la prétraitement complexe pour les images faiblement éclairées.
+Fonction · Détecter et décrire des points caractéristiques en très faible lumière.
+Avantages · Robuste au bruit, travaille sur images RAW, article AAAI 2023.
+Gain · Tester sur ses séquences avec les poids préentraînés fournis.
 
 ## Identité
 

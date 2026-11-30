@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Lire/écrire TIFF, BigTIFF, OME-TIFF, NDPI, STK, LSM.  
-Avantages · Support compression JPEG, LZW, PNG, Zstd, LERC.  
-Gain · Traiter images multidimensionnelles sans conversion.
+Fonction · Lire et écrire des fichiers TIFF en Python.
+Avantages · Formats BigTIFF, OME-TIFF, GeoTIFF, ImageJ et microscopie.
+Gain · Stocker des tableaux NumPy en TIFF.
 
 ## Identité
 
@@ -31,9 +31,10 @@ Gain · Traiter images multidimensionnelles sans conversion.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.image capability.edit.image source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.media.image capability.edit.image compatibility.language.python source.noteplan source.github source.x lifecycle.active
 - Sujets : Audio, vidéo et création > Images et graphisme
 - Fonctions : Compresser une image
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

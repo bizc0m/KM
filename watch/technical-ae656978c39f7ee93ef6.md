@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Éditeur Markdown avec personnalisation de style.  
-Avantages · Intégration avec WeChat, Zhihu et juejin.  
-Gain · Publier directement des articles sans configuration.
+Fonction · Éditer du Markdown avec styles personnalisés.
+Avantages · Thèmes partagés par la communauté.
+Gain · Non établi par la source
 
 ## Métadonnées
 

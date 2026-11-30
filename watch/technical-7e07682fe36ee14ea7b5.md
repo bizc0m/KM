@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Reconstruction 3D à partir de plusieurs vues.  
-Avantages · Intégration de masques pour chaque vue.  
-Gain · Éviter recalcul de poses et reconstruction.
+Fonction · Reconstruire la profondeur de scènes intérieures en stéréo multivue.
+Avantages · Optimisation guidée de champs de radiance neuronaux, ICCV 2021.
+Gain · Non établi par la source
 
 ## Identité
 

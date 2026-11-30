@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Proxy résistant à la censure, mode SOCKS5, HTTP, TUN.  
-Avantages · Protocole QUIC, masque le trafic HTTP/3.  
-Gain · Éviter le blocage, connecter via des réseaux instables.
+Fonction · Faire transiter son trafic par un proxy résistant à la censure.
+Avantages · Protocole QUIC personnalisé, modes SOCKS5, HTTP, TUN et TProxy.
+Gain · Maintenir le débit sur des réseaux peu fiables.
 
 ## Identité
 

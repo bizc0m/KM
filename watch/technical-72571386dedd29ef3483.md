@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Émuler la PlayStation 3 sur ordinateur.
+Avantages · Écrit en C++, Windows, Linux, macOS et FreeBSD.
+Gain · Déboguer des jeux PS3 sur un PC.
 
 ## Identité
 

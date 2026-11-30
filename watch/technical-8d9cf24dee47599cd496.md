@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Afficher les quotas d'IA en temps réel pour gérer efficacement les ressources.
+Fonction · Suivre ses quotas d'outils de codage IA en terminal.
+Avantages · Détection automatique, Claude Code Pro, OpenCode Go, Ollama Cloud.
+Gain · Voir toutes ses fenêtres de quota au même endroit.
 
 ## Métadonnées
 
@@ -25,8 +27,8 @@ Afficher les quotas d'IA en temps réel pour gérer efficacement les ressources.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.llm compatibility.interface.terminal source.raindrop source.github lifecycle.active
-- Sujets : Intelligence artificielle > Modèles de langage
+- Identifiants : domain.ai.llm domain.ai.agents.coding domain.dev.quality compatibility.interface.terminal source.raindrop source.github lifecycle.active
+- Sujets : Intelligence artificielle > Modèles de langage ; Intelligence artificielle > Agents IA > Agents de développement ; Développement logiciel > Qualité du code
 - Compatibilités : Interfaces > Terminal
 - Provenance : Raindrop ; GitHub
 - État : Actif

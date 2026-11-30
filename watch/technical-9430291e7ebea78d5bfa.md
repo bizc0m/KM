@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécute des stratégies de trading sur des marchés de prévision.  
-Avantages · Adapte aux marchés Predict.fun et Polymarket.  
-Gain · Lancer des tests de trading sans dépenser de capital.
+Fonction · Décrire les stratégies prévues pour Projection Finance.
+Avantages · Adaptateur pas encore branché ; code dans la boîte à outils principale.
+Gain · Non établi par la source
 
 ## Métadonnées
 

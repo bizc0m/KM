@@ -10,8 +10,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Construire des applications de génération augmentée par récupération.
+Avantages · Moteur RAG open source doté de capacités d'agent.
 Gain · Non établi par la source
 
 ## Identité

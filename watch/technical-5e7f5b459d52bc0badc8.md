@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Garder des commandes projet organisées et exécutables facilement
+Fonction · Enregistrer et exécuter des commandes propres à un projet.
+Avantages · Recettes dans un justfile, syntaxe inspirée de make.
+Gain · Exécuter une recette en tapant just suivi de son nom.
 
 ## Identité
 

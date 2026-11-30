@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Permet d'utiliser Brotli en Python sans dépendance externe.
+Fonction · Compresser en Brotli depuis Python.
+Avantages · Liaisons CFFI vers l'encodeur de référence.
+Gain · Non établi par la source
 
 ## Identité
 

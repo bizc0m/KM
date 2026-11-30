@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Synthèse vocale textuelle multilingue.
-Avantages · Support 9 langues et 18 dialectes chinois.
-Gain · Générer du speech sans frontend module.
+Fonction · Synthétiser de la voix multilingue à partir de texte.
+Avantages · Synthèse fondée sur LLM, multilingue sans apprentissage préalable.
+Gain · Disposer d'inférence, entraînement et déploiement dans un même projet.
 
 ## Identité
 
@@ -31,8 +31,8 @@ Gain · Générer du speech sans frontend module.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.audio.voice capability.voice.synthesize source.noteplan source.github source.x lifecycle.active
-- Sujets : Audio, vidéo et création > Audio > Voix
+- Identifiants : domain.media.audio.voice domain.ai.llm capability.voice.synthesize source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Audio > Voix ; Intelligence artificielle > Modèles de langage
 - Fonctions : Traitement de la voix > Synthétiser une voix
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

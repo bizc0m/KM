@@ -10,8 +10,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Servir des applications Python asynchrones via ASGI.
+Avantages · HTTP/1.1, HTTP/2 et WebSockets.
 Gain · Non établi par la source
 
 ## Identité

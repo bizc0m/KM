@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Traite les vidéos YouTube avec extraction audio et séparation vocale
+Fonction · Transcrire, traduire et doubler des contenus audio et vidéo.
+Avantages · Téléchargement YouTube, séparation des voix et synthèse vocale intégrés.
+Gain · Produire un doublage multilingue dans une seule application web.
 
 ## Identité
 
@@ -29,9 +31,9 @@ Traite les vidéos YouTube avec extraction audio et séparation vocale
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.audio.voice domain.media.video capability.voice.synthesize source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.media.audio.voice domain.media.video capability.voice.synthesize capability.voice.transcribe capability.voice.translate source.noteplan source.github source.x lifecycle.active
 - Sujets : Audio, vidéo et création > Audio > Voix ; Audio, vidéo et création > Vidéo
-- Fonctions : Traitement de la voix > Synthétiser une voix
+- Fonctions : Traitement de la voix > Synthétiser une voix ; Traitement de la voix > Transcrire ; Traitement de la voix > Traduire un enregistrement
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

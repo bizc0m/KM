@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Ajouter des outils de dessin naturel à p5.js.
+Avantages · Crayons, fusain, aquarelle, hachures et champs vectoriels.
+Gain · Créer des pinceaux personnalisés avec aperçu en direct.
 
 ## Identité
 

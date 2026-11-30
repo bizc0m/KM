@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère les rendez-vous et les calendriers en local.  
-Avantages · Aucune dépendance commerciale, licence MIT.  
-Gain · Lancer un serveur sans compte ou licence.
+Fonction · Héberger sa propre instance de prise de rendez-vous.
+Avantages · Édition communautaire open source de Cal.com.
+Gain · Gérer ses rendez-vous sur son serveur, usage personnel uniquement.
 
 ## Identité
 

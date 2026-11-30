@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Installer ou rechercher des guides pour coder avec les dernières APIs web.  
-Avantages · Éviter les patterns obsolètes grâce à des conseils experts.  
-Gain · Lancer des tâches sans polyfill grâce à des solutions natives.
+Fonction · Guider les agents de code vers le web moderne.
+Avantages · Compatibilité navigateurs, portée par Chrome, Edge, Firefox et MDN.
+Gain · Éviter que l'agent produise des modèles hérités.
 
 ## Métadonnées
 

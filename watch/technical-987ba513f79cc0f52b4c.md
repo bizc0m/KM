@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Outils et API pour SEO, génération de leads et ingénierie de croissance.  
-Avantages · Solutions prêtes à l'emploi pour audits, optimisation et analyse.  
-Gain · Automatiser les tâches, gagner du temps sans configuration complexe.
+Fonction · Recenser outils et API de SEO et génération de prospects.
+Avantages · Classement par SEO technique, analytique, données enrichies, AEO et GEO.
+Gain · Trouver un outil de croissance selon sa catégorie.
 
 ## Métadonnées
 

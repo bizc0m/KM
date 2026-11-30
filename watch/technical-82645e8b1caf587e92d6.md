@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Personnaliser les workflows via extensions et modèles.  
-Avantages · Configurations prédéfinies pour les compétences des agents.  
-Gain · Éviter la répétition de tâches de configuration.
+Fonction · Piloter un agent de code personnalisable en terminal.
+Avantages · Compétences, fichiers AGENTS.md, invite système minimale.
+Gain · Revenir à un message antérieur et créer une branche de session.
 
 ## Métadonnées
 
@@ -27,9 +27,10 @@ Gain · Éviter la répétition de tâches de configuration.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.skills capability.skills source.raindrop lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA > Compétences des agents
-- Fonctions : Étendre les compétences d’un agent
+- Identifiants : domain.ai.agents.skills domain.ai.agents.coding capability.skills capability.code.assist compatibility.interface.terminal source.raindrop lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Compétences des agents ; Intelligence artificielle > Agents IA > Agents de développement
+- Fonctions : Étendre les compétences d’un agent ; Assister le développement
+- Compatibilités : Interfaces > Terminal
 - Provenance : Raindrop
 - État : Actif
 

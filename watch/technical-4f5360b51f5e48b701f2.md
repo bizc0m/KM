@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Analyse les prévisions météo pour détecter les écarts de prix sur Polymarket.  
-Avantages · Calcul de valeur attendue et ajustement automatique du risque.  
-Gain · Exécuter des paris sans intervention humaine, en temps réel.
+Fonction · Parier sur des marchés Polymarket mal cotés grâce à la météo.
+Avantages · Prévisions ECMWF, auto-amélioration via le cadre Hermes Agent.
+Gain · Non établi par la source
 
 ## Métadonnées
 
@@ -27,8 +27,8 @@ Gain · Exécuter des paris sans intervention humaine, en temps réel.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.finance.prediction domain.science.weather capability.forecast source.x source.github lifecycle.active
-- Sujets : Analyse financière > Marchés prédictifs ; Sciences et prévision > Prévisions météorologiques
+- Identifiants : domain.finance.prediction domain.science.weather domain.ai.agents capability.forecast source.x source.github lifecycle.active
+- Sujets : Analyse financière > Marchés prédictifs ; Sciences et prévision > Prévisions météorologiques ; Intelligence artificielle > Agents IA
 - Fonctions : Prévoir des mesures
 - Provenance : X / Twitter ; GitHub
 - État : Actif

@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Audit de site, analyse de trafic, gestion de campagnes publicitaires.  
-Avantages · Workflow structuré avec données en temps réel et références techniques.  
-Gain · Exécuter des analyses et optimisations sans configuration complexe.
+Fonction · Fournir des compétences SEO, GEO et marketing aux agents IA.
+Avantages · Analyse GA4, pilotage des comptes WordPress et GoHighLevel connectés.
+Gain · Repérer les dépenses publicitaires gaspillées sur Google, Meta ou LinkedIn.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Exécuter des analyses et optimisations sans configuration complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA
+- Identifiants : domain.ai.agents.skills capability.skills source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Compétences des agents
+- Fonctions : Étendre les compétences d’un agent
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Crée des canevas adaptatifs pour l'usage personnel.  
-Avantages · Intégre calendrier et notes de NotePlan.  
-Gain · Organiser des projets sans outil externe.
+Fonction · Fournir un canevas de travail adaptable.
+Avantages · Disponible sur macOS, Windows et Linux.
+Gain · Non établi par la source
 
 ## Métadonnées
 

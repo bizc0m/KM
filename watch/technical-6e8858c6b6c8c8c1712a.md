@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Supprime des éléments indésirables d'une image en ligne.  
-Avantages · Utilise un modèle d'intelligence artificielle pour la retouche.  
-Gain · Éviter de redessiner ou recadrer manuellement des images.
+Fonction · Effacer objets, personnes, textes et défauts d'une photo.
+Avantages · Glisser-déposer dans le navigateur, API pour développeurs.
+Gain · Retirer horodatages ou touristes avant impression.
 
 ## Métadonnées
 

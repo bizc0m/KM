@@ -6,10 +6,12 @@ Gain · Créer des notes, des templates et des hooks sans configuration manuelle
 - [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md) — Fonction · Donner une mémoire persistante aux agents de code via Obsidian.
 Avantages · Coffre Obsidian prêt, crochets Claude Code, Codex CLI, Gemini CLI.
 Gain · Reprendre une session sans réexpliquer objectifs et décisions.
-- [SideNotes](../../watch/technical-863adbb8c03ef3ea3d6b.md)
-- [Cline](../../watch/technical-533d51d9d3dea76fea8f.md) — Fonction · Exécute des commandes en terminal et modifie du code.
-Avantages · Gère les erreurs de syntaxe et les imports manquants.
-Gain · Appliquer des changements avec validation manuelle ou automatique.
+- [SideNotes](../../watch/technical-863adbb8c03ef3ea3d6b.md) — Fonction · Prendre des notes dans un panneau latéral sur Mac.
+Avantages · Bloc-notes escamotable pour idées, tâches et liens.
+Gain · Noter sans changer d'application.
+- [Cline](../../watch/technical-533d51d9d3dea76fea8f.md) — Fonction · Coder avec un agent autonome dans l'IDE ou le terminal.
+Avantages · Extension VS Code, CLI sans interface pour CI/CD, application bureau.
+Gain · Automatiser des sessions d'agent dans les scripts CI/CD.
 - [LangChain](../../watch/technical-c5a32632e586ab2c7c9c.md) — Crée des agents capables de planifier et d'utiliser des sous-agents pour des tâches complexes.
 - [Coolify](../../watch/technical-d9575f3020769f3b284b.md) — Fonction · Déployer des apps, bases de données et services sur des serveurs.
 Avantages · Support Git, Docker, Nixpacks et plus de 360 services prêts à l'emploi.
@@ -24,9 +26,9 @@ Gain · Éviter de réexpliquer le contexte à chaque nouvelle session.
 Avantages · Accès direct aux métadonnées des notes.
 Gain · Éviter de modifier le contenu principal des notes.
 - [NotePlan](../../watch/technical-e1f8a790d58a19d10194.md) — Organiser des tâches, notes et événements dans un seul espace.
-- [Open Multi-Agent (OMA)](../../watch/technical-b1a37537c70048612638.md) — Fonction · Exécute des agents avec approbation et journalisation.
-Avantages · Contrôle des modèles et des fournisseurs locaux ou distants.
-Gain · Lancer des tâches sans clé API ni appel de modèle.
+- [Open Multi-Agent (OMA)](../../watch/technical-b1a37537c70048612638.md) — Fonction · Coordonner des agents avec validation humaine.
+Avantages · Environnement TypeScript auto-hébergé, sans télémétrie, modèles locaux possibles.
+Gain · Inspecter les exécutions d'agents hors ligne.
 - [Planification des tâches dans NotePlan](../../watch/technical-fcb3c753c1859c7ada32.md) — Fonction · Planifier des tâches avec marques calendaires.
 Avantages · Affichage de points bleus dans le calendrier.
 Gain · Visualiser les tâches sans outil externe.

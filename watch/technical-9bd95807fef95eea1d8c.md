@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Génère automatiquement des vidéos courtes pour YouTube à partir d'un sujet.
+Fonction · Créer automatiquement des YouTube Shorts depuis un sujet.
+Avantages · Scripts générés par modèles Ollama locaux, file Postgres dans Docker.
+Gain · Reprendre la génération après redémarrage sans perte.
 
 ## Identité
 

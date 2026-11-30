@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Créer des vidéos MP4 à partir de textes avec des agents AI.  
-Avantages · Génère des contenus vidéo sans intervention manuelle.  
-Gain · Éviter la phase de montage pour lancer rapidement des vidéos.
+Fonction · Lister des outils et compétences d'agent pour la production vidéo.
+Avantages · HyperFrames, FFmpeg et OpenMontage avec commandes d'installation.
+Gain · Installer les compétences vidéo d'un agent par npx skills.
 
 ## Métadonnées
 

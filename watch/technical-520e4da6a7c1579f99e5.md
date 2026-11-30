@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Editeur hexadécimal avec analyse et débogage.
-Avantages · Détection automatique de formats et encodages.
-Gain · Modifier et visualiser des données sans toucher le fichier source.
+Fonction · Inspecter et modifier des fichiers binaires en hexadécimal.
+Avantages · Langage de motifs proche du C++ pour analyser un fichier.
+Gain · Copier des octets en tableau C, Python ou JavaScript.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Modifier et visualiser des données sans toucher le fichier source.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.dev.ui domain.dev.quality source.noteplan source.github source.x lifecycle.active
-- Sujets : Développement logiciel > Conception d’interfaces ; Développement logiciel > Qualité du code
+- Identifiants : domain.dev.ui compatibility.language.python source.noteplan source.github source.x lifecycle.active
+- Sujets : Développement logiciel > Conception d’interfaces
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

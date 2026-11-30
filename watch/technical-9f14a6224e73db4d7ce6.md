@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Server WSGI pour applications Python.
-Avantages · Support ASGI, HTTP/2 et Dirty Arbiters.
-Gain · Déployer des apps web avec gestion de workers.
+Fonction · Servir des applications Python WSGI sous UNIX.
+Avantages · Modèle pré-fork, HTTP/2 en bêta, compatible ASGI.
+Gain · Lancer une application avec plusieurs processus en une commande.
 
 ## Identité
 

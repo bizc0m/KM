@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Lire et extraire données et métadonnées de fichiers CZI.  
-Avantages · Support compression Zstd, JPEG XR, Chunked, et gestion des segments ZISRAW.  
-Gain · Accéder directement aux données sans conversion intermédiaire.
+Fonction · Lire images et métadonnées des fichiers Carl Zeiss CZI.
+Avantages · Python pur, sortie xarray avec coordonnées physiques, niveaux pyramidaux.
+Gain · Charger scènes et régions d'intérêt en un seul appel.
 
 ## Identité
 
@@ -31,9 +31,10 @@ Gain · Accéder directement aux données sans conversion intermédiaire.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.image capability.edit.image source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.media.image capability.edit.image compatibility.language.python source.noteplan source.github source.x lifecycle.active
 - Sujets : Audio, vidéo et création > Images et graphisme
 - Fonctions : Compresser une image
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

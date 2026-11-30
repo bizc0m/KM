@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Automate le navigateur via des commandes CLI pour les agents AI.
-Avantages · Capture la page en texte compact avec des références d'éléments.
-Gain · Interagir directement sur les éléments via leurs références sans interface graphique.
+Fonction · Piloter un navigateur depuis le shell pour agents IA.
+Avantages · CLI Rust native, page lue en arbre d'accessibilité avec références.
+Gain · Manipuler un élément par commande courte, navigateur maintenu ouvert.
 
 ## Identité
 

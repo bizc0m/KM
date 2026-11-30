@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Gérer l'état serveur asynchrone d'une application.
+Avantages · Requêtes REST ou GraphQL, pagination, défilement infini, React Suspense.
+Gain · Éviter d'écrire mise en cache et rechargement des données.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure source.noteplan source.github source.x lifecycle.active
-- Sujets : Infrastructure
+- Identifiants : domain.infrastructure domain.dev.web source.noteplan source.github source.x lifecycle.active
+- Sujets : Infrastructure ; Développement logiciel > Développement web
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

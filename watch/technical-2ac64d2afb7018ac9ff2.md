@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Audit SEO complet en 10 à 15 minutes.  
-Avantages · 26 sous-compétences et 19 agents spécialisés.  
-Gain · Lancer des tâches d'optimisation rapidement.
+Fonction · Auditer le référencement d'un site depuis Claude Code.
+Avantages · 26 sous-compétences, 19 sous-agents, schema, GEO et E-E-A-T couverts.
+Gain · Produire un rapport d'audit SEO en PDF ou Excel.
 
 ## Identité
 
@@ -29,9 +29,10 @@ Gain · Lancer des tâches d'optimisation rapidement.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.coding domain.ai.agents.skills capability.skills source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.ai.agents.coding domain.ai.agents.skills capability.skills compatibility.format.pdf source.noteplan source.github source.x lifecycle.active
 - Sujets : Intelligence artificielle > Agents IA > Agents de développement ; Intelligence artificielle > Agents IA > Compétences des agents
 - Fonctions : Étendre les compétences d’un agent
+- Compatibilités : Formats > PDF
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

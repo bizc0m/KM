@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécute des commandes en terminal et modifie du code.  
-Avantages · Gère les erreurs de syntaxe et les imports manquants.  
-Gain · Appliquer des changements avec validation manuelle ou automatique.
+Fonction · Coder avec un agent autonome dans l'IDE ou le terminal.
+Avantages · Extension VS Code, CLI sans interface pour CI/CD, application bureau.
+Gain · Automatiser des sessions d'agent dans les scripts CI/CD.
 
 ## Identité
 
@@ -31,10 +31,10 @@ Gain · Appliquer des changements avec validation manuelle ou automatique.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.coding domain.dev.quality domain.infrastructure domain.data.notes capability.code.assist capability.automation.schedule compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.ai.agents.coding domain.dev.quality domain.infrastructure domain.data.notes capability.code.assist capability.automation.schedule compatibility.interface.terminal compatibility.interface.desktop source.noteplan source.github source.x lifecycle.active
 - Sujets : Intelligence artificielle > Agents IA > Agents de développement ; Développement logiciel > Qualité du code ; Infrastructure ; Données et connaissances > Notes et organisation
 - Fonctions : Assister le développement ; Automatiser des actions > Planifier des tâches
-- Compatibilités : Interfaces > Terminal
+- Compatibilités : Interfaces > Terminal ; Interfaces > Application de bureau
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

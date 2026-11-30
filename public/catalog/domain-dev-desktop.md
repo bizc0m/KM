@@ -12,14 +12,19 @@ Gain · Accéder à des bibliothèques et outils externes sans réinstallation.
 - [LiteParse](../../watch/technical-8ba92212f68080ea31a0.md) — Fonction · Parser des PDF, DOCX, XLSX, PPTX et images.
 Avantages · OCR intégré Tesseract, API standard pour serveurs OCR.
 Gain · Générer des captures d'écran, exporter en JSON/Markdown.
+- [mcp-webresearch](../../watch/technical-6b0d6844a1825aa4d5da.md) — Fonction · Effectuer des recherches web depuis Claude via MCP.
+Avantages · Recherche Google, extraction de pages, captures d'écran.
+Gain · Suivre les pages visitées et requêtes d'une session.
 - [MonitorControl](../../watch/technical-0e18a14e639bd2136bf6.md) — Fonction · Régler luminosité, volume et contraste d’écrans externes sur Mac.
 Avantages · Protocole DDC, affichage natif OSD, touches Apple.
 Gain · Régler un écran externe au clavier, sans ses boutons.
 - [TwinDesk](../../watch/technical-f7e87bae1ea9b74959c4.md)
-- [Noticky](../../watch/technical-9cd3273e9ce8f0bb884d.md)
-- [MeltKit](../../watch/technical-6a483fbc42057e7dc8d1.md) — Fonction · Exporte vidéos et images pour fonds d'écran animés.
-Avantages · Intégre calendrier NotePlan pour planification.
-Gain · Créer des fonds d'écran sans logiciel externe.
+- [Noticky](../../watch/technical-9cd3273e9ce8f0bb884d.md) — Fonction · Afficher des notes toujours au premier plan sur Mac.
+Avantages · Visibles en plein écran, liées aux applications, synchro iCloud.
+Gain · Masquer ses notes privées lors d'un partage d'écran.
+- [MeltKit](../../watch/technical-6a483fbc42057e7dc8d1.md) — Fonction · Créer des dégradés animés sur Mac et Windows.
+Avantages · Boucles parfaites, export MP4 H.264 ou WebM VP9 jusqu'en 4K.
+Gain · Produire un fond animé pour un site ou une présentation.
 - [Outils open source pour remplacer des SaaS](../../watch/technical-4df736e310f1a98e2c76.md) — Fonction · Synthétise la voix et génère des vidéos.
 Avantages · Intégre NotePlan et X pour planification.
 Gain · Créer des démos sans abonnement SaaS.
@@ -30,9 +35,18 @@ Gain · Automatiser la gestion des captures d'écran.
 - [CUAWright](../../watch/technical-302726d10970209e8855.md) — Fonction · Automatiser navigateurs et apps desktop via terminal.
 Avantages · Scripts réutilisables et logs persistants.
 Gain · Exécuter tâches complexes sans session navigateur.
+- [electron/electron](../../watch/technical-9910c84915e969d8cce8.md) — Fonction · Créer des applications de bureau multiplateformes en JavaScript.
+Avantages · Fondé sur Node.js et Chromium, interface en HTML et CSS.
+Gain · Réutiliser ses compétences web pour une application bureau.
 - [Pake](../../watch/technical-fd14133ed8619a60ddb0.md) — Fonction · Convertir un site web en application desktop en un clic.
 Avantages · Utilise Rust Tauri pour une faible consommation de mémoire.
 Gain · Lancer une application sans configuration complexe.
+- [UI-TARS Desktop](../../watch/technical-9940f1a421428d85e06e.md) — Fonction · Contrôler son ordinateur par un agent local en langage naturel.
+Avantages · Lit les pixels par capture d'écran, sans DOM ni API d'accessibilité.
+Gain · Automatiser des logiciels non prévus pour l'automatisation.
+- [yabai](../../watch/technical-4911737ece418414569d.md) — Fonction · Organiser automatiquement les fenêtres macOS en mosaïque.
+Avantages · Partitionnement binaire de l'espace, contrôle en ligne de commande.
+Gain · Déplacer fenêtres, espaces et écrans par raccourcis avec skhd.
 - [Devin Desktop Agent App](../../watch/devin-desktop-agent-app.md) — Fonction · Gérer des agents locaux ou distants depuis une application.
 Avantages · Sessions, automatisations, revue de sécurité et wiki réunis.
 Gain · Planifier, relire et livrer avec plusieurs agents.

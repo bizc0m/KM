@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Cartes hors ligne avec navigation GPS.  
-Avantages · Données OpenStreetMap et routes cyclables.  
-Gain · Éviter les données mobiles pour se repérer.
+Fonction · Naviguer hors ligne avec cartes et GPS sur mobile.
+Avantages · Données OpenStreetMap, sans publicité ni pistage.
+Gain · Randonner ou rouler sans connexion réseau.
 
 ## Métadonnées
 

@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Comparer les performances des modèles de génération 3D.
+Fonction · Évaluer la génération 3D à partir de texte.
+Avantages · 300 prompts sur trois niveaux, métriques qualité et alignement automatiques.
+Gain · Comparer des méthodes texte vers 3D sur une base commune.
 
 ## Identité
 

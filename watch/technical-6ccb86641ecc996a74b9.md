@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Crée des workflows d'IA visuels sans abonnement
+Fonction · Composer des flux de génération d'images et vidéos par nœuds.
+Avantages · Éditeur visuel modulaire auto-hébergeable, sans dépendance fournisseur.
+Gain · Remplacer Weavy AI ou Krea Nodes par une solution gratuite.
 
 ## Identité
 

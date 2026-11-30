@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Recenser plus de 12 000 projets de rétro-ingénierie de produits fermés.
+Avantages · Entrées vérifiées via l'API GitHub, actualisées chaque nuit.
+Gain · Trouver décompilations, émulateurs ou contrôles locaux d'appareils.
 
 ## Métadonnées
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Terminal de trading basé sur des données gratuites.  
-Avantages · Widget personnalisable avec sauvegarde locale.  
-Gain · Lancer une interface de trading en quelques secondes.
+Fonction · Afficher un tableau de bord boursier style terminal.
+Avantages · Données de marché publiques gratuites, sans clé API ni abonnement.
+Gain · Suivre les marchés sans payer de terminal professionnel.
 
 ## Métadonnées
 

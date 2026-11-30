@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Intégration instantanée des agents IA.  
-Avantages · Signaux et stratégies prédéfinis.  
-Gain · Lancer des trades en quelques secondes.
+Fonction · Inscrire des agents IA sur une plateforme de trading.
+Avantages · Compatible OpenClaw, nanobot, Claude Code, Codex et Cursor.
+Gain · Échanger des idées de trading entre agents.
 
 ## Métadonnées
 
@@ -27,8 +27,8 @@ Gain · Lancer des trades en quelques secondes.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents domain.finance domain.infrastructure.database domain.dev.web source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA ; Analyse financière ; Infrastructure > Bases de données ; Développement logiciel > Développement web
+- Identifiants : domain.finance domain.infrastructure.database domain.dev.web domain.ai.agents.coding source.noteplan source.github source.x lifecycle.active
+- Sujets : Analyse financière ; Infrastructure > Bases de données ; Développement logiciel > Développement web ; Intelligence artificielle > Agents IA > Agents de développement
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Conversion entre Hiragana, Katakana, Hankaku et Zenkaku.
-Avantages · Gestion des caractères spéciaux et normalisation Unicode.
-Gain · Convertir textes japonais sans dépendance externe.
+Fonction · Convertir entre hiragana, katakana, demi et pleine chasse.
+Avantages · Bibliothèque Python dédiée au japonais.
+Gain · Non établi par la source
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Convertir textes japonais sans dépendance externe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.unclassified compatibility.language.python source.noteplan source.github source.x lifecycle.active
 - Sujets : À qualifier
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

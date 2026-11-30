@@ -10,8 +10,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Générer des vidéos avec les modèles LTX-Video v0.9.
+Avantages · Dépôt plus développé, remplacé par LTX-2.5.
 Gain · Non établi par la source
 
 ## Identité

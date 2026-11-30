@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Interagit avec le code via des commandes CLI.  
-Avantages · Gère des tâches comme grep, edition de fichiers.  
-Gain · Exécuter des commandes sans quitter le terminal.
+Fonction · Lire le code, modifier fichiers et exécuter des commandes en terminal.
+Avantages · Agent CLI minimal open source de Mistral.
+Gain · Valider chaque action risquée avant exécution.
 
 ## Identité
 

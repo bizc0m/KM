@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Audit et analyse des comptes publicitaires sur 12 plateformes.  
-Avantages · Rapports JSON versionnés avec preuves et diagnostics.  
-Gain · Lancer des audits et optimiser sans modifier directement les comptes.
+Fonction · Auditer des comptes publicitaires depuis Claude Code.
+Avantages · Douze plateformes, lecture seule, licence MIT.
+Gain · Savoir quoi corriger en priorité dans ses campagnes.
 
 ## Identité
 
@@ -31,8 +31,8 @@ Gain · Lancer des audits et optimiser sans modifier directement les comptes.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.communication capability.automation.publish source.noteplan source.github source.x lifecycle.active
-- Sujets : Communication et publication
+- Identifiants : domain.communication domain.ai.agents.coding capability.automation.publish source.noteplan source.github source.x lifecycle.active
+- Sujets : Communication et publication ; Intelligence artificielle > Agents IA > Agents de développement
 - Fonctions : Automatiser des actions > Publier sur plusieurs réseaux
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

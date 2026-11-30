@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Automate trades sur exchanges crypto via Python.
-Avantages · Backtesting et optimisation par machine learning.
-Gain · Lancer des stratégies sans risque financier.
+Fonction · Automatiser le trading de cryptomonnaies en Python.
+Avantages · Tests rétrospectifs, optimisation par apprentissage automatique, contrôle Telegram.
+Gain · Tester une stratégie en mode Dry-Run avant d'engager de l'argent.
 
 ## Identité
 

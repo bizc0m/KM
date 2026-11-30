@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Patcher des applications Android avec ReVanced Patcher.
+Avantages · Téléchargement automatique des applications et choix des patchs.
+Gain · Sélectionner et appliquer des patchs depuis une application Android.
 
 ## Identité
 

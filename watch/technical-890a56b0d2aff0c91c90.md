@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécute des agents via des plugins modulables.
-Avantages · Architecture basée sur Cordis pour composabilité.
-Gain · Lancer des tâches sans configuration complexe.
+Fonction · Exécuter l'environnement d'agent open source de DeepSeek.
+Avantages · Architecture tout-extension fondée sur Cordis, en préversion.
+Gain · Ouvrir l'interface web par une commande npx.
 
 ## Identité
 

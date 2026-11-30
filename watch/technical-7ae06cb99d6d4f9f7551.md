@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère les tâches longues et les collaborations d'agents.  
-Avantages · Conserve les décisions, preuves et responsabilités entre sessions.  
-Gain · Analyser les résultats, comparer les approches et continuer sans redémarrer.
+Fonction · Conserver objectifs, progrès et décisions d'agents entre sessions.
+Avantages · Plan de contrôle neutre pour Codex, Claude Code et DeepSeek.
+Gain · Reprendre un travail d'agent long sans perdre le contexte.
 
 ## Métadonnées
 
@@ -25,8 +25,9 @@ Gain · Analyser les résultats, comparer les approches et continuer sans redém
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents source.raindrop source.github lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA
+- Identifiants : domain.ai.agents.memory domain.ai.agents.coding domain.ai.llm capability.memory source.raindrop source.github lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Mémoire des agents ; Intelligence artificielle > Agents IA > Agents de développement ; Intelligence artificielle > Modèles de langage
+- Fonctions : Conserver le contexte
 - Provenance : Raindrop ; GitHub
 - État : Actif
 

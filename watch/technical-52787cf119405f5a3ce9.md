@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Compression décompression DEFLATE GZIP Zlib.
-Avantages · Performances supérieures à pako UZIP.js.
-Gain · Comprimer décompresser sans dépendances externes.
+Fonction · Compresser et décompresser des données en JavaScript.
+Avantages · Paquet de 8 ko, formats DEFLATE, GZIP et Zlib.
+Gain · Échanger des données compressées avec d'autres outils compatibles.
 
 ## Identité
 

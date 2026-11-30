@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Exporter des conversations d'IA vers Notion pour archiver facilement.
+Fonction · Exporter en masse ses conversations IA.
+Avantages · ChatGPT, Claude, Gemini et Perplexity vers Notion, Obsidian, Markdown ou PDF.
+Gain · Sauvegarder son historique IA en un clic.
 
 ## Métadonnées
 
@@ -25,8 +27,8 @@ Exporter des conversations d'IA vers Notion pour archiver facilement.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai capability.documents.export compatibility.format.pdf source.noteplan lifecycle.active
-- Sujets : Intelligence artificielle
+- Identifiants : domain.ai.llm capability.documents.export compatibility.format.pdf source.noteplan lifecycle.active
+- Sujets : Intelligence artificielle > Modèles de langage
 - Fonctions : Traiter des documents > Exporter des conversations
 - Compatibilités : Formats > PDF
 - Provenance : NotePlan Calendar

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Convertit du texte en audio via un modèle TTS.
-Avantages · Modèle léger avec 82M de paramètres, qualité comparable.
-Gain · Génère et enregistre des fichiers audio sans dépendances externes.
+Fonction · Synthétiser de la voix avec le modèle Kokoro-82M.
+Avantages · 82 millions de paramètres, poids sous licence Apache.
+Gain · Déployer la synthèse vocale en production ou projet personnel.
 
 ## Identité
 

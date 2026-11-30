@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Recherche d'informations sur un utilisateur via des sites web. Génère des rapports structurés.
+Fonction · Constituer un dossier sur une personne depuis son pseudonyme.
+Avantages · Vérification de comptes sur de très nombreux sites, sans clé API.
+Gain · Rassembler les informations publiques de profils en une recherche.
 
 ## Identité
 

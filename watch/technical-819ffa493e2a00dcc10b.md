@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Permet d'établir des connexions WebSocket en Python
+Fonction · Construire des serveurs et clients WebSocket en Python.
+Avantages · Fondé sur asyncio, implémentations threading et trio disponibles.
+Gain · Écrire un serveur WebSocket avec une API à coroutines.
 
 ## Identité
 

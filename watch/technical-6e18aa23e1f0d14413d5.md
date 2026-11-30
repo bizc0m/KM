@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Convertir HTML, CSS, médias en vidéos MP4 déterministes.  
-Avantages · Intégration avec des agents de codage pour générer des vidéos.  
-Gain · Lancer des tâches de rendu sans configuration complexe.
+Fonction · Créer et modifier des vidéos par IA à partir de HTML.
+Avantages · Cadre open source Apache 2.0, conçu pour les agents.
+Gain · Modifier un seul élément d'une vidéo, jusqu'à l'image près.
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Lancer des tâches de rendu sans configuration complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.audio domain.media.video domain.ai.agents.coding domain.dev.quality capability.generate.video capability.code.assist compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
-- Sujets : Audio, vidéo et création > Audio ; Audio, vidéo et création > Vidéo ; Intelligence artificielle > Agents IA > Agents de développement ; Développement logiciel > Qualité du code
-- Fonctions : Générer des contenus > Générer une vidéo ; Assister le développement
+- Identifiants : domain.ai.agents domain.media.audio domain.media.video domain.media.image capability.generate.video compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA ; Audio, vidéo et création > Audio ; Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Images et graphisme
+- Fonctions : Générer des contenus > Générer une vidéo
 - Compatibilités : Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

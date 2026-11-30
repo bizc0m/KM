@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Gère les agents AI pour tâches spécifiques.  
-Avantages · Intégration de modèles et outils préconfigurés.  
-Gain · Automatiser les workflows sans codage.
+Fonction · Construire des applications LLM et des agents.
+Avantages · Intégrations de modèles, d'outils et de récupération documentaire.
+Gain · Non établi par la source
 
 ## Métadonnées
 

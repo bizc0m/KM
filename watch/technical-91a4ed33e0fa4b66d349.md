@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Enumère des sous-domaines via des moteurs de recherche.  
-Avantages · Intègre subbrute pour force brute avec liste de mots.  
-Gain · Lancer l'analyse de sous-domaines sans configuration complexe.
+Fonction · Énumérer les sous-domaines d'un site.
+Avantages · Moteurs Google, Bing, Baidu et sources Virustotal, DNSdumpster.
+Gain · Compléter la recherche par force brute via subbrute.
 
 ## Identité
 

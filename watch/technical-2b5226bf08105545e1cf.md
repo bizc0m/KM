@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Crée des applications sans installation locale avec des outils open source.
+Fonction · Fournir une base Postgres avec authentification et API générées.
+Avantages · API REST et GraphQL auto-générées, temps réel, stockage de fichiers.
+Gain · Éviter de monter soi-même authentification, API et stockage.
 
 ## Identité
 

@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Détecter des logiciels espions connus sur ordinateur et téléphone.
+Avantages · Vérifications hors ligne, 27 langues, liens, courriels, fichiers et QR codes.
+Gain · Contrôler ses appareils sans envoyer de données hors de l'ordinateur.
 
 ## Identité
 

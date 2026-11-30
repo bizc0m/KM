@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Recherche web et analyse de mentions.  
-Avantages · Résultats complets avec métadonnées et URLs.  
-Gain · Éviter de scraper manuellement les pages.
+Fonction · Rechercher les mentions en ligne d'une requête ou d'un pseudonyme.
+Avantages · Interroge Google, extrait titres et URL, licence MIT.
+Gain · Cartographier profils sociaux et forums liés à un pseudonyme.
 
 ## Identité
 
@@ -31,9 +31,8 @@ Gain · Éviter de scraper manuellement les pages.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents domain.osint domain.data.web capability.scraping source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA ; Cybersécurité > Renseignement en sources ouvertes ; Données et connaissances > Collecte web
-- Fonctions : Extraire des données web
+- Identifiants : domain.ai.agents domain.osint source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA ; Cybersécurité > Renseignement en sources ouvertes
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

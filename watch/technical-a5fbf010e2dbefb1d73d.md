@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Intercepter et inspecter le trafic HTTP, chiffré ou non.
+Avantages · Console interactive, version ligne de commande et interface web.
+Gain · Déboguer des échanges HTTP/2 et WebSockets.
 
 ## Identité
 
@@ -31,8 +31,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
-- Sujets : À qualifier
+- Identifiants : domain.privacy capability.privacy.encrypt compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
+- Sujets : Cybersécurité > Protection des données
+- Fonctions : Chiffrer
 - Compatibilités : Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

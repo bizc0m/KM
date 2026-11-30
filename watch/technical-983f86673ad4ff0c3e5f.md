@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Compresser des images en mémoire avec des codecs variés
+Fonction · Compresser et décompresser des tampons d'images scientifiques en Python.
+Avantages · Nombreux codecs dont Blosc, Brotli, LZ4, DEFLATE et ZSTD.
+Gain · Fournir les codecs à tifffile, czifile ou zarr.
 
 ## Identité
 

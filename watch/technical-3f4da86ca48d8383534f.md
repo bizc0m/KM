@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Enregistrer et gérer des raccourcis clavier globaux sur Mac.
+Avantages · Compatible Mac App Store, API documentée.
+Gain · Déclencher une action par raccourci dans tout le système.
 
 ## Identité
 

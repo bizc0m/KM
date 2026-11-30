@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Synchronise en temps réel des structures Go/JS via SSE/WebSockets.  
-Avantages · Mises à jour delta via arbre merkle, reprise après perte de connexion.  
-Gain · Éviter de gérer les connexions manuellement, synchroniser selectivement.
+Fonction · Synchroniser des objets en temps réel entre Go et JavaScript.
+Avantages · SSE ou WebSockets, mises à jour différentielles par arbre de Merkle.
+Gain · Reprendre après reconnexion par un petit correctif.
 
 ## Identité
 

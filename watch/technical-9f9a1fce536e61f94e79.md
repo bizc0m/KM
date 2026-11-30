@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Diffuser des jeux depuis NVIDIA GameStream ou Sunshine.
+Avantages · Décodage matériel, H.264, HEVC, AV1, HDR et son 7.1.
+Gain · Jouer à distance sur Windows, Mac ou Linux.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.audio source.noteplan source.github source.x lifecycle.active
-- Sujets : Audio, vidéo et création > Audio
+- Identifiants : domain.media.audio domain.dev.quality source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Audio ; Développement logiciel > Qualité du code
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

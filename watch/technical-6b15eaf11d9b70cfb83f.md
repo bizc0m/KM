@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Editer, signer, rediger, convertir PDF localement ou en ligne.  
-Avantages · Outils de traitement PDF sans dépendance externe.  
-Gain · Automatiser workflows sans coder via interface graphique.
+Fonction · Éditer, signer, caviarder et convertir des PDF.
+Avantages · Application bureau, navigateur ou serveur auto-hébergé avec API privée.
+Gain · Traiter des PDF sans les envoyer à un service externe.
 
 ## Identité
 
@@ -31,10 +31,10 @@ Gain · Automatiser workflows sans coder via interface graphique.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure domain.dev.api domain.data.documents capability.automation capability.documents.convert compatibility.format.pdf source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.infrastructure domain.dev.api domain.data.documents capability.automation capability.documents.convert compatibility.format.pdf compatibility.interface.desktop source.noteplan source.github source.x lifecycle.active
 - Sujets : Infrastructure ; Développement logiciel > API et services applicatifs ; Données et connaissances > Documents
 - Fonctions : Automatiser des actions ; Traiter des documents > Convertir des documents
-- Compatibilités : Formats > PDF
+- Compatibilités : Formats > PDF ; Interfaces > Application de bureau
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Installer et gérer des logiciels précompilés sur macOS et Linux.
-Avantages · Workflow CLI simplifié pour l'installation sans interface graphique.
-Gain · Éviter les clics, glisser-déposer et manipulations manuelles.
+Fonction · Installer des applications précompilées via Homebrew.
+Avantages · Applications graphiques, outils CLI, polices et extensions, macOS et Linux.
+Gain · Éviter de glisser une icône pour installer une application.
 
 ## Identité
 

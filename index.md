@@ -7,8 +7,8 @@
 | `watch-technical-e0115360a6844a263ba2-md` | `watch/technical-e0115360a6844a263ba2.md` | outil | #memoire-agents | actif |
 | `watch-technical-70ff3d2843a80c7cf867-md` | `watch/technical-70ff3d2843a80c7cf867.md` | outil | #python | actif |
 | `watch-technical-6056740628cf01a1e192-md` | `watch/technical-6056740628cf01a1e192.md` | outil | #extraction-web, #python | actif |
-| `watch-technical-58c0429fbd3fbdeb924d-md` | `watch/technical-58c0429fbd3fbdeb924d.md` | outil | #extraction-web, #automatisation-navigateur | actif |
-| `watch-technical-37abca5ae9be9ed91364-md` | `watch/technical-37abca5ae9be9ed91364.md` | outil | #extraction-web, #automatisation-navigateur, #python | actif |
+| `watch-technical-58c0429fbd3fbdeb924d-md` | `watch/technical-58c0429fbd3fbdeb924d.md` | outil | #extraction-web, #automatisation-navigateur, #pdf | actif |
+| `watch-technical-37abca5ae9be9ed91364-md` | `watch/technical-37abca5ae9be9ed91364.md` | outil | #extraction-web, #automatisation-navigateur, #python, #pdf | actif |
 | `watch-technical-84665a8eb6724cf52290-md` | `watch/technical-84665a8eb6724cf52290.md` | outil | #extraction-web, #automatisation-navigateur, #python | actif |
 | `watch-technical-8d00fb1736bf5ed195c0-md` | `watch/technical-8d00fb1736bf5ed195c0.md` | outil |  | actif |
 | `watch-technical-974efe047684d1a87507-md` | `watch/technical-974efe047684d1a87507.md` | outil |  | actif |
@@ -16,7 +16,7 @@
 | `watch-technical-0d58a5af5e1ec59c12fd-md` | `watch/technical-0d58a5af5e1ec59c12fd.md` | outil | #python | actif |
 | `watch-technical-187af07c5c79815c0323-md` | `watch/technical-187af07c5c79815c0323.md` | outil | #memoire-agents, #agents-code, #terminal | actif |
 | `watch-technical-79f49fc219e62c153dd6-md` | `watch/technical-79f49fc219e62c153dd6.md` | outil | #mcp | actif |
-| `watch-technical-2e317194feb446319292-md` | `watch/technical-2e317194feb446319292.md` | outil | #extraction-web | actif |
+| `watch-technical-2e317194feb446319292-md` | `watch/technical-2e317194feb446319292.md` | outil | #extraction-web, #python | actif |
 | `watch-technical-23762f3396360616b66d-md` | `watch/technical-23762f3396360616b66d.md` | outil | #python | actif |
 | `watch-technical-8cd79d2a3421062e8b8f-md` | `watch/technical-8cd79d2a3421062e8b8f.md` | outil |  | actif |
 | `watch-technical-a6c0816f71eb3b27ed5d-md` | `watch/technical-a6c0816f71eb3b27ed5d.md` | outil | #inference-locale, #extraction-web | actif |
@@ -38,7 +38,7 @@
 | `watch-technical-bcd0154c6d60ef4c770e-md` | `watch/technical-bcd0154c6d60ef4c770e.md` | outil | #generation-images, #skills-agents | actif |
 | `watch-technical-d19bb531a3fa1cced1d5-md` | `watch/technical-d19bb531a3fa1cced1d5.md` | outil | #terminal | actif |
 | `watch-technical-7f0fab5ea6c7bf3c66b8-md` | `watch/technical-7f0fab5ea6c7bf3c66b8.md` | outil | #generation-video, #generation-images | actif |
-| `watch-technical-788ada22f51fe2f2fa47-md` | `watch/technical-788ada22f51fe2f2fa47.md` | outil | #generation-video, #generation-images | actif |
+| `watch-technical-788ada22f51fe2f2fa47-md` | `watch/technical-788ada22f51fe2f2fa47.md` | outil | #generation-video | actif |
 | `watch-technical-77b8dbfe1a67f3a75dd3-md` | `watch/technical-77b8dbfe1a67f3a75dd3.md` | outil |  | actif |
 | `watch-technical-4dbf8b61c8b24b3bf369-md` | `watch/technical-4dbf8b61c8b24b3bf369.md` | outil | #synthese-vocale | actif |
 | `watch-technical-d134d2be78086407ccc7-md` | `watch/technical-d134d2be78086407ccc7.md` | outil | #kunrei-shiki | actif |
@@ -82,17 +82,17 @@
 | `watch-technical-9f2d613fa72208f070af-md` | `watch/technical-9f2d613fa72208f070af.md` | outil | #generation-video | actif |
 | `watch-technical-a20c9aa0d65af0c30ef3-md` | `watch/technical-a20c9aa0d65af0c30ef3.md` | outil | #macos, #terminal | actif |
 | `watch-technical-0df148c112952115ab07-md` | `watch/technical-0df148c112952115ab07.md` | outil |  | actif |
-| `watch-technical-4644da68394e9f31c315-md` | `watch/technical-4644da68394e9f31c315.md` | outil | #retraits | actif |
+| `watch-technical-4644da68394e9f31c315-md` | `watch/technical-4644da68394e9f31c315.md` | outil |  | actif |
 | `watch-technical-d758de2fa9fb5f8a8a0a-md` | `watch/technical-d758de2fa9fb5f8a8a0a.md` | outil | #generation-video, #generation-images | actif |
 | `watch-technical-c68e0c3a6fae281f326e-md` | `watch/technical-c68e0c3a6fae281f326e.md` | outil | #generation-video, #generation-3d | actif |
 | `watch-technical-ddaf6a4e47052c78f577-md` | `watch/technical-ddaf6a4e47052c78f577.md` | outil | #macos | actif |
 | `watch-technical-5df796ab503a8d739fed-md` | `watch/technical-5df796ab503a8d739fed.md` | outil |  | actif |
-| `watch-technical-520e4da6a7c1579f99e5-md` | `watch/technical-520e4da6a7c1579f99e5.md` | outil |  | actif |
+| `watch-technical-520e4da6a7c1579f99e5-md` | `watch/technical-520e4da6a7c1579f99e5.md` | outil | #python | actif |
 | `watch-technical-7a594581c974b2ee06f1-md` | `watch/technical-7a594581c974b2ee06f1.md` | outil | #python | actif |
 | `watch-technical-ec673bd7694d3a658bba-md` | `watch/technical-ec673bd7694d3a658bba.md` | outil | #agents-code | actif |
 | `watch-technical-005abdbffd4cbd1b8847-md` | `watch/technical-005abdbffd4cbd1b8847.md` | outil | #python | actif |
 | `watch-technical-b9ac35d61d6241b1b7d8-md` | `watch/technical-b9ac35d61d6241b1b7d8.md` | outil | #bacnet | actif |
-| `watch-technical-b129a2dad3bbb6a6df85-md` | `watch/technical-b129a2dad3bbb6a6df85.md` | outil | #katakana | actif |
+| `watch-technical-b129a2dad3bbb6a6df85-md` | `watch/technical-b129a2dad3bbb6a6df85.md` | outil | #katakana, #python | actif |
 | `watch-technical-d4e1eaab70bcb24bf651-md` | `watch/technical-d4e1eaab70bcb24bf651.md` | outil |  | actif |
 | `watch-technical-e2cbe928ecd9a74f37a7-md` | `watch/technical-e2cbe928ecd9a74f37a7.md` | outil |  | actif |
 | `watch-technical-85cf39efea4c32d2ef3c-md` | `watch/technical-85cf39efea4c32d2ef3c.md` | outil | #python | #ROUGE |
@@ -117,15 +117,15 @@
 | `watch-technical-552480b4f83f4b977645-md` | `watch/technical-552480b4f83f4b977645.md` | outil | #generation-video, #generation-images | actif |
 | `watch-technical-3f4da86ca48d8383534f-md` | `watch/technical-3f4da86ca48d8383534f.md` | outil |  | actif |
 | `watch-technical-0ab174b3cfd6fa55ca88-md` | `watch/technical-0ab174b3cfd6fa55ca88.md` | outil | #mcp | actif |
-| `watch-technical-91de4f59eb790e03de9e-md` | `watch/technical-91de4f59eb790e03de9e.md` | outil | #extraction-web, #conversion-documents, #mcp | actif |
+| `watch-technical-91de4f59eb790e03de9e-md` | `watch/technical-91de4f59eb790e03de9e.md` | outil | #extraction-web, #conversion-documents, #mcp, #application-bureau | actif |
 | `watch-technical-6b0d6844a1825aa4d5da-md` | `watch/technical-6b0d6844a1825aa4d5da.md` | outil | #extraction-web, #mcp | actif |
 | `watch-technical-54bf60dbd90985448ffd-md` | `watch/technical-54bf60dbd90985448ffd.md` | outil |  | actif |
 | `watch-technical-4e715c3f16486f85f74e-md` | `watch/technical-4e715c3f16486f85f74e.md` | outil |  | actif |
-| `watch-technical-a5fbf010e2dbefb1d73d-md` | `watch/technical-a5fbf010e2dbefb1d73d.md` | outil | #terminal | actif |
+| `watch-technical-a5fbf010e2dbefb1d73d-md` | `watch/technical-a5fbf010e2dbefb1d73d.md` | outil | #terminal, #chiffrement | actif |
 | `watch-technical-bfbf509a4b3bf34e42fa-md` | `watch/technical-bfbf509a4b3bf34e42fa.md` | outil | #generation-video, #generation-images | actif |
 | `watch-technical-2129cfdaefdf86980591-md` | `watch/technical-2129cfdaefdf86980591.md` | outil | #python | actif |
 | `watch-technical-0e18a14e639bd2136bf6-md` | `watch/technical-0e18a14e639bd2136bf6.md` | outil | #macos | actif |
-| `watch-technical-9f9a1fce536e61f94e79-md` | `watch/technical-9f9a1fce536e61f94e79.md` | outil |  | actif |
+| `watch-technical-9f9a1fce536e61f94e79-md` | `watch/technical-9f9a1fce536e61f94e79.md` | outil | #hevc, #av1 | actif |
 | `watch-technical-d0d951d500e0a6ae2a0e-md` | `watch/technical-d0d951d500e0a6ae2a0e.md` | outil | #react | actif |
 | `watch-technical-17c9d333777b6545efcf-md` | `watch/technical-17c9d333777b6545efcf.md` | outil | #skills-agents | actif |
 | `watch-technical-8850110282c0b220a399-md` | `watch/technical-8850110282c0b220a399.md` | outil | #python | actif |
@@ -135,7 +135,7 @@
 | `watch-technical-baffcb4d50a5b911d3b9-md` | `watch/technical-baffcb4d50a5b911d3b9.md` | outil |  | actif |
 | `watch-technical-e0cba12481f6469b455b-md` | `watch/technical-e0cba12481f6469b455b.md` | outil |  | actif |
 | `watch-technical-e4d3b81674545d24dce2-md` | `watch/technical-e4d3b81674545d24dce2.md` | outil | #react, #compression-images, #generation-images | actif |
-| `watch-technical-6087a9e93e8370bfdf37-md` | `watch/technical-6087a9e93e8370bfdf37.md` | outil |  | actif |
+| `watch-technical-6087a9e93e8370bfdf37-md` | `watch/technical-6087a9e93e8370bfdf37.md` | outil | #windows, #macos | actif |
 | `watch-technical-dfc79e04c31dedce2fda-md` | `watch/technical-dfc79e04c31dedce2fda.md` | outil |  | actif |
 | `watch-technical-92e08c29ab9430064973-md` | `watch/technical-92e08c29ab9430064973.md` | outil |  | actif |
 | `watch-technical-d448ff464953c624c46b-md` | `watch/technical-d448ff464953c624c46b.md` | outil |  | actif |
@@ -143,17 +143,17 @@
 | `watch-technical-ffccace0ba14fd154d90-md` | `watch/technical-ffccace0ba14fd154d90.md` | outil | #application-bureau, #terminal | actif |
 | `watch-technical-a9b556051dc6e3270941-md` | `watch/technical-a9b556051dc6e3270941.md` | outil |  | actif |
 | `watch-technical-005bd9f29aff8832050b-md` | `watch/technical-005bd9f29aff8832050b.md` | outil |  | actif |
-| `watch-technical-9d73bfe0d8c7ab5fcbad-md` | `watch/technical-9d73bfe0d8c7ab5fcbad.md` | outil | #publication-sociale, #generation-video | actif |
+| `watch-technical-9d73bfe0d8c7ab5fcbad-md` | `watch/technical-9d73bfe0d8c7ab5fcbad.md` | outil | #publication-sociale, #generation-video, #montage-video, #mcp | actif |
 | `watch-technical-900a21d15cb137a3898f-md` | `watch/technical-900a21d15cb137a3898f.md` | outil | #montage-video, #generation-video | actif |
 | `watch-technical-ffc05a5b982c09b92791-md` | `watch/technical-ffc05a5b982c09b92791.md` | outil | #extraction-web, #mcp | actif |
 | `watch-technical-4d03aa0eeecb3abfcbad-md` | `watch/technical-4d03aa0eeecb3abfcbad.md` | outil | #extraction-web, #mcp | actif |
-| `watch-technical-ae44b7c5c77979957073-md` | `watch/technical-ae44b7c5c77979957073.md` | outil | #orchestration-agents, #skills-agents | actif |
-| `watch-technical-93152872bca09aedc930-md` | `watch/technical-93152872bca09aedc930.md` | outil |  | actif |
+| `watch-technical-ae44b7c5c77979957073-md` | `watch/technical-ae44b7c5c77979957073.md` | outil | #orchestration-agents, #skills-agents, #agents-code, #mcp | actif |
+| `watch-technical-93152872bca09aedc930-md` | `watch/technical-93152872bca09aedc930.md` | outil | #fusain, #aquarelle | actif |
 | `watch-technical-d901bca414317e807569-md` | `watch/technical-d901bca414317e807569.md` | outil |  | actif |
 | `watch-technical-4a0a9b6b8e6fee613315-md` | `watch/technical-4a0a9b6b8e6fee613315.md` | outil | #macos | actif |
 | `watch-technical-1d1f56d738ca1db480ae-md` | `watch/technical-1d1f56d738ca1db480ae.md` | outil | #macos | actif |
 | `watch-technical-43735442ecee44ff00c4-md` | `watch/technical-43735442ecee44ff00c4.md` | outil |  | actif |
-| `watch-technical-34a75990427dfeb34af2-md` | `watch/technical-34a75990427dfeb34af2.md` | outil |  | actif |
+| `watch-technical-34a75990427dfeb34af2-md` | `watch/technical-34a75990427dfeb34af2.md` | outil | #ai, #sketch, #xcf | actif |
 | `watch-technical-b16a853fd3330c5eaa09-md` | `watch/technical-b16a853fd3330c5eaa09.md` | outil | #python | actif |
 | `watch-technical-f57d7abfe4ccf7114148-md` | `watch/technical-f57d7abfe4ccf7114148.md` | outil | #transcription, #python, #terminal | actif |
 | `watch-technical-ec8eeed6bdfe52f370a1-md` | `watch/technical-ec8eeed6bdfe52f370a1.md` | outil | #automatisation-navigateur, #macos, #python | actif |
@@ -184,9 +184,9 @@
 | `watch-technical-f02783bd848306e7457b-md` | `watch/technical-f02783bd848306e7457b.md` | outil |  | actif |
 | `watch-technical-8317f5fa97f4954a5d4f-md` | `watch/technical-8317f5fa97f4954a5d4f.md` | outil | #generation-video, #generation-images | actif |
 | `watch-technical-b1d87499edb0ad1e43f4-md` | `watch/technical-b1d87499edb0ad1e43f4.md` | outil | #synthese-vocale | actif |
-| `watch-technical-9393728b99ba6f234816-md` | `watch/technical-9393728b99ba6f234816.md` | outil |  | actif |
+| `watch-technical-9393728b99ba6f234816-md` | `watch/technical-9393728b99ba6f234816.md` | outil | #entonnoirs | actif |
 | `watch-technical-b9a75739439a1096d99d-md` | `watch/technical-b9a75739439a1096d99d.md` | outil | #generation-video, #generation-images | actif |
-| `watch-technical-988f8f7e5e6a1cde515f-md` | `watch/technical-988f8f7e5e6a1cde515f.md` | outil |  | actif |
+| `watch-technical-988f8f7e5e6a1cde515f-md` | `watch/technical-988f8f7e5e6a1cde515f.md` | outil | #pagination, #react | actif |
 | `watch-technical-910a08b6af8e55cc077d-md` | `watch/technical-910a08b6af8e55cc077d.md` | outil |  | actif |
 | `watch-technical-818b97133e861836a34b-md` | `watch/technical-818b97133e861836a34b.md` | outil |  | actif |
 | `watch-technical-e0c736c548ec8d5fa375-md` | `watch/technical-e0c736c548ec8d5fa375.md` | outil | #generation-video | actif |
@@ -206,12 +206,12 @@
 | `watch-technical-f455244019dc799e3f60-md` | `watch/technical-f455244019dc799e3f60.md` | outil |  | actif |
 | `watch-technical-200f4f9f3b7e9e0f30c9-md` | `watch/technical-200f4f9f3b7e9e0f30c9.md` | outil | #python | actif |
 | `watch-technical-511a5089717fad8aad51-md` | `watch/technical-511a5089717fad8aad51.md` | outil | #extraction-web | actif |
-| `watch-technical-47f46a69b01e4f3d3d09-md` | `watch/technical-47f46a69b01e4f3d3d09.md` | outil |  | actif |
+| `watch-technical-47f46a69b01e4f3d3d09-md` | `watch/technical-47f46a69b01e4f3d3d09.md` | outil | #liens, #courriels | actif |
 | `watch-technical-75279b216fe826400d21-md` | `watch/technical-75279b216fe826400d21.md` | outil | #react | actif |
 | `watch-technical-a6b69a3250888a50d354-md` | `watch/technical-a6b69a3250888a50d354.md` | outil |  | actif |
 | `watch-technical-9cd3273e9ce8f0bb884d-md` | `watch/technical-9cd3273e9ce8f0bb884d.md` | outil | #macos | actif |
 | `watch-technical-863adbb8c03ef3ea3d6b-md` | `watch/technical-863adbb8c03ef3ea3d6b.md` | outil | #capture-notes | actif |
-| `watch-technical-8bee61d896b5e33a0c30-md` | `watch/technical-8bee61d896b5e33a0c30.md` | outil | #clonage-vocal | actif |
+| `watch-technical-8bee61d896b5e33a0c30-md` | `watch/technical-8bee61d896b5e33a0c30.md` | outil | #clonage-vocal, #transcription | actif |
 | `watch-technical-e9eb05e2bf38f125a62f-md` | `watch/technical-e9eb05e2bf38f125a62f.md` | outil |  | actif |
 | `watch-technical-1e83b6596b947b071d50-md` | `watch/technical-1e83b6596b947b071d50.md` | outil | #simulation, #memoire-agents | actif |
 | `watch-technical-48dbbdd8fd0d302995a7-md` | `watch/technical-48dbbdd8fd0d302995a7.md` | outil | #skills-agents, #specification | actif |
@@ -228,7 +228,7 @@
 | `watch-technical-26c8fae19248128175bf-md` | `watch/technical-26c8fae19248128175bf.md` | outil |  | actif |
 | `watch-technical-672e5954b0a4b96827a6-md` | `watch/technical-672e5954b0a4b96827a6.md` | outil |  | actif |
 | `watch-technical-674690abd042252d5376-md` | `watch/technical-674690abd042252d5376.md` | outil | #generation-3d, #python, #generation-images | actif |
-| `watch-technical-8e516fbfe344018b3245-md` | `watch/technical-8e516fbfe344018b3245.md` | outil | #mcp, #terminal, #orchestration-agents | actif |
+| `watch-technical-8e516fbfe344018b3245-md` | `watch/technical-8e516fbfe344018b3245.md` | outil | #mcp, #terminal | actif |
 | `watch-technical-b79207044bee1b2d7073-md` | `watch/technical-b79207044bee1b2d7073.md` | outil |  | actif |
 | `watch-technical-994bb8c95881181b98b3-md` | `watch/technical-994bb8c95881181b98b3.md` | outil | #chiffrement | actif |
 | `watch-book-to-skill-md` | `watch/book-to-skill.md` | outil | #skills-agents, #mcp | actif |
@@ -238,12 +238,12 @@
 | `watch-technical-cb5d126cbda2eedef29e-md` | `watch/technical-cb5d126cbda2eedef29e.md` | outil | #react | actif |
 | `watch-technical-4f72d6274858ca1e8190-md` | `watch/technical-4f72d6274858ca1e8190.md` | outil | #generation-3d | actif |
 | `watch-technical-8eec6dc58fee3af126d1-md` | `watch/technical-8eec6dc58fee3af126d1.md` | outil | #publication-sociale | actif |
-| `watch-technical-2ac64d2afb7018ac9ff2-md` | `watch/technical-2ac64d2afb7018ac9ff2.md` | outil | #skills-agents | actif |
-| `watch-technical-533d51d9d3dea76fea8f-md` | `watch/technical-533d51d9d3dea76fea8f.md` | outil | #agents-code, #planification-taches, #terminal | actif |
+| `watch-technical-2ac64d2afb7018ac9ff2-md` | `watch/technical-2ac64d2afb7018ac9ff2.md` | outil | #schema, #skills-agents, #pdf | actif |
+| `watch-technical-533d51d9d3dea76fea8f-md` | `watch/technical-533d51d9d3dea76fea8f.md` | outil | #agents-code, #planification-taches, #terminal, #application-bureau | actif |
 | `watch-technical-2ffdb8097dd79859932a-md` | `watch/technical-2ffdb8097dd79859932a.md` | outil | #detection-bots, #securite-web | actif |
 | `watch-technical-fca1fec32410e408c140-md` | `watch/technical-fca1fec32410e408c140.md` | outil |  | actif |
 | `watch-technical-4ae9875513059238a6b2-md` | `watch/technical-4ae9875513059238a6b2.md` | outil | #agents-code, #mcp, #terminal | actif |
-| `watch-technical-8c3dc2a0187cafccea2a-md` | `watch/technical-8c3dc2a0187cafccea2a.md` | outil | #terminal | actif |
+| `watch-technical-8c3dc2a0187cafccea2a-md` | `watch/technical-8c3dc2a0187cafccea2a.md` | outil | #terminal, #application-bureau | actif |
 | `watch-technical-57435869059c16d7e579-md` | `watch/technical-57435869059c16d7e579.md` | outil | #skills-agents | actif |
 | `watch-technical-74dc45b5f749db3d46d0-md` | `watch/technical-74dc45b5f749db3d46d0.md` | outil |  | actif |
 | `watch-technical-c292611ef4a4a5e37455-md` | `watch/technical-c292611ef4a4a5e37455.md` | outil | #modifier | actif |
@@ -267,7 +267,7 @@
 | `watch-technical-9563de7ec1221e077ac4-md` | `watch/technical-9563de7ec1221e077ac4.md` | outil | #python | actif |
 | `watch-technical-cc7d258f82fc4f055019-md` | `watch/technical-cc7d258f82fc4f055019.md` | outil | #agents-code, #terminal | actif |
 | `watch-technical-383ec76df0f9b9e99e36-md` | `watch/technical-383ec76df0f9b9e99e36.md` | outil | #generation-3d | actif |
-| `watch-technical-668711a6e10728221dfc-md` | `watch/technical-668711a6e10728221dfc.md` | outil | #memoire-agents | actif |
+| `watch-technical-668711a6e10728221dfc-md` | `watch/technical-668711a6e10728221dfc.md` | outil | #memoire-agents, #agents-code, #mcp | actif |
 | `watch-nousresearch-hermes-agent-md` | `watch/nousresearch-hermes-agent.md` | outil | #terminal, #memoire-agents | actif |
 | `watch-technical-02e627709adedd541e23-md` | `watch/technical-02e627709adedd541e23.md` | outil | #conversion-documents, #generation-images, #pdf | actif |
 | `watch-technical-457a0ceb1c2bf60a2841-md` | `watch/technical-457a0ceb1c2bf60a2841.md` | outil | #http | actif |
@@ -279,7 +279,7 @@
 | `watch-technical-0ebd1f1b56ff3fc73866-md` | `watch/technical-0ebd1f1b56ff3fc73866.md` | outil | #mac, #windows, #terminal | actif |
 | `watch-technical-18f0542a2dd3c9b424dc-md` | `watch/technical-18f0542a2dd3c9b424dc.md` | outil | #python | actif |
 | `watch-technical-3794fe05156a712cb6fd-md` | `watch/technical-3794fe05156a712cb6fd.md` | outil | #generation-video, #generation-images | actif |
-| `watch-technical-6d84c860baa5311d1e0f-md` | `watch/technical-6d84c860baa5311d1e0f.md` | outil | #recherche-documentaire, #python, #pdf | actif |
+| `watch-technical-6d84c860baa5311d1e0f-md` | `watch/technical-6d84c860baa5311d1e0f.md` | outil | #python, #pdf | actif |
 | `watch-technical-0812a3e04271e2d82124-md` | `watch/technical-0812a3e04271e2d82124.md` | outil |  | actif |
 | `watch-technical-ee446b3bf303b677315c-md` | `watch/technical-ee446b3bf303b677315c.md` | outil |  | actif |
 | `watch-technical-10eda570000d9c7eeda1-md` | `watch/technical-10eda570000d9c7eeda1.md` | outil | #react, #conversion-documents, #generation-images | actif |
@@ -293,20 +293,20 @@
 | `watch-technical-ae2b5f1a3fbdf8f6f54d-md` | `watch/technical-ae2b5f1a3fbdf8f6f54d.md` | outil | #python | actif |
 | `watch-technical-7e07682fe36ee14ea7b5-md` | `watch/technical-7e07682fe36ee14ea7b5.md` | outil | #generation-3d | actif |
 | `watch-technical-78d472c25b2758a70776-md` | `watch/technical-78d472c25b2758a70776.md` | outil | #python, #terminal | actif |
-| `watch-technical-614a514ae65ec429804d-md` | `watch/technical-614a514ae65ec429804d.md` | outil |  | actif |
+| `watch-technical-614a514ae65ec429804d-md` | `watch/technical-614a514ae65ec429804d.md` | outil | #skills-agents | actif |
 | `watch-technical-712121d9735431107601-md` | `watch/technical-712121d9735431107601.md` | outil | #generation-3d | actif |
 | `watch-technical-5ba505eac127e82e4362-md` | `watch/technical-5ba505eac127e82e4362.md` | outil | #transcription, #traduction-audio, #synthese-vocale, #clonage-vocal | actif |
 | `watch-technical-411490b28204e94a3778-md` | `watch/technical-411490b28204e94a3778.md` | outil | #generation-video, #generation-images | actif |
 | `watch-technical-00898489ed72fd55e12d-md` | `watch/technical-00898489ed72fd55e12d.md` | outil | #synthese-vocale, #application-bureau, #inference-locale | actif |
 | `watch-technical-690719855ba11af8d90c-md` | `watch/technical-690719855ba11af8d90c.md` | outil | #react, #agents-code, #pdf, #terminal | actif |
 | `watch-technical-0b5c4741d1c147be5fdd-md` | `watch/technical-0b5c4741d1c147be5fdd.md` | outil | #imessage, #slack, #telegram | actif |
-| `watch-technical-7f84d8cb0f021d98f595-md` | `watch/technical-7f84d8cb0f021d98f595.md` | outil | #application-bureau | actif |
+| `watch-technical-7f84d8cb0f021d98f595-md` | `watch/technical-7f84d8cb0f021d98f595.md` | outil | #application-bureau, #mcp | actif |
 | `watch-technical-757ce536b0a4cbc2f860-md` | `watch/technical-757ce536b0a4cbc2f860.md` | outil | #images, #agents-code | actif |
 | `watch-technical-4df736e310f1a98e2c76-md` | `watch/technical-4df736e310f1a98e2c76.md` | outil | #synthese-vocale, #generation-video | actif |
 | `watch-technical-1579309e1b490fa5279c-md` | `watch/technical-1579309e1b490fa5279c.md` | outil |  | actif |
 | `watch-technical-c88e811a1a66f8cd57ba-md` | `watch/technical-c88e811a1a66f8cd57ba.md` | outil |  | actif |
 | `watch-technical-c0d4875dd605f77caf57-md` | `watch/technical-c0d4875dd605f77caf57.md` | outil |  | actif |
-| `watch-technical-97416d4ba88591c565b7-md` | `watch/technical-97416d4ba88591c565b7.md` | outil | #agents-code | actif |
+| `watch-technical-97416d4ba88591c565b7-md` | `watch/technical-97416d4ba88591c565b7.md` | outil | #competences, #agents-code | actif |
 | `watch-technical-c133b93b912dffd605a2-md` | `watch/technical-c133b93b912dffd605a2.md` | outil | #terminal, #agents-code | actif |
 | `watch-technical-1158f7d0b091e0866c17-md` | `watch/technical-1158f7d0b091e0866c17.md` | outil | #generation-images, #generation-3d | actif |
 | `watch-technical-62ff8b189d833243b52d-md` | `watch/technical-62ff8b189d833243b52d.md` | outil | #generation-images, #generation-3d | actif |
@@ -316,7 +316,7 @@
 | `watch-technical-f2ad2f5dfae253d2f4b6-md` | `watch/technical-f2ad2f5dfae253d2f4b6.md` | outil | #react | actif |
 | `watch-technical-ca7cb887e2ca56aa74cb-md` | `watch/technical-ca7cb887e2ca56aa74cb.md` | outil | #anonymisation | sensible |
 | `watch-technical-d07066251c23560c4586-md` | `watch/technical-d07066251c23560c4586.md` | outil |  | actif |
-| `watch-technical-a352cd98ee30cd20d69a-md` | `watch/technical-a352cd98ee30cd20d69a.md` | outil | #extraction-web, #python | actif |
+| `watch-technical-a352cd98ee30cd20d69a-md` | `watch/technical-a352cd98ee30cd20d69a.md` | outil | #extraction-web, #python, #mcp | actif |
 | `watch-technical-f4619ecbc826ded4db95-md` | `watch/technical-f4619ecbc826ded4db95.md` | outil |  | actif |
 | `watch-technical-d03eda2466f2556e6e1c-md` | `watch/technical-d03eda2466f2556e6e1c.md` | outil | #automatisation-navigateur | actif |
 | `watch-technical-8ae8d27d1412df2cdc2d-md` | `watch/technical-8ae8d27d1412df2cdc2d.md` | outil |  | actif |
@@ -334,7 +334,7 @@
 | `watch-technical-a2736da3d4b4b5c419aa-md` | `watch/technical-a2736da3d4b4b5c419aa.md` | outil |  | actif |
 | `watch-technical-dbbe9adbe528f3b77e3a-md` | `watch/technical-dbbe9adbe528f3b77e3a.md` | outil | #montage-video | actif |
 | `watch-technical-f26060981b4112b4411f-md` | `watch/technical-f26060981b4112b4411f.md` | outil |  | sensible |
-| `watch-technical-7e01176c9d1442c27f9d-md` | `watch/technical-7e01176c9d1442c27f9d.md` | outil | #synthese-vocale | actif |
+| `watch-technical-7e01176c9d1442c27f9d-md` | `watch/technical-7e01176c9d1442c27f9d.md` | outil | #synthese-vocale, #transcription, #traduction-audio | actif |
 | `watch-technical-143ce5c3c11e34fe9ea8-md` | `watch/technical-143ce5c3c11e34fe9ea8.md` | outil | #synthese-vocale, #clonage-vocal | actif |
 | `watch-technical-c45c04c570d8ed1549e8-md` | `watch/technical-c45c04c570d8ed1549e8.md` | outil | #streaming | actif |
 | `watch-technical-24d2ebb24ff35b75f31b-md` | `watch/technical-24d2ebb24ff35b75f31b.md` | outil | #transcription, #traduction-audio | actif |
@@ -350,7 +350,7 @@
 | `watch-technical-73ffc014f69d12660ff8-md` | `watch/technical-73ffc014f69d12660ff8.md` | outil | #generation-video | actif |
 | `watch-technical-e0275c5610589cad14d2-md` | `watch/technical-e0275c5610589cad14d2.md` | outil | #comparaison-modeles, #generation-video | actif |
 | `watch-technical-1f8d61fe04f2cb529ec1-md` | `watch/technical-1f8d61fe04f2cb529ec1.md` | outil |  | actif |
-| `watch-technical-6693a84665174f39d08b-md` | `watch/technical-6693a84665174f39d08b.md` | outil | #logos | actif |
+| `watch-technical-6693a84665174f39d08b-md` | `watch/technical-6693a84665174f39d08b.md` | outil | #stripe | actif |
 | `watch-technical-f8b3849874961eb09fd8-md` | `watch/technical-f8b3849874961eb09fd8.md` | outil | #osint, #anonymisation | actif |
 | `watch-technical-de90088a7594bcc86157-md` | `watch/technical-de90088a7594bcc86157.md` | outil | #osint, #pdf | actif |
 | `watch-technical-acd9eb29cb67574c16ec-md` | `watch/technical-acd9eb29cb67574c16ec.md` | outil | #osint | actif |
@@ -364,9 +364,9 @@
 | `watch-technical-2593ae994f558b741e0a-md` | `watch/technical-2593ae994f558b741e0a.md` | outil | #transcription, #synthese-vocale, #clonage-vocal, #generation-video | actif |
 | `watch-technical-c529972e77a3e48d4fdd-md` | `watch/technical-c529972e77a3e48d4fdd.md` | outil |  | actif |
 | `watch-technical-1a1b1c01fccbb652af5e-md` | `watch/technical-1a1b1c01fccbb652af5e.md` | outil | #generation-images | actif |
-| `watch-technical-4d65fd0e0a726a41e3d2-md` | `watch/technical-4d65fd0e0a726a41e3d2.md` | outil | #osint, #extraction-web | actif |
+| `watch-technical-4d65fd0e0a726a41e3d2-md` | `watch/technical-4d65fd0e0a726a41e3d2.md` | outil | #osint | actif |
 | `watch-technical-af32c93f6e9c60ab06b7-md` | `watch/technical-af32c93f6e9c60ab06b7.md` | outil | #generation-video, #generation-images | actif |
-| `watch-technical-34d5505e0a9890ad64f6-md` | `watch/technical-34d5505e0a9890ad64f6.md` | outil | #generation-video | actif |
+| `watch-technical-34d5505e0a9890ad64f6-md` | `watch/technical-34d5505e0a9890ad64f6.md` | outil | #generation-video, #orchestration-agents | actif |
 | `watch-technical-79b08dab72dcf263294d-md` | `watch/technical-79b08dab72dcf263294d.md` | outil | #memoire-agents | actif |
 | `watch-technical-dfc871508eb563893ba5-md` | `watch/technical-dfc871508eb563893ba5.md` | outil | #react, #python | actif |
 | `watch-technical-2d163384adb685d9a51a-md` | `watch/technical-2d163384adb685d9a51a.md` | outil |  | actif |
@@ -381,7 +381,7 @@
 | `watch-technical-7e693280a600ec11a89d-md` | `watch/technical-7e693280a600ec11a89d.md` | outil | #python | actif |
 | `watch-technical-94c4f976278cef504540-md` | `watch/technical-94c4f976278cef504540.md` | outil | #generation-images, #macos | actif |
 | `watch-technical-c67a2647c3e09c338891-md` | `watch/technical-c67a2647c3e09c338891.md` | outil | #analyse-vulnerabilites | actif |
-| `watch-technical-57e845072d92fede6967-md` | `watch/technical-57e845072d92fede6967.md` | outil | #osint | actif |
+| `watch-technical-57e845072d92fede6967-md` | `watch/technical-57e845072d92fede6967.md` | outil | #osint, #terminal | actif |
 | `watch-technical-73a929f1ca2e1edf16a9-md` | `watch/technical-73a929f1ca2e1edf16a9.md` | outil |  | actif |
 | `watch-technical-0a0ff4b87cf292fe8c93-md` | `watch/technical-0a0ff4b87cf292fe8c93.md` | outil | #extraction-web, #python | actif |
 | `watch-technical-66fc5b1d26e505baaa01-md` | `watch/technical-66fc5b1d26e505baaa01.md` | outil | #python | actif |
@@ -399,10 +399,10 @@
 | `watch-technical-d9575f3020769f3b284b-md` | `watch/technical-d9575f3020769f3b284b.md` | outil | #generation-images, #planification-taches, #mcp, #terminal | actif |
 | `watch-technical-19c0251e942e91d7ee33-md` | `watch/technical-19c0251e942e91d7ee33.md` | outil | #osint, #terminal | actif |
 | `watch-technical-f9d54d6e051498a6f643-md` | `watch/technical-f9d54d6e051498a6f643.md` | outil |  | actif |
-| `watch-technical-6e18aa23e1f0d14413d5-md` | `watch/technical-6e18aa23e1f0d14413d5.md` | outil | #generation-video, #terminal, #agents-code | actif |
+| `watch-technical-6e18aa23e1f0d14413d5-md` | `watch/technical-6e18aa23e1f0d14413d5.md` | outil | #generation-video, #terminal | actif |
 | `watch-technical-49226a0e2e05fa223d37-md` | `watch/technical-49226a0e2e05fa223d37.md` | outil | #pdf | actif |
 | `watch-technical-9bd95807fef95eea1d8c-md` | `watch/technical-9bd95807fef95eea1d8c.md` | outil | #generation-video, #python | actif |
-| `watch-technical-3c2306185b130359af3a-md` | `watch/technical-3c2306185b130359af3a.md` | outil | #python | actif |
+| `watch-technical-3c2306185b130359af3a-md` | `watch/technical-3c2306185b130359af3a.md` | outil | #python, #osint | actif |
 | `watch-technical-c341f7566eb8b34cd45a-md` | `watch/technical-c341f7566eb8b34cd45a.md` | outil | #generation-images | actif |
 | `watch-technical-91a4ed33e0fa4b66d349-md` | `watch/technical-91a4ed33e0fa4b66d349.md` | outil | #osint, #python | actif |
 | `watch-technical-ca8e59013ec56e1d2be5-md` | `watch/technical-ca8e59013ec56e1d2be5.md` | outil | #osint | actif |
@@ -425,7 +425,7 @@
 | `watch-technical-6ff3b2d69dcfadd6ca9a-md` | `watch/technical-6ff3b2d69dcfadd6ca9a.md` | outil | #python | actif |
 | `watch-technical-a5c98bf9207583bed63d-md` | `watch/technical-a5c98bf9207583bed63d.md` | outil | #generation-images, #python, #generation-3d | actif |
 | `watch-technical-092f153418d9f0fea556-md` | `watch/technical-092f153418d9f0fea556.md` | outil |  | actif |
-| `watch-technical-2c7618ba43d1b3a66f75-md` | `watch/technical-2c7618ba43d1b3a66f75.md` | outil | #compression-images | actif |
+| `watch-technical-2c7618ba43d1b3a66f75-md` | `watch/technical-2c7618ba43d1b3a66f75.md` | outil | #compression-images, #python | actif |
 | `watch-technical-36af88678b68da293751-md` | `watch/technical-36af88678b68da293751.md` | outil | #python | #ROUGE |
 | `watch-technical-bad95037fdd2bbd6d122-md` | `watch/technical-bad95037fdd2bbd6d122.md` | outil | #python | actif |
 | `watch-technical-9e1242d02e9fdde47335-md` | `watch/technical-9e1242d02e9fdde47335.md` | outil | #generation-images, #generation-3d | actif |
@@ -438,13 +438,13 @@
 | `watch-technical-da7d9cdd4536d68277fc-md` | `watch/technical-da7d9cdd4536d68277fc.md` | outil | #python | actif |
 | `watch-technical-7efadf61d584319cb74d-md` | `watch/technical-7efadf61d584319cb74d.md` | outil | #python | actif |
 | `watch-technical-a2b88cb598cc82a1ed3b-md` | `watch/technical-a2b88cb598cc82a1ed3b.md` | outil | #python | actif |
-| `watch-technical-61da906d94d21f2f647a-md` | `watch/technical-61da906d94d21f2f647a.md` | outil |  | actif |
+| `watch-technical-61da906d94d21f2f647a-md` | `watch/technical-61da906d94d21f2f647a.md` | outil | #python | actif |
 | `watch-technical-3e71b5f6fda8c41d55e1-md` | `watch/technical-3e71b5f6fda8c41d55e1.md` | outil | #python | actif |
 | `watch-technical-91c93b1bcde55904917c-md` | `watch/technical-91c93b1bcde55904917c.md` | outil | #python | actif |
 | `watch-technical-31ee21281c253175f879-md` | `watch/technical-31ee21281c253175f879.md` | outil | #python | actif |
 | `watch-technical-0e7a6eb3e03e4ca81494-md` | `watch/technical-0e7a6eb3e03e4ca81494.md` | outil | #python | actif |
 | `watch-technical-f19c3baa5f5288e9f875-md` | `watch/technical-f19c3baa5f5288e9f875.md` | outil | #python | actif |
-| `watch-technical-3df91c73abc0ca9a725c-md` | `watch/technical-3df91c73abc0ca9a725c.md` | outil |  | actif |
+| `watch-technical-3df91c73abc0ca9a725c-md` | `watch/technical-3df91c73abc0ca9a725c.md` | outil | #python | actif |
 | `watch-technical-d256853bf732e1b76251-md` | `watch/technical-d256853bf732e1b76251.md` | outil | #python | actif |
 | `watch-technical-0a61327e7795d4222c1f-md` | `watch/technical-0a61327e7795d4222c1f.md` | outil | #python, #generation-3d | actif |
 | `watch-technical-489caacd04529dd14333-md` | `watch/technical-489caacd04529dd14333.md` | outil |  | actif |
@@ -461,22 +461,22 @@
 | `watch-technical-29c9765d86101d6b4312-md` | `watch/technical-29c9765d86101d6b4312.md` | outil | #python | actif |
 | `watch-technical-892f655e8727d581afe8-md` | `watch/technical-892f655e8727d581afe8.md` | outil | #compression-images, #python | actif |
 | `watch-technical-45bfa3ad9cf07d3ede8e-md` | `watch/technical-45bfa3ad9cf07d3ede8e.md` | outil | #python | actif |
-| `watch-technical-6efa01af6ecbb2a6854a-md` | `watch/technical-6efa01af6ecbb2a6854a.md` | outil | #compression-images | actif |
+| `watch-technical-6efa01af6ecbb2a6854a-md` | `watch/technical-6efa01af6ecbb2a6854a.md` | outil | #compression-images, #python | actif |
 | `watch-technical-f19030a5f8d58b99c8ca-md` | `watch/technical-f19030a5f8d58b99c8ca.md` | outil | #generation-3d, #python | actif |
 | `watch-technical-05f2d81f059f3b669d94-md` | `watch/technical-05f2d81f059f3b669d94.md` | outil | #python | actif |
 | `watch-technical-4d7ca480ccb1704faf5b-md` | `watch/technical-4d7ca480ccb1704faf5b.md` | outil | #python | actif |
 | `watch-technical-4fecf39958682d370cdb-md` | `watch/technical-4fecf39958682d370cdb.md` | outil | #react | actif |
-| `watch-technical-7b553354eb5444076503-md` | `watch/technical-7b553354eb5444076503.md` | outil | #python | actif |
+| `watch-technical-7b553354eb5444076503-md` | `watch/technical-7b553354eb5444076503.md` | outil | #python, #agents-code | actif |
 | `watch-technical-9d1a4fe77209ec7f9f75-md` | `watch/technical-9d1a4fe77209ec7f9f75.md` | outil |  | actif |
 | `watch-technical-53b65313df1efd7a5d72-md` | `watch/technical-53b65313df1efd7a5d72.md` | outil | #analyse-malware, #macos | actif |
 | `watch-technical-3cbb381738e7b4d8cea9-md` | `watch/technical-3cbb381738e7b4d8cea9.md` | outil |  | actif |
 | `watch-technical-1d0990eb5e5220fd6837-md` | `watch/technical-1d0990eb5e5220fd6837.md` | outil |  | actif |
-| `watch-technical-42c5a49b8cf68812c97a-md` | `watch/technical-42c5a49b8cf68812c97a.md` | outil | #skills-agents | actif |
+| `watch-technical-42c5a49b8cf68812c97a-md` | `watch/technical-42c5a49b8cf68812c97a.md` | outil | #skills-agents, #terminal | actif |
 | `watch-technical-ac5b86cd1e9b6c23f4ce-md` | `watch/technical-ac5b86cd1e9b6c23f4ce.md` | outil | #python | actif |
 | `watch-technical-db0404acb89369a258a1-md` | `watch/technical-db0404acb89369a258a1.md` | outil |  | actif |
 | `watch-technical-cba966f73723eddffaaa-md` | `watch/technical-cba966f73723eddffaaa.md` | outil | #python | actif |
 | `watch-technical-6e8858c6b6c8c8c1712a-md` | `watch/technical-6e8858c6b6c8c8c1712a.md` | outil | #compression-images | actif |
-| `watch-technical-5ae8aede20b527323884-md` | `watch/technical-5ae8aede20b527323884.md` | outil | #memoire-agents | actif |
+| `watch-technical-5ae8aede20b527323884-md` | `watch/technical-5ae8aede20b527323884.md` | outil | #memoire-agents, #agents-code | actif |
 | `watch-technical-cf13d710b766f0f10a31-md` | `watch/technical-cf13d710b766f0f10a31.md` | outil |  | actif |
 | `watch-technical-302726d10970209e8855-md` | `watch/technical-302726d10970209e8855.md` | outil | #automatisation-navigateur, #application-bureau, #terminal | actif |
 | `watch-technical-b9848ad223c40a32fb39-md` | `watch/technical-b9848ad223c40a32fb39.md` | outil | #chiffrement | actif |
@@ -522,7 +522,7 @@
 | `watch-technical-0879775e9d9de16c47b9-md` | `watch/technical-0879775e9d9de16c47b9.md` | outil | #agents-code, #terminal | actif |
 | `watch-technical-86f7a307a7a2f2836c8f-md` | `watch/technical-86f7a307a7a2f2836c8f.md` | outil |  | actif |
 | `watch-technical-f4e0adf84666b0c986e7-md` | `watch/technical-f4e0adf84666b0c986e7.md` | outil | #agents-code | actif |
-| `watch-technical-6b15eaf11d9b70cfb83f-md` | `watch/technical-6b15eaf11d9b70cfb83f.md` | outil | #pdf, #conversion-documents | actif |
+| `watch-technical-6b15eaf11d9b70cfb83f-md` | `watch/technical-6b15eaf11d9b70cfb83f.md` | outil | #pdf, #conversion-documents, #application-bureau | actif |
 | `watch-technical-bffe9d8795db110c65ec-md` | `watch/technical-bffe9d8795db110c65ec.md` | outil |  | actif |
 | `watch-technical-e935914e6df86e385397-md` | `watch/technical-e935914e6df86e385397.md` | outil |  | actif |
 | `watch-technical-265f4b5b46b161719305-md` | `watch/technical-265f4b5b46b161719305.md` | outil | #generation-video, #generation-3d, #macos | actif |
@@ -551,7 +551,7 @@
 | `watch-technical-c7981ee6b566fce67d68-md` | `watch/technical-c7981ee6b566fce67d68.md` | outil | #marches-predictifs, #simulation | actif |
 | `watch-technical-832b1113a3474e30413a-md` | `watch/technical-832b1113a3474e30413a.md` | outil | #simulation | actif |
 | `watch-technical-b837a3f7fa0f746e59c5-md` | `watch/technical-b837a3f7fa0f746e59c5.md` | outil | #marches-predictifs, #simulation | actif |
-| `watch-technical-2ee41fd0d683c0958502-md` | `watch/technical-2ee41fd0d683c0958502.md` | outil |  | actif |
+| `watch-technical-2ee41fd0d683c0958502-md` | `watch/technical-2ee41fd0d683c0958502.md` | outil | #terminal, #ide | actif |
 | `watch-technical-8d8cf40ff98876dc4965-md` | `watch/technical-8d8cf40ff98876dc4965.md` | outil | #generation-video | actif |
 | `watch-technical-4ff70387f0be38c9fbad-md` | `watch/technical-4ff70387f0be38c9fbad.md` | outil | #generation-video, #generation-images | actif |
 | `watch-technical-041ee9bffa76ace2d6ef-md` | `watch/technical-041ee9bffa76ace2d6ef.md` | outil | #generation-video, #orchestration-agents | actif |
@@ -582,7 +582,7 @@
 | `watch-technical-e89b211cd062814b9628-md` | `watch/technical-e89b211cd062814b9628.md` | outil | #skills-agents | actif |
 | `watch-technical-dbe2e54164b357ddcb32-md` | `watch/technical-dbe2e54164b357ddcb32.md` | outil | #generation-video, #generation-images | actif |
 | `watch-technical-2d1ac4652650774f6f7f-md` | `watch/technical-2d1ac4652650774f6f7f.md` | outil | #marches-predictifs | actif |
-| `watch-technical-987ba513f79cc0f52b4c-md` | `watch/technical-987ba513f79cc0f52b4c.md` | outil |  | actif |
+| `watch-technical-987ba513f79cc0f52b4c-md` | `watch/technical-987ba513f79cc0f52b4c.md` | outil | #analytique | actif |
 | `watch-technical-f41dcfa5b02bba010122-md` | `watch/technical-f41dcfa5b02bba010122.md` | outil |  | actif |
 | `watch-technical-e7e75eb94cdcb10fd9a8-md` | `watch/technical-e7e75eb94cdcb10fd9a8.md` | outil |  | actif |
 | `watch-technical-70340542d5688b508dea-md` | `watch/technical-70340542d5688b508dea.md` | outil | #synthese-vocale, #python | actif |
@@ -592,7 +592,7 @@
 | `watch-technical-c5e8fa76044b8e3f7977-md` | `watch/technical-c5e8fa76044b8e3f7977.md` | outil | #previsions-meteo | actif |
 | `watch-technical-9430291e7ebea78d5bfa-md` | `watch/technical-9430291e7ebea78d5bfa.md` | outil | #marches-predictifs | actif |
 | `watch-technical-e916d975160d16b98553-md` | `watch/technical-e916d975160d16b98553.md` | outil | #python, #terminal | actif |
-| `watch-technical-7cf0ee8352dc6af0478e-md` | `watch/technical-7cf0ee8352dc6af0478e.md` | outil |  | actif |
+| `watch-technical-7cf0ee8352dc6af0478e-md` | `watch/technical-7cf0ee8352dc6af0478e.md` | outil | #mcp | actif |
 | `watch-technical-dabb4187a6c2e7d576c7-md` | `watch/technical-dabb4187a6c2e7d576c7.md` | outil | #marches-predictifs, #mcp | actif |
 | `watch-technical-8d55a0f0b5e9b3b01fac-md` | `watch/technical-8d55a0f0b5e9b3b01fac.md` | outil | #python | actif |
 | `watch-technical-125acf8b08c34d868099-md` | `watch/technical-125acf8b08c34d868099.md` | outil | #skills-agents, #terminal | actif |
@@ -600,7 +600,7 @@
 | `watch-technical-9fb58e6bfbb249518dab-md` | `watch/technical-9fb58e6bfbb249518dab.md` | outil | #macos | actif |
 | `watch-technical-f2f0cf932a4277169ee7-md` | `watch/technical-f2f0cf932a4277169ee7.md` | outil | #dedoublonnage | actif |
 | `watch-technical-4c3271bfa169fba76b45-md` | `watch/technical-4c3271bfa169fba76b45.md` | outil | #previsions-meteo, #marches-predictifs | actif |
-| `watch-technical-83811fe337d142092d4c-md` | `watch/technical-83811fe337d142092d4c.md` | outil | #previsions-meteo | actif |
+| `watch-technical-83811fe337d142092d4c-md` | `watch/technical-83811fe337d142092d4c.md` | outil | #previsions-meteo, #react, #marches-predictifs | actif |
 | `watch-technical-acb8c4977c9c6f208a52-md` | `watch/technical-acb8c4977c9c6f208a52.md` | outil |  | actif |
 | `watch-technical-0b33f78c53b5945bc0bf-md` | `watch/technical-0b33f78c53b5945bc0bf.md` | outil |  | actif |
 | `watch-technical-ef1500532ddc132c577d-md` | `watch/technical-ef1500532ddc132c577d.md` | outil | #generation-video | actif |
@@ -621,7 +621,7 @@
 | `watch-technical-f39d8a91723d2198d9aa-md` | `watch/technical-f39d8a91723d2198d9aa.md` | outil | #clonage-sites, #react | actif |
 | `watch-technical-b3d3480734d063a13c32-md` | `watch/technical-b3d3480734d063a13c32.md` | outil | #comparaison-modeles, #generation-images | actif |
 | `watch-technical-bbe473dd0b3d80d559f4-md` | `watch/technical-bbe473dd0b3d80d559f4.md` | outil | #simulation | actif |
-| `watch-technical-2e59154698a1039a3b4c-md` | `watch/technical-2e59154698a1039a3b4c.md` | outil |  | actif |
+| `watch-technical-2e59154698a1039a3b4c-md` | `watch/technical-2e59154698a1039a3b4c.md` | outil | #agents-code | actif |
 | `watch-technical-10db716cdc10688fde39-md` | `watch/technical-10db716cdc10688fde39.md` | outil | #macos, #python | actif |
 | `watch-technical-e95a45b39a93e52db3c8-md` | `watch/technical-e95a45b39a93e52db3c8.md` | outil | #macos | actif |
 | `watch-technical-edb3a626875732de5c9b-md` | `watch/technical-edb3a626875732de5c9b.md` | outil | #memoire-agents | actif |
@@ -641,7 +641,7 @@
 | `watch-technical-ee0a2cc79169b0f8394c-md` | `watch/technical-ee0a2cc79169b0f8394c.md` | outil | #macos, #terminal | actif |
 | `watch-technical-8d9cf24dee47599cd496-md` | `watch/technical-8d9cf24dee47599cd496.md` | outil | #terminal | actif |
 | `watch-technical-84aeec11b9701e1a5103-md` | `watch/technical-84aeec11b9701e1a5103.md` | outil |  | #ROUGE |
-| `watch-technical-7ae06cb99d6d4f9f7551-md` | `watch/technical-7ae06cb99d6d4f9f7551.md` | outil |  | actif |
+| `watch-technical-7ae06cb99d6d4f9f7551-md` | `watch/technical-7ae06cb99d6d4f9f7551.md` | outil | #memoire-agents | actif |
 | `watch-technical-ebada2f628c8d599c07b-md` | `watch/technical-ebada2f628c8d599c07b.md` | outil | #memoire-agents | actif |
 | `watch-technical-e023d0af39eda2c902cb-md` | `watch/technical-e023d0af39eda2c902cb.md` | outil | #memoire-agents | actif |
 | `watch-technical-e88bf76aa79a7c56f5d0-md` | `watch/technical-e88bf76aa79a7c56f5d0.md` | outil | #memoire-agents | actif |
@@ -667,16 +667,16 @@
 | `watch-technical-54ff5f7d00072879cc4b-md` | `watch/technical-54ff5f7d00072879cc4b.md` | outil | #osint | actif |
 | `watch-technical-e95daab6824047f93490-md` | `watch/technical-e95daab6824047f93490.md` | outil | #osint, #extraction-web | actif |
 | `watch-technical-266021fd17b5258b3da7-md` | `watch/technical-266021fd17b5258b3da7.md` | outil | #pentest, #analyse-vulnerabilites | actif |
-| `watch-technical-99260b2f64304ae31048-md` | `watch/technical-99260b2f64304ae31048.md` | outil |  | actif |
+| `watch-technical-99260b2f64304ae31048-md` | `watch/technical-99260b2f64304ae31048.md` | outil | #livres | actif |
 | `watch-technical-c2b6bc61f64db5dde9f2-md` | `watch/technical-c2b6bc61f64db5dde9f2.md` | outil |  | actif |
 | `watch-technical-88c715df4dbe74ef0c5a-md` | `watch/technical-88c715df4dbe74ef0c5a.md` | outil | #react, #montage-video, #generation-video, #skills-agents | actif |
 | `watch-technical-985e97ab7a28702f6cd3-md` | `watch/technical-985e97ab7a28702f6cd3.md` | outil | #extraction-web, #automatisation-navigateur, #terminal | actif |
 | `watch-technical-fd14133ed8619a60ddb0-md` | `watch/technical-fd14133ed8619a60ddb0.md` | outil | #conversion-web, #application-bureau, #macos | actif |
-| `watch-technical-82645e8b1caf587e92d6-md` | `watch/technical-82645e8b1caf587e92d6.md` | outil | #skills-agents | actif |
+| `watch-technical-82645e8b1caf587e92d6-md` | `watch/technical-82645e8b1caf587e92d6.md` | outil | #skills-agents, #agents-code, #terminal | actif |
 | `watch-technical-fcb3c753c1859c7ada32-md` | `watch/technical-fcb3c753c1859c7ada32.md` | outil | #planification-taches | actif |
 | `watch-technical-c73b8c2f7eccfb34ddd2-md` | `watch/technical-c73b8c2f7eccfb34ddd2.md` | outil |  | actif |
 | `watch-technical-3d7c7b2843ae85360da7-md` | `watch/technical-3d7c7b2843ae85360da7.md` | outil | #terminal | #ROUGE |
-| `watch-technical-ab7348c75fefe7a67600-md` | `watch/technical-ab7348c75fefe7a67600.md` | outil | #inference-locale, #terminal | actif |
+| `watch-technical-ab7348c75fefe7a67600-md` | `watch/technical-ab7348c75fefe7a67600.md` | outil | #inference-locale, #terminal, #agents-code | actif |
 | `watch-technical-40c6bcb62189c3a832b0-md` | `watch/technical-40c6bcb62189c3a832b0.md` | outil |  | actif |
 | `watch-technical-7b8e03d6451fa9dc855f-md` | `watch/technical-7b8e03d6451fa9dc855f.md` | outil | #memoire-agents, #mcp, #terminal | actif |
 | `watch-technical-e803d6ea4b8b5e515082-md` | `watch/technical-e803d6ea4b8b5e515082.md` | outil | #generation-video, #generation-images | actif |
@@ -688,7 +688,7 @@
 | `watch-technical-56f27bb0e80ff344bf72-md` | `watch/technical-56f27bb0e80ff344bf72.md` | outil | #agents-code, #terminal | actif |
 | `watch-technical-9940f1a421428d85e06e-md` | `watch/technical-9940f1a421428d85e06e.md` | outil | #application-bureau, #macos | actif |
 | `watch-technical-c06f188de58001114ac5-md` | `watch/technical-c06f188de58001114ac5.md` | outil | #terminal | actif |
-| `watch-technical-95204b762614cb0e8692-md` | `watch/technical-95204b762614cb0e8692.md` | outil | #generation-images, #application-bureau | actif |
+| `watch-technical-95204b762614cb0e8692-md` | `watch/technical-95204b762614cb0e8692.md` | outil | #generation-images, #application-bureau, #macos | actif |
 | `watch-technical-608ce5a66bf90d5c0383-md` | `watch/technical-608ce5a66bf90d5c0383.md` | outil | #animation-svg, #generation-images | actif |
 | `watch-technical-9379cc03e3266df7017b-md` | `watch/technical-9379cc03e3266df7017b.md` | outil | #terminal | actif |
 | `watch-technical-4911737ece418414569d-md` | `watch/technical-4911737ece418414569d.md` | outil | #macos | actif |

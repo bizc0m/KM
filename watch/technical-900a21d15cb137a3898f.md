@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Rassembler prompts et cas de vidéos générées par code.
+Avantages · 18 prompts complets, 54 cas publics, liens vers sources.
+Gain · Copier un prompt vidéo pour Claude Opus 5.5.
 
 ## Identité
 
