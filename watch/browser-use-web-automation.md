@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Automatise la navigation web avec des agents AI.  
-Avantages · Supporte des navigateurs furtifs et des proxies résidentiels.  
-Gain · Exécuter des tâches sans installer Chrome.
+Fonction · Faire exécuter des actions web par un agent IA.
+Avantages · Le modèle écrit du Python piloté via Chrome DevTools Protocol.
+Gain · Automatiser une réservation en ligne de bout en bout.
 
 ## Identité
 
@@ -31,9 +31,10 @@ Gain · Exécuter des tâches sans installer Chrome.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents domain.ai.llm domain.dev.browser capability.automation.browser source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.ai.agents domain.ai.llm domain.dev.browser capability.automation.browser compatibility.language.python source.noteplan source.github source.x lifecycle.active
 - Sujets : Intelligence artificielle > Agents IA ; Intelligence artificielle > Modèles de langage ; Développement logiciel > Outils de navigateur
 - Fonctions : Automatiser des actions > Automatiser le navigateur
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

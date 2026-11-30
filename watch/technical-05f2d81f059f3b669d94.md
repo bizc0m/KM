@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Accéder aux données d'identité des utilisateurs UCI
+Fonction · Non établi par la source
+Avantages · Bibliothèque Python : WebAuth, annuaire LDAP, Active Directory.
+Gain · Non établi par la source
 
 ## Identité
 
@@ -29,8 +31,8 @@ Accéder aux données d'identité des utilisateurs UCI
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified compatibility.language.python source.noteplan source.github source.x lifecycle.active
-- Sujets : À qualifier
+- Identifiants : domain.data.catalogues compatibility.language.python source.noteplan source.github source.x lifecycle.active
+- Sujets : Données et connaissances > Catalogues de ressources
 - Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

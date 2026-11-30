@@ -1,6 +1,8 @@
 # Développement web
 
-- [GSAP](../../watch/technical-f017fa6f1c553ef834f0.md)
+- [GSAP](../../watch/technical-f017fa6f1c553ef834f0.md) — Fonction · Animer CSS, SVG, canvas, React, Vue, WebGL, etc.
+Avantages · Contrôle précis, performances élevées, compatibilité croisée.
+Gain · Intégrer des animations sans dépendances, sans code complexe.
 - [Motion](../../watch/technical-d0d951d500e0a6ae2a0e.md)
 - [node-qrcode](../../watch/technical-e4d3b81674545d24dce2.md)
 - [react/react](../../watch/technical-3d9501686f55868429dd.md)
@@ -37,16 +39,18 @@ Gain · Éviter les problèmes de précision GPS sans configuration complexe.
 - [react-native-screens](../../watch/technical-86557885f3c8aeb4655f.md) — Fonction · Gère la navigation native dans React Native.
 Avantages · Intégré à react-navigation et Expo.
 Gain · Éviter les crashes sur Android avec override.
-- [react-native-svg](../../watch/technical-0d363f6aa6eaa85ad3ca.md) — Fonction · Affiche SVG sur iOS, Android, web.
-Avantages · Conversion facile SVG vers code.
-Gain · Lancer graphismes sans réécriture.
-- [Répertoire de ressources design](../../watch/technical-0c43c4b9eb7d7f87237a.md) — Fonction · Ressources UI prêtes à l'emploi pour React.
-Avantages · Accélère le développement avec des composants réutilisables.
-Gain · Éviter de recréer des éléments UI complexes.
+- [react-native-svg](../../watch/technical-0d363f6aa6eaa85ad3ca.md) — Fonction · Afficher des SVG dans React Native.
+Avantages · iOS, Android, macOS, Windows et web ; éléments SVG courants.
+Gain · Convertir un code SVG existant en composant React Native.
+- [Répertoire de ressources design](../../watch/technical-0c43c4b9eb7d7f87237a.md) — Fonction · Recenser plus de 400 ressources de design pour développeurs.
+Avantages · Polices, icônes, photos, bibliothèques d’interface React, Vue, Svelte.
+Gain · Trouver une ressource graphique par catégorie.
 - [AI-Trader](../../watch/technical-696f5b09666c81fe3adc.md) — Fonction · Intégration instantanée des agents IA.
 Avantages · Signaux et stratégies prédéfinis.
 Gain · Lancer des trades en quelques secondes.
-- [notfair-nextjs-blog](../../watch/technical-1fca81e0d4c208d8ff35.md) — Afficher des articles NotFair avec Next.js et un API privé
+- [notfair-nextjs-blog](../../watch/technical-1fca81e0d4c208d8ff35.md) — Fonction · Afficher des articles NotFair sur un blog Next.js.
+Avantages · Récupération côté serveur par clé privée, rien poussé vers le site.
+Gain · Non établi par la source
 - [OpenWA](../../watch/technical-aabd475730fdd2c418b7.md) — Fonction · Exécute l'API WhatsApp sur un serveur interne.
 Avantages · Nécessite pas de dépendre de tiers.
 Gain · Éviter l'utilisation de services externes.
@@ -65,7 +69,9 @@ Gain · Éviter la phase de montage pour lancer rapidement des vidéos.
 - [Pake](../../watch/technical-fd14133ed8619a60ddb0.md) — Fonction · Convertir un site web en application desktop en un clic.
 Avantages · Utilise Rust Tauri pour une faible consommation de mémoire.
 Gain · Lancer une application sans configuration complexe.
-- [Open Lovable Firecrawl Site Cloning](../../watch/open-lovable-firecrawl-site-cloning.md)
+- [Open Lovable Firecrawl Site Cloning](../../watch/open-lovable-firecrawl-site-cloning.md) — Fonction · Construire une app React en discutant avec une IA.
+Avantages · Exemple ouvert par Firecrawl, LLM au choix.
+Gain · Prototyper une app web sans partir de zéro.
 - [Web Page To Desktop App Converter](../../watch/vous-cherchez-une-facon-simple-et-rapide-de-transformer-n-importe-quel.md) — Fonction · Convertir un site web en application bureau.
 Avantages · Intégration avec l'IA Claude pour l'analyse.
 Gain · Automatiser la création d'applications sans codage.

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Installer le dictionnaire japonais UniDic via pip.
+Avantages · Version 3.1.0, utilisée automatiquement par fugashi ou mecab-python3.
+Gain · Analyser du japonais écrit sans installer le dictionnaire à la main.
 
 ## Identité
 

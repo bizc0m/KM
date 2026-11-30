@@ -47,6 +47,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Surveillance des mises à jour de modèles LLM via API.  
-Avantages · Intégration avec interfaces de gestion de modèles.  
-Gain · Automatiser le suivi des mises à jour de modèles.
+Fonction · Utiliser un même agent de code sur bureau, terminal et mobile.
+Avantages · Sessions, onglets, diffs, navigateur intégré, extensions et SDK.
+Gain · Reprendre une session commencée sur un autre appareil.

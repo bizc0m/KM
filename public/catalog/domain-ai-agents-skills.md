@@ -1,11 +1,21 @@
 # Compétences des agents
 
-- [agent-skills](../../watch/technical-dae9f02535f7c22f84f1.md)
-- [claude-animation-skill](../../watch/technical-bcd0154c6d60ef4c770e.md)
-- [gsap-skills](../../watch/technical-ef984a9e4c84dd12f20d.md)
-- [Motion Design Skill](../../watch/technical-17c9d333777b6545efcf.md)
+- [agent-skills](../../watch/technical-dae9f02535f7c22f84f1.md) — Fonction · Automatise workflows de développement avec des compétences prédéfinies.
+Avantages · Commandes slash pour déclencher des étapes de développement.
+Gain · Lancer des tâches sans configuration manuelle.
+- [claude-animation-skill](../../watch/technical-bcd0154c6d60ef4c770e.md) — Fonction · Génère des animations 2D manuelles en code avec son.
+Avantages · Détails sur les textures, anatomie et rigging.
+Gain · Créer des scènes avec des outils de rendu et de son.
+- [gsap-skills](../../watch/technical-ef984a9e4c84dd12f20d.md) — Fonction · Génère des animations avec GSAP, timelines, ScrollTrigger, plugins.
+Avantages · Documentation et exemples pour chaque module GSAP.
+Gain · Créer des animations sans erreur, sans configuration complexe.
+- [Motion Design Skill](../../watch/technical-17c9d333777b6545efcf.md) — Fonction · Enseigner aux agents IA les principes du motion design.
+Avantages · Timing, courbes d’accélération, chorégraphie ; tout système d’animation.
+Gain · Ajouter la skill à Claude Code, Cursor ou Codex.
 - [oxylabs/web-api-skills](../../watch/technical-ae44b7c5c77979957073.md)
-- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md)
+- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md) — Fonction · Installer les bonnes pratiques Remotion pour agents de code.
+Avantages · Compatible Claude Code, Codex, Cursor, Kimi Code et OpenCode.
+Gain · Ajouter les skills Remotion à un projet en une commande.
 - [skills](../../watch/technical-6ec106f9407cdfec724a.md)
 - [Agent Skills](../../watch/technical-48dbbdd8fd0d302995a7.md) — Définir un format ouvert pour partager les compétences des agents.
 - [Anthropic-Cybersecurity-Skills](../../watch/technical-a2235eb2a97eb8aaa5cb.md) — Fonction · Mappage des compétences en cybersécurité aux frameworks MITRE.
@@ -14,7 +24,9 @@ Gain · Adapter les agents IA à des scénarios de sécurité spécifiques.
 - [Anthropic/skills](../../watch/technical-4ebbe613827a1ffc3c29.md) — Fonction · Chargement dynamique de compétences pour tâches spécialisées.
 Avantages · Instructions, scripts et ressources prédéfinis.
 Gain · Exécuter des tâches répétitives avec précision.
-- [book-to-skill](../../watch/book-to-skill.md) — Transforme un livre en compétence accessible par un agent IA
+- [book-to-skill](../../watch/book-to-skill.md) — Fonction · Transformer un livre technique en skill d’agent.
+Avantages · Lecture via MCP, 24 à 51 fois moins de jetons.
+Gain · Consulter un livre dans Claude Code ou Codex sans le copier.
 - [book-to-skill](../../watch/technical-389040200a86ce208431.md) — Fonction · Convertir un livre en compétence pour usage concret.
 Avantages · Données précises sur le format et les tokens générés.
 Gain · Éviter de redéfinir les étapes de traitement du document.
@@ -30,6 +42,9 @@ Gain · Configurer le suivi des tickets, lancer les tâches rapidement.
 - [muapi-skills](../../watch/technical-b8cbc6e661d7a948ed3d.md) — Fonction · Générer, éditer et afficher des médias professionnels via muapi-cli.
 Avantages · Accès à 100+ modèles AI et outils MCP pour agents.
 Gain · Lancer des workflows en un clic avec des recettes prêtes à exécuter.
+- [huashu-design](../../watch/technical-1a4e40e8e8763b4b6a1a.md) — Fonction · Produire un design livrable depuis une consigne à un agent.
+Avantages · Animations, prototypes d’app, présentations et infographies ; 92 styles.
+Gain · Installer la skill dans Claude Code, Cursor ou Codex.
 - [Awesome Agent Skills](../../watch/technical-42c5a49b8cf68812c97a.md) — Créez des compétences agent pour des outils comme Claude, Gemini, Cursor.
 - [Anthropic Cybersecurity Skills](../../watch/technical-02d73009ec03d24b2e22.md) — Fonction · Donner des compétences de sécurité à un agent AI.
 Avantages · Mappage à 6 frameworks de sécurité.
@@ -73,15 +88,15 @@ Gain · Éviter la phase de montage pour lancer rapidement des vidéos.
 - [Pi](../../watch/technical-82645e8b1caf587e92d6.md) — Fonction · Personnaliser les workflows via extensions et modèles.
 Avantages · Configurations prédéfinies pour les compétences des agents.
 Gain · Éviter la répétition de tâches de configuration.
-- [Agent Rules Books](../../watch/agent-rules-books.md) — Fonction · Règles et compétences pour agents de codage basées sur des livres.
-Avantages · Règles structurées pour architecture, refactorisation et qualité du code.
-Gain · Appliquer directement des bonnes pratiques sans configuration complexe.
-- [Agent Skills Library](../../watch/agent-skills-library.md) — Fonction · Catalogue de compétences réutilisables pour agents.
-Avantages · Organise et classe des compétences IA.
-Gain · Réutiliser des prompts pour accélérer le développement.
-- [Claude OSINT Skills](../../watch/claude-osint-skills.md) — Fonction · Reconnaissance structurée pour red-team et bug-bounty.
-Avantages · 100+ capacités avec 80 regex secrets et 80+ dorks.
-Gain · Lancer des tâches sans configuration, rester en conformité.
+- [Agent Rules Books](../../watch/agent-rules-books.md) — Fonction · Fournir des règles d’agents tirées de livres de génie logiciel.
+Avantages · Versions mini, nano et complète selon le budget de contexte.
+Gain · Installer les règles dans Codex, Claude Code ou Cursor.
+- [Agent Skills Library](../../watch/agent-skills-library.md) — Fonction · Rechercher et installer des skills pour ChatGPT et Claude.
+Avantages · Skills officielles classées par éditeur : Microsoft, Anthropic, AWS.
+Gain · Équiper un assistant d’une skill en un clic.
+- [Claude OSINT Skills](../../watch/claude-osint-skills.md) — Fonction · Fournir des skills Claude de reconnaissance externe autorisée.
+Avantages · Méthodologie, motifs de secrets, dorks et modèles de chemins d’attaque.
+Gain · Structurer une mission de red team ou de bug bounty.
 - [Hermes VPS Setup Skill](../../watch/hermes-vps-setup-skill.md) — Fonction · Installer un VPS Hermes pour un agent.
 Avantages · Intégration avec les compétences IA de l’agent.
 Gain · Éviter la configuration manuelle du VPS.
@@ -110,6 +125,6 @@ Gain · Comparer les tendances sans quitter l'outil.
 - [Reverse Skill](../../watch/reverse-skill-hacker-skills.md) — Fonction · Développer des compétences de hacking et reverse engineering pour agents.
 Avantages · Accès à des compétences prêtes à l'emploi en cybersécurité.
 Gain · Éviter la création de compétences depuis zéro pour des agents.
-- [Taste Skill](../../watch/taste-skill.md) — Fonction · Étendre les compétences d’un agent IA.
-Avantages · Compétences prédéfinies pour des tâches spécifiques.
-Gain · Lancer des tâches sans configuration complexe.
+- [Taste Skill](../../watch/taste-skill.md) — Fonction · Donner aux agents de code des règles de design d’interface.
+Avantages · Références visuelles, règles anti-mises en page génériques, vérification navigateur.
+Gain · Contrôler l’espacement d’une interface jusqu’au format mobile.

@@ -1,8 +1,8 @@
 # Sciences et prévision
 
-- [J.A.R.V.I.S.](../../watch/technical-175145cf9f61d50d798d.md) — Fonction · Envoie d'e-mails, reconnaissance optique de texte, recherche YouTube, gestion de tâches.
-Avantages · Intégration d'API pour les nouvelles dynamiques.
-Gain · Lancer des tâches sans interface graphique.
+- [J.A.R.V.I.S.](../../watch/technical-175145cf9f61d50d798d.md) — Fonction · Commander un assistant Python à la voix.
+Avantages · Reconnaissance vocale, synthèse pyttsx3, Wikipedia, navigateur, courriel.
+Gain · Non établi par la source
 - [Cabal Weather Check](../../watch/technical-a194ad9339f6df4c73ea.md) — Fonction · Recherche météo via API NWS avec alertes, prévisions, observations.
 Avantages · Données en temps réel sans clé API, interface terminal.
 Gain · Lancer des requêtes météo sans configuration complexe.

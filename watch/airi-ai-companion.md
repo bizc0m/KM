@@ -50,3 +50,9 @@
 ### v0.1 - 2026-09-09
 
 - Objectif: creer la fiche individuelle depuis l'archive NotePlan 2026.
+
+## Intérêts
+
+Fonction · Créer un personnage virtuel IA inspiré de Neuro-sama.
+Avantages · Mémoire, RAG et Live2D développés en sous-projets dédiés.
+Gain · Installer le compagnon via winget, Scoop ou Homebrew.

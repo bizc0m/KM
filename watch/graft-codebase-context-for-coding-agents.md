@@ -58,9 +58,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Carte du code et apprentissages pour agents.  
-Avantages · Réduit les appels d'API et les tokens utilisés.  
-Gain · Éviter de redécouvrir le code pour chaque tâche.
+Fonction · Donner aux agents de code une mémoire partagée d’équipe.
+Avantages · Index des fonctions et appelants, plus décisions passées de l’équipe.
+Gain · Reprendre un travail dans Claude Code, Cursor ou Codex sans réexpliquer.
 
 ## Aperçus
 

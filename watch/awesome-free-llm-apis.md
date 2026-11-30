@@ -62,3 +62,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : confirmer que le lien du nouveau lot est un doublon deja indexe.
 - Risques : aucun changement fonctionnel.
+
+## Intérêts
+
+Fonction · Lister les API LLM à offre gratuite permanente.
+Avantages · Limites de débit, contexte et URL de base par modèle.
+Gain · Choisir un fournisseur gratuit sans comparer chaque site.

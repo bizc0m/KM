@@ -1,7 +1,11 @@
 # Voix
 
-- [CosyVoice](../../watch/technical-4dbf8b61c8b24b3bf369.md)
-- [Kokoro](../../watch/technical-aa11653c4d25a0e989a1.md)
+- [CosyVoice](../../watch/technical-4dbf8b61c8b24b3bf369.md) — Fonction · Synthèse vocale textuelle multilingue.
+Avantages · Support 9 langues et 18 dialectes chinois.
+Gain · Générer du speech sans frontend module.
+- [Kokoro](../../watch/technical-aa11653c4d25a0e989a1.md) — Fonction · Convertit du texte en audio via un modèle TTS.
+Avantages · Modèle léger avec 82M de paramètres, qualité comparable.
+Gain · Génère et enregistre des fichiers audio sans dépendances externes.
 - [pinyin-to-ipa](../../watch/technical-f57d7abfe4ccf7114148.md)
 - [pyopenjtalk](../../watch/technical-730c4fe9b7d1ccd6c608.md)
 - [StyleTTS2](../../watch/technical-b1d87499edb0ad1e43f4.md)
@@ -22,9 +26,9 @@ Gain · Lancer la transcription sans installer FFmpeg.
 - [OmniVoice Studio](../../watch/technical-5ba505eac127e82e4362.md) — Fonction · Cloner, synthétiser, traduire et transcrire des voix.
 Avantages · Fonctionnalités audio-vidéo sans connexion internet.
 Gain · Éviter l'export vers des services externes.
-- [Open-LLM-VTuber](../../watch/technical-00898489ed72fd55e12d.md) — Fonction · Créer un avatar interactif avec IA et Live2D.
-Avantages · Support multiplateforme et mode offline.
-Gain · Lancer des conversations en temps réel sans connexion.
+- [Open-LLM-VTuber](../../watch/technical-00898489ed72fd55e12d.md) — Fonction · Converser à la voix avec un LLM via un avatar.
+Avantages · Interruption vocale, avatar Live2D, exécution locale multiplateforme.
+Gain · Parler à un modèle local sans clavier.
 - [Outils open source pour remplacer des SaaS](../../watch/technical-4df736e310f1a98e2c76.md) — Fonction · Synthétise la voix et génère des vidéos.
 Avantages · Intégre NotePlan et X pour planification.
 Gain · Créer des démos sans abonnement SaaS.
@@ -48,7 +52,9 @@ Gain · Créer des assistants vocaux sans coder.
 - [OpenCreator](../../watch/technical-e613d35c39dc20230888.md) — Fonction · Workspace unifié pour création et agents.
 Avantages · Génère vidéo, image, audio, sous-titres.
 Gain · Lancer tâches sans config, réutiliser modèles.
-- [AIRI AI Companion](../../watch/airi-ai-companion.md)
+- [AIRI AI Companion](../../watch/airi-ai-companion.md) — Fonction · Créer un personnage virtuel IA inspiré de Neuro-sama.
+Avantages · Mémoire, RAG et Live2D développés en sous-projets dédiés.
+Gain · Installer le compagnon via winget, Scoop ou Homebrew.
 - [AI Open Source Tools Inventory](../../watch/ai-open-source-tools-inventory.md)
 - [Red Team Risk Tools Watch](../../watch/red-team-risk-tools-watch.md) — Fonction · Identifier et surveiller les outils offensifs ou abusables.
 Avantages · Distinguer usage légitime et usage abusif documenté.

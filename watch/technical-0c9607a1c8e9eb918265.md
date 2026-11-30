@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Génère des portraits professionnels via des prompts textuels.  
-Avantages · Gère l'authentification, facturation et stockage des images.  
-Gain · Lancer des générations en quelques clics sans configuration complexe.
+Fonction · Générer des portraits professionnels par IA.
+Avantages · Modèle SaaS complet en Next.js, open source.
+Gain · Lancer un service de portraits sans partir de zéro.
 
 ## Identité
 

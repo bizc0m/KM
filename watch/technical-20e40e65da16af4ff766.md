@@ -10,8 +10,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Générer des vidéos avec des modèles ouverts Wan2.1.
+Avantages · Suite de modèles vidéo de fondation ; rapport technique publié.
 Gain · Non établi par la source
 
 ## Identité

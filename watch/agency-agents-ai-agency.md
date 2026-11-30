@@ -52,6 +52,6 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Installer des agents AI dans des outils comme Claude Code ou Gemini.  
-Avantages · Agents prêts à l'emploi avec code et processus validés.  
-Gain · Lancer des tâches sans configuration, directement via l'interface.
+Fonction · Fournir des profils d’agents IA spécialisés par métier.
+Avantages · Personnalité, méthode et livrables définis pour chaque agent.
+Gain · Installer les profils dans Claude Code, Cursor ou Codex.

@@ -53,6 +53,6 @@ regles AGENTS.md et skills pour agents de code.
 
 ## Intérêts
 
-Fonction · Règles et compétences pour agents de codage basées sur des livres.  
-Avantages · Règles structurées pour architecture, refactorisation et qualité du code.  
-Gain · Appliquer directement des bonnes pratiques sans configuration complexe.
+Fonction · Fournir des règles d’agents tirées de livres de génie logiciel.
+Avantages · Versions mini, nano et complète selon le budget de contexte.
+Gain · Installer les règles dans Codex, Claude Code ou Cursor.

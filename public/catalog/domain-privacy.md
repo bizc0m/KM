@@ -8,6 +8,9 @@ Gain · Lancer des tâches sans interface graphique.
 Avantages · Rotation de proxies et info système intégrée.
 Gain · Lancer des requêtes anonymes sans configuration complexe.
 - [FreeLLMAPI](../../watch/technical-812162d99641f3f436b1.md)
+- [H4X-Tools](../../watch/technical-2005809e9644ca2d23ec.md) — Fonction · Obtenir géolocalisation et informations réseau d’une adresse IP.
+Avantages · Données ASN, géolocalisation, opérateur mobile et détection d’anonymisation.
+Gain · Non établi par la source
 - [Faker](../../watch/technical-72da768867f7d20473e6.md) — Génère des données fictives pour remplir des bases de données
 - [curl-impersonate](../../watch/technical-b9848ad223c40a32fb39.md) — Fonction · Impersonne les navigateurs Chrome, Firefox, Edge et Safari.
 Avantages · TLS et HTTP/2 identiques à un navigateur réel.
@@ -18,9 +21,9 @@ Gain · Lancer des vidéos directement depuis le navigateur.
 - [pycryptodome](../../watch/technical-a5feada860be84441918.md) — Fonction · Cryptographie bas niveau en Python.
 Avantages · Primitives sécurisées et API cohérente.
 Gain · Installer en 1 commande, exécuter sans dépendances.
-- [realm-swift](../../watch/technical-2174eaf93f622d57be86.md) — Fonction · Base de données mobile pour iOS, macOS, tvOS, watchOS.
-Avantages · Modèle objet simplifié, pas besoin d'ORM.
-Gain · Créer et gérer des objets sans code complexe.
+- [realm-swift](../../watch/technical-2174eaf93f622d57be86.md) — Fonction · Stocker des données dans une base locale sur iOS et macOS.
+Avantages · Modèle objet sans ORM, conçu pour l’usage hors ligne.
+Gain · Garder une app fonctionnelle sans connexion réseau.
 - [Hister](../../watch/technical-ef6994e092dfd931bb79.md) — Fonction · Rechercher et stocker des contenus web de manière privée.
 Avantages · Indexation et organisation des ressources web.
 Gain · Accéder rapidement à des informations sans partage.

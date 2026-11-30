@@ -43,6 +43,6 @@ Veille Raindrop KM Monitor / outil issue tracking local-first pour humains et ag
 
 ## Intérêts
 
-Fonction · Suivi local des tâches et problèmes pour agents de code.  
-Avantages · Gestion des projets sans dépendance réseau.  
-Gain · Éviter la perte de données en cas de déconnexion.
+Fonction · Suivre des tickets en local pour humains et agents.
+Avantages · Gestionnaire de tickets léger et local d’abord.
+Gain · Non établi par la source

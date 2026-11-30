@@ -41,6 +41,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Détection de vulnérabilités via des tests automatisés.  
-Avantages · Analyse de code et identification de risques de fuite de données.  
-Gain · Éviter les fuites de données sensibles en phase de développement.
+Fonction · Mener une chasse aux bugs de la reconnaissance au rapport.
+Avantages · Exécution dans le terminal, assistée par IA.
+Gain · Non établi par la source

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Gère les fichiers en dehors du système de fichiers local.
+Avantages · Intègre plusieurs backends de stockage.
+Gain · Configurer un stockage externe sans modifier le code.
 
 ## Identité
 
@@ -53,7 +53,6 @@ Gain · Non établi par la source
 ## Capacités documentées
 
 - Bibliothèque Python pour stocker des fichiers avec différents backends.
-- Intègre plusieurs systèmes de stockage comme S3, Azure, Dropbox.
 - Facilite la gestion des fichiers dans des projets Django.
 
 ## Qualification
@@ -62,3 +61,7 @@ Gain · Non établi par la source
 - Source : https://github.com/jschneier/django-storages
 - Analyse source : 2026-11-12T22:53:57.151Z
 - Relecture humaine : non ; les affirmations restent à vérifier dans la source.
+
+## Capacités à vérifier
+
+- Intègre plusieurs systèmes de stockage comme S3, Azure, Dropbox.

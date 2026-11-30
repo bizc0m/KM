@@ -1,7 +1,20 @@
 # Applications et interfaces de bureau
 
-- [fastlane](../../watch/technical-026d3ff8cb1d2ae22fa5.md)
-- [MonitorControl](../../watch/technical-0e18a14e639bd2136bf6.md)
+- [agent-desktop](../../watch/technical-23746973c38c4e68bc89.md) — Fonction · Faire opérer des apps de bureau par un agent IA.
+Avantages · Arbre d’accessibilité en JSON, sans captures d’écran ; CLI et bibliothèque C.
+Gain · Cliquer ou saisir dans une app via une référence d’élément.
+- [fastlane](../../watch/technical-026d3ff8cb1d2ae22fa5.md) — Fonction · Automatiser compilation et publication d’apps iOS et Android.
+Avantages · Captures d’écran, profils de provisionnement et publication gérés.
+Gain · Publier une app sans étapes manuelles répétitives.
+- [koreader](../../watch/technical-8001043f001541f36f95.md) — Fonction · Lire des documents sur des lecteurs e-ink et appareils mobiles.
+Avantages · Supporte divers formats avec optimisation pour les écrans noirs.
+Gain · Accéder à des bibliothèques et outils externes sans réinstallation.
+- [LiteParse](../../watch/technical-8ba92212f68080ea31a0.md) — Fonction · Parser des PDF, DOCX, XLSX, PPTX et images.
+Avantages · OCR intégré Tesseract, API standard pour serveurs OCR.
+Gain · Générer des captures d'écran, exporter en JSON/Markdown.
+- [MonitorControl](../../watch/technical-0e18a14e639bd2136bf6.md) — Fonction · Régler luminosité, volume et contraste d’écrans externes sur Mac.
+Avantages · Protocole DDC, affichage natif OSD, touches Apple.
+Gain · Régler un écran externe au clavier, sans ses boutons.
 - [TwinDesk](../../watch/technical-f7e87bae1ea9b74959c4.md)
 - [Noticky](../../watch/technical-9cd3273e9ce8f0bb884d.md)
 - [MeltKit](../../watch/technical-6a483fbc42057e7dc8d1.md) — Fonction · Exporte vidéos et images pour fonds d'écran animés.
@@ -20,28 +33,30 @@ Gain · Exécuter tâches complexes sans session navigateur.
 - [Pake](../../watch/technical-fd14133ed8619a60ddb0.md) — Fonction · Convertir un site web en application desktop en un clic.
 Avantages · Utilise Rust Tauri pour une faible consommation de mémoire.
 Gain · Lancer une application sans configuration complexe.
-- [Devin Desktop Agent App](../../watch/devin-desktop-agent-app.md) — Fonction · Interface de bureau pour agents Devin.
-Avantages · Gestion des tâches et interactions IA.
-Gain · Éviter la configuration manuelle des agents.
-- [Espanso Text Expander](../../watch/espanso-text-expander.md) — Fonction · Remplace des mots-clés par du texte ou des actions.
-Avantages · Fonctionne sur Windows, macOS et Linux.
-Gain · Exécuter des scripts ou des commandes en temps réel.
-- [BetterDisplay MacOS Display Control](../../watch/betterdisplay-macos-display-control.md) — Fonction · Gère les affichages macOS avec scaling, ajustements de couleur et contrôle DDC.
-Avantages · Support HDR/XDR, 3D LUTs, gestion des écrans virtuels et PIP.
-Gain · Configurer les displays sans débrancher, ajuster la luminosité en logiciel.
-- [AXorcist macOS Accessibility](../../watch/axorcist-macos-accessibility.md) — Fonction · Interroger, cliquer et inspecter l'interface d'applications macOS.
-Avantages · API type-safe, recherche flexible et gestion d'attributs.
-Gain · Exécuter des actions sans code complexe, gagner du temps.
-- [MacOS26 Agent Desktop Harness](../../watch/macos26-agent-desktop-harness.md) — Fonction · Exécute des tâches via des API LLM et Apple Intelligence.
-Avantages · Gère des projets, code, calendrier et apps macOS.
-Gain · Lancer des tâches sans compilation, avec API prédéfinies.
+- [Devin Desktop Agent App](../../watch/devin-desktop-agent-app.md) — Fonction · Gérer des agents locaux ou distants depuis une application.
+Avantages · Sessions, automatisations, revue de sécurité et wiki réunis.
+Gain · Planifier, relire et livrer avec plusieurs agents.
+- [Espanso Text Expander](../../watch/espanso-text-expander.md) — Fonction · Remplacer un mot-clé tapé par un texte prédéfini.
+Avantages · Multiplateforme, entièrement local, écrit en Rust.
+Gain · Insérer extraits de code et scripts dans toute application.
+- [BetterDisplay MacOS Display Control](../../watch/betterdisplay-macos-display-control.md) — Fonction · Régler finement les écrans connectés à un Mac.
+Avantages · Mise à l’échelle HiDPI, LUT 3D, luminosité XDR/HDR, écrans virtuels.
+Gain · Piloter un écran externe par DDC ou HDMI-CEC.
+- [AXorcist macOS Accessibility](../../watch/axorcist-macos-accessibility.md) — Fonction · Piloter l’interface des apps macOS via l’accessibilité en Swift.
+Avantages · Requêtes chaînables et approximatives pour lire, cliquer, inspecter.
+Gain · Automatiser ou tester une app macOS depuis Swift ou CLI.
+- [MacOS26 Agent Desktop Harness](../../watch/macos26-agent-desktop-harness.md) — Fonction · Piloter n’importe quelle app Mac par un agent IA.
+Avantages · Accessibilité, Xcode, AppleScript, JXA ; 23 fournisseurs de LLM.
+Gain · Automatiser une app macOS sans script écrit à la main.
 - [PromptSpy](../../watch/promptspy-ai-android-malware.md) — Fonction · Analyse comportementale d'applications Android via IA.
 Avantages · Détection d'appels vers API IA pour evasion.
 Gain · Éviter les malwares adaptatifs via surveillance réseau.
-- [Free Open Source Apps List](../../watch/free-open-source-apps-list-sn0wbrave.md)
+- [Free Open Source Apps List](../../watch/free-open-source-apps-list-sn0wbrave.md) — Fonction · Recenser les meilleures applications gratuites pour ordinateur.
+Avantages · Projet open source, liste mise à jour en continu.
+Gain · Non établi par la source
 - [macUSB Bootable USB Creator macOS](../../watch/macusb-bootable-usb-creator-macos.md) — Fonction · Créer un USB bootable pour macOS.
 Avantages · Supporte les versions récentes de macOS.
 Gain · Éviter l'installation via le mode recovery.
-- [Parall Mac App Multi Instance](../../watch/parall-mac-app-multi-instance.md) — Fonction · Surveille l'activité de l'application Parall sur macOS.
-Avantages · Multi-instance supporté pour plusieurs utilisateurs.
-Gain · Éviter les conflits d'accès entre instances.
+- [Parall Mac App Multi Instance](../../watch/parall-mac-app-multi-instance.md) — Fonction · Lancer plusieurs instances d’une même app sur Mac.
+Avantages · Icônes Dock et comptes séparés selon les apps compatibles.
+Gain · Garder sessions travail, personnelle et client ouvertes côte à côte.

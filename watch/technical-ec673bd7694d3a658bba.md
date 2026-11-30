@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Analyse et améliore l'interface de vos outils de codage.
+Avantages · Détecte 62 règles de qualité et accessibilité.
+Gain · Appliquer des corrections sans API ou clé.
 
 ## Identité
 

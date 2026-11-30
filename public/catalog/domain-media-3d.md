@@ -1,5 +1,8 @@
 # Création 3D
 
+- [HunyuanVideo](../../watch/technical-c68e0c3a6fae281f326e.md) — Fonction · Génère des vidéos à partir de textes.
+Avantages · Utilise un encodeur textuel MLLM et un 3D VAE.
+Gain · Améliore l'alignement texte-vidéo et la qualité visuelle.
 - [SCAIL](../../watch/technical-b9ba8444c3aad5509895.md)
 - [AlphaTablets](../../watch/technical-ca3c69add82754901cf6.md) — Fonction · Représentation 3D des plans via des rectangles avec canaux alpha.
 Avantages · Combinaison des avantages des représentations 2D et 3D.
@@ -25,7 +28,9 @@ Gain · Éviter recalcul de poses et reconstruction.
 - [O2-Recon](../../watch/technical-712121d9735431107601.md) — Fonction · Reconstruire 3D d'objets masqués via un modèle diffusion 2D.
 Avantages · Utilise un SDF cascade et une perte de cohérence sémantique CLIP.
 Gain · Éviter de recréer les zones invisibles via un modèle pré-entraîné.
-- [Pixal3D](../../watch/technical-1158f7d0b091e0866c17.md) — Convertir des images en modèles 3D avec des réseaux de neurones
+- [Pixal3D](../../watch/technical-1158f7d0b091e0866c17.md) — Fonction · Générer un objet 3D à partir d’une seule image.
+Avantages · Projection inverse des pixels en 3D ; publié à SIGGRAPH 2026.
+Gain · Non établi par la source
 - [Pixal3D-ComfyUI](../../watch/technical-62ff8b189d833243b52d.md) — Permet de générer des modèles 3D à partir d'images 2D
 - [StdGEN](../../watch/technical-39708b126c037da50e56.md) — Fonction · Génère des personnages 3D à partir d'une image 2D.
 Avantages · Découpage sémantique et génération multi-vue.
@@ -56,7 +61,9 @@ Gain · Générer des volumes d'observation 3D pour analyse ou visualisation.
 - [transformations](../../watch/technical-f19030a5f8d58b99c8ca.md) — Fonction · Calculer des matrices 4x4 pour transformations 3D et conversions quaternions.
 Avantages · Gestion d'arrays de coordonnées homogènes et décomposition de matrices.
 Gain · Éviter recalculs avec des fonctions prêtes à l'emploi.
-- [Kalidokit](../../watch/technical-2673d20da2d7143af84e.md) — Kalidokit est un outil pour rigiser des visages, corps et mains.
-- [SysMocap](../../watch/technical-265f4b5b46b161719305.md) — Fonction · Capture de mouvement en temps réel via vidéo.
-Avantages · Support VRM et FBX avec détection automatique.
-Gain · Lancer la capture sans configuration manuelle.
+- [Kalidokit](../../watch/technical-2673d20da2d7143af84e.md) — Fonction · Calculer expressions et poses depuis le suivi MediaPipe.
+Avantages · Visage, yeux, pose et mains ; projet désormais obsolète.
+Gain · Non établi par la source
+- [SysMocap](../../watch/technical-265f4b5b46b161719305.md) — Fonction · Animer un avatar 3D par capture de mouvement vidéo.
+Avantages · Windows, macOS et Linux ; import de modèles par glisser-déposer.
+Gain · Animer un VTuber avec une simple webcam.

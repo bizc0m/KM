@@ -1,6 +1,8 @@
 # Organisation du travail
 
-- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md)
+- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md) — Fonction · Installer les bonnes pratiques Remotion pour agents de code.
+Avantages · Compatible Claude Code, Codex, Cursor, Kimi Code et OpenCode.
+Gain · Ajouter les skills Remotion à un projet en une commande.
 - [uv](../../watch/technical-30e283a9b3f70e35d81a.md)
 - [Cal.diy](../../watch/technical-553d2fe81671c153a6e0.md) — Fonction · Gère les rendez-vous et les calendriers en local.
 Avantages · Aucune dépendance commerciale, licence MIT.
@@ -39,6 +41,6 @@ Gain · Lancer la création sans édition vidéo préalable.
 Avantages · Affichage de points bleus dans le calendrier.
 Gain · Visualiser les tâches sans outil externe.
 - [Superpowers](../../watch/technical-56f27bb0e80ff344bf72.md) — Facilite la planification et la révision du code avec un workflow structuré.
-- [Kata Tracker Local-First Issue Tracker](../../watch/kata-tracker-local-first-issue-tracker.md) — Fonction · Suivi local des tâches et problèmes pour agents de code.
-Avantages · Gestion des projets sans dépendance réseau.
-Gain · Éviter la perte de données en cas de déconnexion.
+- [Kata Tracker Local-First Issue Tracker](../../watch/kata-tracker-local-first-issue-tracker.md) — Fonction · Suivre des tickets en local pour humains et agents.
+Avantages · Gestionnaire de tickets léger et local d’abord.
+Gain · Non établi par la source

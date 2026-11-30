@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Fournit des modules isomorphes pour Node.js, navigateur et autres environnements.
+Avantages · Optimise la taille du code grâce à l'élimination de code mort.
+Gain · Importer des fonctions sans dépendances externes.
 
 ## Identité
 

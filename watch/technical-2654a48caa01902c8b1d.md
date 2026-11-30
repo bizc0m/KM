@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Partage de fichiers et messages entre appareils locaux.  
-Avantages · Communication sécurisée via HTTPS et API REST.  
-Gain · Éviter les serveurs externes pour transférer des données.
+Fonction · Partager fichiers et messages entre appareils proches.
+Avantages · Réseau local uniquement, sans Internet, open source.
+Gain · Envoyer un fichier d’un téléphone à un ordinateur sans câble.
 
 ## Identité
 
@@ -31,8 +31,8 @@ Gain · Éviter les serveurs externes pour transférer des données.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure domain.dev.api compatibility.os.macos compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
-- Sujets : Infrastructure ; Développement logiciel > API et services applicatifs
+- Identifiants : domain.unclassified compatibility.os.macos compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
+- Sujets : À qualifier
 - Compatibilités : Systèmes > macOS ; Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

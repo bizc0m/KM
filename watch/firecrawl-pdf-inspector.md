@@ -54,6 +54,6 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Analyse et extraction de texte de PDF avec détection de type.  
-Avantages · Découvre automatiquement les PDF textuels ou numérisés.  
-Gain · Éviter l'OCR inutile pour 54% des PDF sans perte de temps.
+Fonction · Classer les PDF et en extraire le texte en Markdown.
+Avantages · Détection texte ou scan en 10 à 50 ms, sans OCR.
+Gain · Éviter l’OCR payant pour les PDF déjà textuels.

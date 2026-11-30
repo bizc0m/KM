@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Animer CSS, SVG, canvas, React, Vue, WebGL, etc.
+Avantages · Contrôle précis, performances élevées, compatibilité croisée.
+Gain · Intégrer des animations sans dépendances, sans code complexe.
 
 ## Identité
 

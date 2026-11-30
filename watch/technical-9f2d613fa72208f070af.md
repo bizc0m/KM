@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des vidéos longues en temps réel sans anti-drift.
+Avantages · 19,5 FPS sur GPU H100 sans optimisations standard.
+Gain · Exécuter des tâches vidéo sans dépendre de techniques classiques.
 
 ## Identité
 

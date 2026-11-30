@@ -52,3 +52,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 ### v0.1 - 2026-06-28
 
 - Integration depuis Raindrop KM Monitor.
+
+## Intérêts
+
+Fonction · Construire une app React en discutant avec une IA.
+Avantages · Exemple ouvert par Firecrawl, LLM au choix.
+Gain · Prototyper une app web sans partir de zéro.

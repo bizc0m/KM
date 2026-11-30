@@ -41,6 +41,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Lance des recherches simultanées sur plusieurs plateformes.  
-Avantages · Intègre des sources OSINT comme X / Twitter.  
-Gain · Éviter de naviguer entre plusieurs outils pour collecter des données.
+Fonction · Lancer une même recherche sur 121 moteurs.
+Avantages · Pseudonyme, IP, téléphone, courriel, domaine ; normalisation des requêtes.
+Gain · Exporter et importer ses réglages en JSON.

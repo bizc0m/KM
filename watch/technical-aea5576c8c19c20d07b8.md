@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Instrumenter dynamiquement des applications.
+Avantages · Génère des outils CLI et bindings Python/Node.js.
+Gain · Exécuter des tâches sans compiler des binaires.
 
 ## Identité
 

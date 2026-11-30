@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Extraire texte et métadonnées depuis le Web.
+Avantages · Reconnaissance de headers, footers et boilerplate.
+Gain · Exporter en JSON, CSV ou HTML sans manipulation manuelle.
 
 ## Identité
 

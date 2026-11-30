@@ -52,3 +52,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : integrer le backlog Raindrop KM Monitor sans copier de contenu brut.
 - Risques : Risque sensible : exposition de donnees, secrets, comptes, traces personnelles, claims non verifies ou automatisations non cadrees.
+
+## Intérêts
+
+Fonction · Indexer et interroger des vecteurs en Python ou Rust.
+Avantages · Vecteurs compressés à 2 ou 4 bits via TurboQuant.
+Gain · Réduire la mémoire d’un index par rapport à FAISS.

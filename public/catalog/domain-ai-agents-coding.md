@@ -1,18 +1,34 @@
 # Agents de développement
 
-- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md)
-- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md)
-- [gsap-skills](../../watch/technical-ef984a9e4c84dd12f20d.md)
-- [impeccable](../../watch/technical-ec673bd7694d3a658bba.md)
+- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md) — Fonction · Génère un système de connaissances personnalisé via un dialogue.
+Avantages · Structure de dossiers, fichiers et pipelines adaptés à votre domaine.
+Gain · Créer des notes, des templates et des hooks sans configuration manuelle.
+- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md) — Fonction · Donner une mémoire persistante aux agents de code via Obsidian.
+Avantages · Coffre Obsidian prêt, crochets Claude Code, Codex CLI, Gemini CLI.
+Gain · Reprendre une session sans réexpliquer objectifs et décisions.
+- [gsap-skills](../../watch/technical-ef984a9e4c84dd12f20d.md) — Fonction · Génère des animations avec GSAP, timelines, ScrollTrigger, plugins.
+Avantages · Documentation et exemples pour chaque module GSAP.
+Gain · Créer des animations sans erreur, sans configuration complexe.
+- [impeccable](../../watch/technical-ec673bd7694d3a658bba.md) — Fonction · Analyse et améliore l'interface de vos outils de codage.
+Avantages · Détecte 62 règles de qualité et accessibilité.
+Gain · Appliquer des corrections sans API ou clé.
 - [Motion](../../watch/technical-d0d951d500e0a6ae2a0e.md)
+- [Motion Design Skill](../../watch/technical-17c9d333777b6545efcf.md) — Fonction · Enseigner aux agents IA les principes du motion design.
+Avantages · Timing, courbes d’accélération, chorégraphie ; tout système d’animation.
+Gain · Ajouter la skill à Claude Code, Cursor ou Codex.
 - [oxylabs/web-api-skills](../../watch/technical-ae44b7c5c77979957073.md)
-- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md)
+- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md) — Fonction · Installer les bonnes pratiques Remotion pour agents de code.
+Avantages · Compatible Claude Code, Codex, Cursor, Kimi Code et OpenCode.
+Gain · Ajouter les skills Remotion à un projet en une commande.
 - [agentmemory](../../watch/technical-ea311829e667eb1acdcc.md) — Fonction · Capture · Recall · Continue · Inspect
 Avantages · Secret scrubbing · Recherche sémantique · Graph fusion · Export
 Gain · Productivité · Réutilisation · Contexte · Collaboration
 - [Awesome Codex CLI](../../watch/technical-8e516fbfe344018b3245.md) — Fonction · Génère du code, refactore, débogue via terminal.
 Avantages · Intégre sandbox, orchestration multi-agents, MCP.
 Gain · Lancer des tâches sans interface graphique.
+- [book-to-skill](../../watch/book-to-skill.md) — Fonction · Transformer un livre technique en skill d’agent.
+Avantages · Lecture via MCP, 24 à 51 fois moins de jetons.
+Gain · Consulter un livre dans Claude Code ou Codex sans le copier.
 - [Claude SEO](../../watch/technical-2ac64d2afb7018ac9ff2.md) — Fonction · Audit SEO complet en 10 à 15 minutes.
 Avantages · 26 sous-compétences et 19 agents spécialisés.
 Gain · Lancer des tâches d'optimisation rapidement.
@@ -31,6 +47,9 @@ Gain · Accéder directement aux compétences via URL GitHub.
 - [Grok Build](../../watch/technical-cc7d258f82fc4f055019.md) — Fonction · Terminal basé sur AI pour coder, exécuter, gérer des tâches.
 Avantages · Interface TUI interactive, gestion de projets, outils intégrés.
 Gain · Lancer des tâches sans interface graphique, gérer des projets complexes.
+- [Multica](../../watch/technical-1c299b0df37a055a049d.md) — Fonction · Assigner des tickets à des agents de code comme à des collègues.
+Avantages · Suivi de progression, blocages signalés, retour en revue ; auto-hébergeable.
+Gain · Piloter Claude Code et Codex depuis un même tableau.
 - [notebooklm-py](../../watch/technical-78d472c25b2758a70776.md) — Fonction · Accès programmatique à Gemini Notebook via Python, CLI et agents AI.
 Avantages · Fonctionnalités non exposées via l'interface web.
 Gain · Générer des artefacts en masse, exporter en formats multiples.
@@ -58,12 +77,15 @@ Gain · Lancer des tâches de rendu sans configuration complexe.
 - [Kami](../../watch/technical-49226a0e2e05fa223d37.md) — Fonction · Export PDF, PNG et PowerPoint avec modèles prédéfinis.
 Avantages · Templates de documents et de présentations multilingues.
 Gain · Créer des visuels professionnels sans paramétrage complexe.
+- [huashu-design](../../watch/technical-1a4e40e8e8763b4b6a1a.md) — Fonction · Produire un design livrable depuis une consigne à un agent.
+Avantages · Animations, prototypes d’app, présentations et infographies ; 92 styles.
+Gain · Installer la skill dans Claude Code, Cursor ou Codex.
 - [Qwen Code](../../watch/technical-897197daef92f370c451.md) — Fonction · Exécuter des tâches de codage via terminal, éditeur, chat ou application.
 Avantages · Intégration avec VS Code, Zed, JetBrains, Telegram, WeChat.
 Gain · Lancer des tâches sans configuration, utiliser des modèles Qwen locaux ou distants.
-- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Écrire, corriger et exécuter du code via un terminal.
-Avantages · Support multi-fournisseurs et mode serveur HTTP.
-Gain · Automatiser des tâches via des pipelines ou des scripts.
+- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Programmer en binôme avec un agent dans le terminal.
+Avantages · Écrit en Rust ; mode sans interface pour scripts.
+Gain · Enchaîner plusieurs appels de l’agent dans un script shell.
 - [Spec Kit](../../watch/technical-f4e0adf84666b0c986e7.md) — Fonction · Structurer des processus, templates et résultats pour agents de codage.
 Avantages · Processus prédéfinis pour développement, réparation de bugs et évaluation d'idées.
 Gain · Lancer des tâches sans configuration, adapter au projet directement.
@@ -104,29 +126,31 @@ Gain · Lancer des tâches sans polyfill grâce à des solutions natives.
 - [OpenCreator](../../watch/technical-e613d35c39dc20230888.md) — Fonction · Workspace unifié pour création et agents.
 Avantages · Génère vidéo, image, audio, sous-titres.
 Gain · Lancer tâches sans config, réutiliser modèles.
-- [Ruflo](../../watch/technical-1b635fdf72be259a562c.md) — Fonction · Coordonner 100+ agents via plusieurs topologies.
-Avantages · Gérer des agents spécialisés en développement.
-Gain · Lancer des tâches sans configuration complexe.
+- [Ruflo](../../watch/technical-1b635fdf72be259a562c.md) — Fonction · Coordonner un essaim d’agents autour de Claude Code.
+Avantages · Plus de 100 agents spécialisés, mémoire persistante avec RAG.
+Gain · Ajouter l’orchestration sans changer l’usage de Claude Code.
 - [Spec Kit](../../watch/technical-03c3b9b214032004d035.md) — Fonction · Structurer les spécifications de codage dans un terminal.
 Avantages · Intégration avec NotePlan et X/Twitter.
 Gain · Automatiser la gestion des tâches de développement.
 - [Superpowers](../../watch/technical-56f27bb0e80ff344bf72.md) — Facilite la planification et la révision du code avec un workflow structuré.
-- [Agent Rules Books](../../watch/agent-rules-books.md) — Fonction · Règles et compétences pour agents de codage basées sur des livres.
-Avantages · Règles structurées pour architecture, refactorisation et qualité du code.
-Gain · Appliquer directement des bonnes pratiques sans configuration complexe.
-- [Calyx MacOS Agent Terminal](../../watch/calyx-macos-agent-terminal.md)
+- [Agent Rules Books](../../watch/agent-rules-books.md) — Fonction · Fournir des règles d’agents tirées de livres de génie logiciel.
+Avantages · Versions mini, nano et complète selon le budget de contexte.
+Gain · Installer les règles dans Codex, Claude Code ou Cursor.
+- [Calyx MacOS Agent Terminal](../../watch/calyx-macos-agent-terminal.md) — Fonction · Superviser plusieurs agents de code dans un terminal macOS.
+Avantages · Boîte d’approbation unique, sessions persistantes, revue des diffs en ligne.
+Gain · Approuver les actions de chaque agent depuis un seul endroit.
 - [KM D3 Scan Integration](../../watch/km-d3-scan-integration-20260901.md) — Fonction · Intégration de notes et fichiers dans KM/Base/watch.
 Avantages · Accès via fichiers Markdown et workflow d'indexation.
 Gain · Importer des données sans suppression, structurer les informations.
-- [Kata Tracker Local-First Issue Tracker](../../watch/kata-tracker-local-first-issue-tracker.md) — Fonction · Suivi local des tâches et problèmes pour agents de code.
-Avantages · Gestion des projets sans dépendance réseau.
-Gain · Éviter la perte de données en cas de déconnexion.
-- [Graft](../../watch/graft-codebase-context-for-coding-agents.md) — Fonction · Carte du code et apprentissages pour agents.
-Avantages · Réduit les appels d'API et les tokens utilisés.
-Gain · Éviter de redécouvrir le code pour chaque tâche.
-- [Claude Code ya es potente solo.](../../watch/claude-code-ya-es-potente-solo.md) — Fonction · Analyse et exécute du code en temps réel.
-Avantages · Intégre des connaissances en développement avancé.
-Gain · Éviter les erreurs de syntaxe et de logique.
+- [Kata Tracker Local-First Issue Tracker](../../watch/kata-tracker-local-first-issue-tracker.md) — Fonction · Suivre des tickets en local pour humains et agents.
+Avantages · Gestionnaire de tickets léger et local d’abord.
+Gain · Non établi par la source
+- [Graft](../../watch/graft-codebase-context-for-coding-agents.md) — Fonction · Donner aux agents de code une mémoire partagée d’équipe.
+Avantages · Index des fonctions et appelants, plus décisions passées de l’équipe.
+Gain · Reprendre un travail dans Claude Code, Cursor ou Codex sans réexpliquer.
+- [Claude Code ya es potente solo.](../../watch/claude-code-ya-es-potente-solo.md) — Fonction · Coordonner un essaim d’agents autour de Claude Code.
+Avantages · Plus de 100 agents spécialisés, mémoire persistante avec RAG.
+Gain · Ajouter l’orchestration sans changer l’usage de Claude Code.
 - [Free Claude Code Execution Repository](../../watch/alguien-creo-un-repo-en-github-que-te-permite-ejecutar-claude-code-com.md) — Fonction · Exécuter du code Claude dans un environnement GitHub.
 Avantages · Intégration avec les outils de développement existants.
 Gain · Tester et déboguer du code sans quitter l'IDE.
@@ -139,7 +163,9 @@ Gain · Éviter de répéter les informations.
 - [Infinite Memory For Claude, Codex And Cursor](../../watch/ahora-puedes-darle-memoria-infinita-a-claude-codex-y-cursor.md) — Fonction · Conserver le contexte des agents.
 Avantages · Mémoriser les interactions et données.
 Gain · Éviter de répéter les informations.
-- [Aider AI Pair Programming](../../watch/aider-ai-pair-programming.md)
+- [Aider AI Pair Programming](../../watch/aider-ai-pair-programming.md) — Fonction · Programmer en binôme avec un LLM dans le terminal.
+Avantages · Carte du code, commits Git automatiques, LLM locaux ou distants.
+Gain · Annuler une modification de l’IA avec les commandes Git habituelles.
 - [AgentsView](../../watch/agentsview-session-intelligence.md) — Fonction · Visualiser et suivre les coûts des agents d'IA.
 Avantages · Filtrer les données par projet ou requête.
 Gain · Comparer les coûts sans lancer un serveur.

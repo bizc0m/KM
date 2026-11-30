@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Plateforme e-commerce modulaire pour agents et développeurs.  
-Avantages · Modules commerciaux et infrastructures prêts à l'emploi.  
-Gain · Déployer un magasin ou marketplace sans réinventer la logique métier.
+Fonction · Construire une boutique ou une marketplace en code ouvert.
+Avantages · Produits, paniers, commandes et paiements fournis comme briques.
+Gain · Créer un commerce B2B ou DTC sans recoder le cœur.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Déployer un magasin ou marketplace sans réinventer la logique métier.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA
+- Identifiants : domain.unclassified source.noteplan source.github source.x lifecycle.active
+- Sujets : À qualifier
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

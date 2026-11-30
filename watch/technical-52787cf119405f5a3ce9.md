@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Compression décompression DEFLATE GZIP Zlib.
+Avantages · Performances supérieures à pako UZIP.js.
+Gain · Comprimer décompresser sans dépendances externes.
 
 ## Identité
 

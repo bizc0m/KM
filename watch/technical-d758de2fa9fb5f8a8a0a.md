@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Générer des vidéos humaines via textes, images et audio.
+Avantages · Synchronisation audio-vidéo et préservation des sujets.
+Gain · Créer des vidéos sans image de référence en utilisant audio et texte.
 
 ## Identité
 

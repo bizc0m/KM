@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Exécute des agents via des plugins modulables.
+Avantages · Architecture basée sur Cordis pour composabilité.
+Gain · Lancer des tâches sans configuration complexe.
 
 ## Identité
 

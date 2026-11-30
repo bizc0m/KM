@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Synthèse vocale textuelle multilingue.
+Avantages · Support 9 langues et 18 dialectes chinois.
+Gain · Générer du speech sans frontend module.
 
 ## Identité
 

@@ -41,6 +41,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Analyse et gère des images et vidéos via IA.  
-Avantages · Outils de création et de surveillance intégrés.  
-Gain · Éviter la recherche manuelle de ressources.
+Fonction · Générer images et vidéos avec plus de 200 modèles.
+Avantages · Plateforme ouverte : synchronisation labiale, contrôle cinématique, sans filtrage.
+Gain · Non établi par la source

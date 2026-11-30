@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des animations de portraits multi-personnes avec des expressions.
+Avantages · Utilise des transformateurs diffusion augmentés pour des visages dynamiques.
+Gain · Créer des animations sans modélisation manuelle des expressions.
 
 ## Identité
 

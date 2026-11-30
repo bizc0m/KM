@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Créer des APIs web avec Django.
+Avantages · Interface browsable pour développer.
+Gain · Configurer des permissions et serializers.
 
 ## Identité
 

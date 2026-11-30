@@ -1,29 +1,48 @@
 # Infrastructure
 
-- [qmd](../../watch/technical-79f49fc219e62c153dd6.md)
-- [awesome-reverse-engineered](../../watch/technical-17de07d1eb3071810eb0.md)
-- [channels_redis](../../watch/technical-e9d5c8675243580ba00f.md)
-- [dagu](../../watch/technical-ba28cf8980c41a0f6c5e.md)
-- [deep_research_from_scratch](../../watch/technical-c6da3fadca4d3b47a86c.md)
+- [qmd](../../watch/technical-79f49fc219e62c153dd6.md) — Fonction · Recherche locale dans des documents markdown et notes.
+Avantages · Combinaison de BM25, vector search et reranking LLM.
+Gain · Exporter des résultats pour des agents sans interface.
+- [awesome-reverse-engineered](../../watch/technical-17de07d1eb3071810eb0.md) — Fonction · Recenser 17 646 outils issus de rétro-ingénierie.
+Avantages · Applications, API, appareils, protocoles et formats fermés.
+Gain · Vérifier qu’un outil existe avant de rétro-concevoir.
+- [channels_redis](../../watch/technical-e9d5c8675243580ba00f.md) — Fonction · Gère les couches de canaux avec Redis.
+Avantages · Supporte des configurations shardées et SSL.
+Gain · Éviter la perte de données avec des connexions Sentinel.
+- [dagu](../../watch/technical-ba28cf8980c41a0f6c5e.md) — Fonction · Exécuter des scripts, conteneurs, commandes SSH en workflow.
+Avantages · Définition de DAGs en YAML, sans base de données externe.
+Gain · Lancer des tâches sans modifier les scripts existants.
+- [deep_research_from_scratch](../../watch/technical-c6da3fadca4d3b47a86c.md) — Fonction · Créer un système de recherche approfondie avec agent.
+Avantages · Intégration de serveurs MCP et outils de recherche externes.
+Gain · Exécuter des recherches parallèles avec coordination d'agents.
 - [DesignCraft](../../watch/technical-ba11e79c961dab6dc314.md)
-- [gunicorn](../../watch/technical-9f14a6224e73db4d7ce6.md)
-- [MCP Registry](../../watch/technical-0ab174b3cfd6fa55ca88.md)
+- [gunicorn](../../watch/technical-9f14a6224e73db4d7ce6.md) — Fonction · Server WSGI pour applications Python.
+Avantages · Support ASGI, HTTP/2 et Dirty Arbiters.
+Gain · Déployer des apps web avec gestion de workers.
+- [LiteParse](../../watch/technical-8ba92212f68080ea31a0.md) — Fonction · Parser des PDF, DOCX, XLSX, PPTX et images.
+Avantages · OCR intégré Tesseract, API standard pour serveurs OCR.
+Gain · Générer des captures d'écran, exporter en JSON/Markdown.
+- [MCP Registry](../../watch/technical-0ab174b3cfd6fa55ca88.md) — Fonction · Lister les serveurs MCP disponibles pour les clients MCP.
+Avantages · Registre officiel du protocole avec API publique.
+Gain · Publier son serveur MCP dans le registre.
 - [mcp-retrieval](../../watch/technical-91de4f59eb790e03de9e.md)
 - [mcp-webresearch](../../watch/technical-6b0d6844a1825aa4d5da.md)
 - [node-qrcode](../../watch/technical-e4d3b81674545d24dce2.md)
 - [Open OSCAR Server](../../watch/technical-d448ff464953c624c46b.md)
 - [OpenAlex](../../watch/technical-ec41529cbfe7f574fbb1.md)
 - [oxylabs/web-api-mcp](../../watch/technical-4d03aa0eeecb3abfcbad.md)
-- [requests](../../watch/technical-0d1a89c543bad402b2da.md)
+- [requests](../../watch/technical-0d1a89c543bad402b2da.md) — Fonction · Envoyer des requêtes HTTP en Python.
+Avantages · Chaînes de requête, formulaires et JSON gérés automatiquement.
+Gain · Appeler une API web en quelques lignes.
 - [Searchlight](../../watch/technical-d4d044cd39765ba2f35d.md)
 - [supermetry](../../watch/technical-9393728b99ba6f234816.md)
 - [TanStack Query](../../watch/technical-988f8f7e5e6a1cde515f.md)
 - [uvicorn](../../watch/technical-99074f996dd3d4c228ea.md)
 - [vaultwarden](../../watch/technical-4b5ff39c88f99c8174f1.md)
 - [web-scout-mcp](../../watch/technical-e54359e32dffb4db43b7.md)
-- [Agentic Inbox](../../watch/cloudflare-agentic-inbox.md) — Fonction · Client email self-hosted avec agent AI.
-Avantages · Isolation par boîte mail et stockage R2.
-Gain · Générer des réponses en temps réel via Workers AI.
+- [Agentic Inbox](../../watch/cloudflare-agentic-inbox.md) — Fonction · Héberger sa messagerie avec un agent IA sur Cloudflare.
+Avantages · Boîte isolée en Durable Object, base SQLite, pièces jointes dans R2.
+Gain · Faire lire la boîte et rédiger des réponses par l’agent.
 - [arcada-backend](../../watch/technical-672e5954b0a4b96827a6.md) — Démarrer le serveur backend pour la plateforme de design d'intérieur
 - [Awesome Codex CLI](../../watch/technical-8e516fbfe344018b3245.md) — Fonction · Génère du code, refactore, débogue via terminal.
 Avantages · Intégre sandbox, orchestration multi-agents, MCP.
@@ -50,7 +69,9 @@ Gain · Exécuter des modèles quantifiés en 1.5-bit à 8-bit sans serveur.
 - [MailHog](../../watch/technical-ee446b3bf303b677315c.md) — Fonction · Tester les emails via SMTP et web UI.
 Avantages · Stockage en mémoire et API JSON.
 Gain · Lancer les tests sans installation.
-- [Migration vers Kimi Code CLI](../../watch/technical-15ae02c43b612a6e8c46.md) — Migrer les configurations vers le nouveau CLI pour continuer à utiliser les serveurs MCP.
+- [Migration vers Kimi Code CLI](../../watch/technical-15ae02c43b612a6e8c46.md) — Fonction · Signaler l’archivage de Kimi CLI au profit de Kimi Code CLI.
+Avantages · Dépôt en lecture seule, sans mise à jour de sécurité.
+Gain · Migrer vers Kimi Code CLI avec le guide fourni.
 - [OpenDesign](../../watch/technical-757ce536b0a4cbc2f860.md) — Fonction · Créer des prototypes, images, présentations et motion graphics.
 Avantages · Intégration avec 26 agents de codage, export direct, interface visuelle.
 Gain · Générer des artefacts interactifs sans serveur, modifier en temps réel.
@@ -67,9 +88,9 @@ Gain · Éviter de gérer les connexions manuellement, synchroniser selectivemen
 - [Webtor](../../watch/technical-c45c04c570d8ed1549e8.md) — Fonction · Torrents en direct, streaming, téléchargement ZIP.
 Avantages · Formats vidéo/audio prédéfinis, API pour intégration.
 Gain · Lancer des tâches sans client, organiser une bibliothèque.
-- [AI Headshot Generator](../../watch/technical-0c9607a1c8e9eb918265.md) — Fonction · Génère des portraits professionnels via des prompts textuels.
-Avantages · Gère l'authentification, facturation et stockage des images.
-Gain · Lancer des générations en quelques clics sans configuration complexe.
+- [AI Headshot Generator](../../watch/technical-0c9607a1c8e9eb918265.md) — Fonction · Générer des portraits professionnels par IA.
+Avantages · Modèle SaaS complet en Next.js, open source.
+Gain · Lancer un service de portraits sans partir de zéro.
 - [AICLIPS Studio](../../watch/technical-937b200dbfd957aae460.md) — Fonction · Extraire des highlights viraux de vidéos YouTube.
 Avantages · Gestion automatique des crédits et durées.
 Gain · Lancer la génération sans configuration complexe.
@@ -79,7 +100,9 @@ Gain · Identifier des fuites BGP, éviter des attaques, analyser des logs.
 - [muapi-skills](../../watch/technical-b8cbc6e661d7a948ed3d.md) — Fonction · Générer, éditer et afficher des médias professionnels via muapi-cli.
 Avantages · Accès à 100+ modèles AI et outils MCP pour agents.
 Gain · Lancer des workflows en un clic avec des recettes prêtes à exécuter.
-- [Old Photo Restore](../../watch/technical-1a1b1c01fccbb652af5e.md) — Restaure des photos anciennes avec un moteur d'IA.
+- [Old Photo Restore](../../watch/technical-1a1b1c01fccbb652af5e.md) — Fonction · Restaurer et coloriser de vieilles photos par IA.
+Avantages · Modèle SaaS Next.js auto-hébergeable, alternative ouverte à Remini.
+Gain · Lancer un service de restauration photo sans partir de zéro.
 - [seedance-2-generator](../../watch/technical-ad3b72610e20f4f2c9a6.md) — Fonction · Génère et édite des vidéos AI avec Seedance 2.0 et Mini.
 Avantages · Interface responsive et gestion des crédits intégrée.
 Gain · Lancer des tâches de génération sans configuration complexe.
@@ -117,34 +140,33 @@ Gain · Éviter de configurer manuellement les certificats SSL.
 - [community-edition](../../watch/technical-cf13d710b766f0f10a31.md) — Fonction · Self-hosting d'analyse web avec Docker.
 Avantages · Support Let's Encrypt via DNS.
 Gain · Déployer un serveur web sécurisé en quelques étapes.
-- [Evilginx2](../../watch/technical-1380f00a7374bcec86ff.md) — Fonction · Attaque man-in-the-middle pour pirater des comptes.
-Avantages · Fournit des certificats TLS et spoofing de site.
-Gain · Éviter la détection par les protections du navigateur.
+- [Evilginx2](../../watch/technical-1380f00a7374bcec86ff.md) — Fonction · Intercepter identifiants et cookies de session par hameçonnage.
+Avantages · Proxy man-in-the-middle en Go, serveurs HTTP et DNS intégrés.
+Gain · Non établi par la source
 - [immich-app/immich](../../watch/technical-bfefa0db462ca5c030a2.md) — Fonction · Gère photos et vidéos en local ou en cloud.
 Avantages · Sauvegarde automatique et reconnaissance faciale.
 Gain · Accéder aux données sans internet, partager en public.
 - [Jellyfin](../../watch/technical-8fb43f191cc62af1f389.md) — Fonction · Gère et diffuse des médias via un serveur.
 Avantages · Support multiplateforme et licence libre.
 Gain · Éviter les frais d'abonnement et contrôler les données.
-- [LocalSend](../../watch/technical-2654a48caa01902c8b1d.md) — Fonction · Partage de fichiers et messages entre appareils locaux.
-Avantages · Communication sécurisée via HTTPS et API REST.
-Gain · Éviter les serveurs externes pour transférer des données.
 - [LocalSend Protocol](../../watch/technical-31ab29a98885946215cd.md) — Fonction · Échanger des fichiers sans serveur externe.
 Avantages · Utilise multicast et HTTP pour la découverte.
 Gain · Éviter la configuration manuelle des ports.
-- [realm-swift](../../watch/technical-2174eaf93f622d57be86.md) — Fonction · Base de données mobile pour iOS, macOS, tvOS, watchOS.
-Avantages · Modèle objet simplifié, pas besoin d'ORM.
-Gain · Créer et gérer des objets sans code complexe.
-- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Écrire, corriger et exécuter du code via un terminal.
-Avantages · Support multi-fournisseurs et mode serveur HTTP.
-Gain · Automatiser des tâches via des pipelines ou des scripts.
+- [realm-swift](../../watch/technical-2174eaf93f622d57be86.md) — Fonction · Stocker des données dans une base locale sur iOS et macOS.
+Avantages · Modèle objet sans ORM, conçu pour l’usage hors ligne.
+Gain · Garder une app fonctionnelle sans connexion réseau.
+- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Programmer en binôme avec un agent dans le terminal.
+Avantages · Écrit en Rust ; mode sans interface pour scripts.
+Gain · Enchaîner plusieurs appels de l’agent dans un script shell.
 - [Stirling PDF](../../watch/technical-6b15eaf11d9b70cfb83f.md) — Fonction · Editer, signer, rediger, convertir PDF localement ou en ligne.
 Avantages · Outils de traitement PDF sans dépendance externe.
 Gain · Automatiser workflows sans coder via interface graphique.
-- [uptime-kuma](../../watch/technical-05b853ba300b6a897894.md) — Fonction · Surveillance d'URL, serveurs, services réseau.
-Avantages · Alertes via 90+ canaux, interface réactive.
-Gain · Déployer en Docker ou local sans configuration complexe.
-- [User Scanner](../../watch/technical-1d55b4cad34f154042bf.md) — Analyse des emails et usernames pour extraire des données.
+- [uptime-kuma](../../watch/technical-05b853ba300b6a897894.md) — Fonction · Surveiller la disponibilité de services web en auto-hébergé.
+Avantages · Contrôles HTTP, TCP, ping, DNS, WebSocket et mots-clés.
+Gain · Être averti quand un service ne répond plus.
+- [User Scanner](../../watch/technical-1d55b4cad34f154042bf.md) — Fonction · Vérifier l’inscription d’une adresse ou d’un pseudonyme sur des sites.
+Avantages · Plus de 210 sites pour courriels, plus de 2510 pour pseudonymes.
+Gain · Non établi par la source
 - [minimax-code](../../watch/technical-e8ac251258a46bd1e943.md) — Fonction · Convertir un prompt en code fonctionnel via terminal.
 Avantages · Intégration de modèles locaux ou MiniMax avec API.
 Gain · Exécuter des tâches sans infrastructure serveur.
@@ -156,9 +178,12 @@ Gain · Déployer des nanoservices sans infrastructure complexe.
 Avantages · Signaux et stratégies prédéfinis.
 Gain · Lancer des trades en quelques secondes.
 - [xianyu-auto-reply-fix](../../watch/technical-aa8e0008d94afed17913.md) — Gère automatiquement les réponses et commandes sur Xianyu.
-- [Liste de serveurs MCP publics](../../watch/technical-0ddca6b2cefbbbc15347.md) — Fonction · Connecter assistants et agents à des outils, données et workflows.
-Avantages · Liens vers sources officielles et contexte pour évaluer les serveurs.
-Gain · Éviter de rechercher manuellement des serveurs MCP adaptés.
+- [notfair-nextjs-blog](../../watch/technical-1fca81e0d4c208d8ff35.md) — Fonction · Afficher des articles NotFair sur un blog Next.js.
+Avantages · Récupération côté serveur par clé privée, rien poussé vers le site.
+Gain · Non établi par la source
+- [Liste de serveurs MCP publics](../../watch/technical-0ddca6b2cefbbbc15347.md) — Fonction · Lister des serveurs MCP publics par usage.
+Avantages · Chaque entrée renvoie à une source officielle ou un dépôt.
+Gain · Choisir un serveur MCP avant de le connecter.
 - [Liste de serveurs MCP publics](../../watch/technical-8c7fcab8649bc99384b3.md) — Fonction · Connecter assistants et agents à des outils, données et workflows.
 Avantages · Liens vers sources officielles et contexte pour évaluer les serveurs.
 Gain · Éviter de rechercher des serveurs, lancer des connexions directement.
@@ -172,6 +197,9 @@ Gain · Éviter l'utilisation de services externes.
 Avantages · Outils AI pour analyse, ordres et gestion de portefeuille.
 Gain · Exécuter des ordres sans interface, gérer des positions en temps réel.
 - [BotD](../../watch/technical-5de7dfd42a2301a6c06e.md) — Détecte les bots sur les applications web sans serveur.
+- [Firecrawl](../../watch/technical-08ba60d0377016e9eb0a.md) — Fonction · Convertir des sites web en Markdown pour agents IA.
+Avantages · Binaire local, serveur MCP et API, ou service hébergé.
+Gain · Brancher un agent sur le web sans écrire de scraper.
 - [Odysseus](../../watch/technical-a8c5ca7589de2b644bba.md) — Fonction · Déployer des modèles IA localement via Docker.
 Avantages · Gestion centralisée des tâches IA sur serveur interne.
 Gain · Éviter dépendances externes, sécuriser données sensibles.
@@ -190,9 +218,9 @@ Gain · Éviter la perte de données contextuelles lors des interactions.
 - [Hermes VPS Setup Skill](../../watch/hermes-vps-setup-skill.md) — Fonction · Installer un VPS Hermes pour un agent.
 Avantages · Intégration avec les compétences IA de l’agent.
 Gain · Éviter la configuration manuelle du VPS.
-- [Tailscale Secure Connectivity For AI IoT Multi Cloud](../../watch/tailscale-secure-connectivity-for-ai-iot-multi-cloud.md) — Fonction · Connectivité sécurisée entre appareils AI, IoT et cloud.
-Avantages · Réseau privé zero trust sans infrastructure complexe.
-Gain · Éviter configuration manuelle, sécuriser communications automatiquement.
+- [Tailscale Secure Connectivity For AI IoT Multi Cloud](../../watch/tailscale-secure-connectivity-for-ai-iot-multi-cloud.md) — Fonction · Relier appareils, serveurs et clouds en réseau privé.
+Avantages · Accès Zero Trust par identité, remplaçant VPN et bastions.
+Gain · Accéder en SSH ou K8s sans exposer de port public.
 - [Essential MCP Servers Collection](../../watch/this-github-repo-contains-50-of-the-most-essential-mcp-servers-that-gi.md) — Fonction · Serveurs MCP pour veille et monitoring.
 Avantages · Intégration agents IA et protocoles MCP.
 Gain · Éviter configuration manuelle des serveurs MCP.
@@ -209,6 +237,6 @@ Gain · Éviter l'envoi de données vers le cloud.
 - [Lovable Build For The Web 20x Faster](../../watch/lovable-build-for-the-web-20x-faster.md) — Fonction · Génère des applications web via IA.
 Avantages · Intégre déploiement et hébergement.
 Gain · Éviter les étapes de configuration manuelle.
-- [NotePlan MCP Server](../../watch/noteplan-mcp-server.md) — Fonction · Connecte NotePlan à MCP pour notes, tâches et calendrier.
-Avantages · Intégration avec protocole MCP et outils IA.
-Gain · Automatiser transferts et synchronisations entre outils.
+- [NotePlan MCP Server](../../watch/noteplan-mcp-server.md) — Fonction · Connecter NotePlan à Claude, ChatGPT ou Codex via MCP.
+Avantages · Connecteur intégré à NotePlan, mis à jour avec l’app.
+Gain · Gérer notes, tâches et calendrier par conversation.

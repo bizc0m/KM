@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Ajoute des en-têtes CORS aux réponses Django.
+Avantages · Gère les origines autorisées et les méthodes HTTP.
+Gain · Éviter de configurer manuellement les en-têtes CORS.
 
 ## Identité
 

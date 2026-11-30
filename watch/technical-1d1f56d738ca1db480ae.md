@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Inspecter le contenu des presse-papiers système sur Mac.
+Avantages · Aperçu en direct du texte, RTF, images et types Quick Look.
+Gain · Vérifier les données qu’une app place dans NSPasteboard.
 
 ## Identité
 

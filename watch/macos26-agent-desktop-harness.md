@@ -57,9 +57,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Exécute des tâches via des API LLM et Apple Intelligence.  
-Avantages · Gère des projets, code, calendrier et apps macOS.  
-Gain · Lancer des tâches sans compilation, avec API prédéfinies.
+Fonction · Piloter n’importe quelle app Mac par un agent IA.
+Avantages · Accessibilité, Xcode, AppleScript, JXA ; 23 fournisseurs de LLM.
+Gain · Automatiser une app macOS sans script écrit à la main.
 
 ## Aperçus
 

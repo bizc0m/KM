@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Rechercher et visionner des films et séries en ligne
+Fonction · Rechercher et regarder des films ou séries depuis le terminal.
+Avantages · Linux, Mac, Windows, Android ; téléchargement et reprise de lecture.
+Gain · Non établi par la source
 
 ## Identité
 
@@ -27,8 +29,9 @@ Rechercher et visionner des films et séries en ligne
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.video source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.media.video compatibility.os.windows compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
 - Sujets : Audio, vidéo et création > Vidéo
+- Compatibilités : Systèmes > Windows ; Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

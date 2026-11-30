@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Connecter assistants et agents à des outils, données et workflows.  
-Avantages · Liens vers sources officielles et contexte pour évaluer les serveurs.  
-Gain · Éviter de rechercher manuellement des serveurs MCP adaptés.
+Fonction · Lister des serveurs MCP publics par usage.
+Avantages · Chaque entrée renvoie à une source officielle ou un dépôt.
+Gain · Choisir un serveur MCP avant de le connecter.
 
 ## Métadonnées
 

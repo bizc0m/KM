@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Créer un avatar interactif avec IA et Live2D.  
-Avantages · Support multiplateforme et mode offline.  
-Gain · Lancer des conversations en temps réel sans connexion.
+Fonction · Converser à la voix avec un LLM via un avatar.
+Avantages · Interruption vocale, avatar Live2D, exécution locale multiplateforme.
+Gain · Parler à un modèle local sans clavier.
 
 ## Identité
 
@@ -31,10 +31,10 @@ Gain · Lancer des conversations en temps réel sans connexion.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.llm domain.media.audio.voice capability.voice.synthesize compatibility.interface.desktop source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.ai.llm domain.media.audio.voice capability.voice.synthesize compatibility.interface.desktop compatibility.deployment.local source.noteplan source.github source.x lifecycle.active
 - Sujets : Intelligence artificielle > Modèles de langage ; Audio, vidéo et création > Audio > Voix
 - Fonctions : Traitement de la voix > Synthétiser une voix
-- Compatibilités : Interfaces > Application de bureau
+- Compatibilités : Interfaces > Application de bureau ; Exécution > Exécution locale
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

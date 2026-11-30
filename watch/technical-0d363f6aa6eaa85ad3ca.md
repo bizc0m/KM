@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Affiche SVG sur iOS, Android, web.  
-Avantages · Conversion facile SVG vers code.  
-Gain · Lancer graphismes sans réécriture.
+Fonction · Afficher des SVG dans React Native.
+Avantages · iOS, Android, macOS, Windows et web ; éléments SVG courants.
+Gain · Convertir un code SVG existant en composant React Native.
 
 ## Identité
 

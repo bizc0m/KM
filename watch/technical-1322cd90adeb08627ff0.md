@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Suivi de trafic web sans cookies.  
-Avantages · Conformité GDPR, CCPA et PECR.  
-Gain · Analyser le trafic sans collecte de données personnelles.
+Fonction · Mesurer l’audience d’un site web sans cookies.
+Avantages · Conforme GDPR, script léger, hébergé dans l’UE ou auto-hébergé.
+Gain · Remplacer Google Analytics sans bannière de cookies.
 
 ## Métadonnées
 

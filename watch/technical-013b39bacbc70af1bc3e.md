@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Animer des images issues de modèles texte-vers-image.
+Avantages · Module ajouté à Stable Diffusion, sans réentraînement spécifique.
+Gain · Obtenir une animation depuis un modèle personnalisé existant.
 
 ## Identité
 

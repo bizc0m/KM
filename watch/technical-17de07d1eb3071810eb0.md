@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Recenser 17 646 outils issus de rétro-ingénierie.
+Avantages · Applications, API, appareils, protocoles et formats fermés.
+Gain · Vérifier qu’un outil existe avant de rétro-concevoir.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure.database source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.infrastructure.database compatibility.interface.api source.noteplan source.github source.x lifecycle.active
 - Sujets : Infrastructure > Bases de données
+- Compatibilités : Interfaces > API
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

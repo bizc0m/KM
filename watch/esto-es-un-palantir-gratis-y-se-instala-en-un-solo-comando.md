@@ -39,6 +39,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Surveillance de l'activité système en temps réel.  
-Avantages · Détection des changements de statut et alertes.  
-Gain · Éviter les pannes en anticipant les anomalies.
+Fonction · Visualiser avions, satellites et événements mondiaux sur un globe 3D.
+Avantages · Boîte à outils OSINT intégrée : ports, DNS, WHOIS, domaines.
+Gain · Déployer la plateforme avec docker compose en une commande.

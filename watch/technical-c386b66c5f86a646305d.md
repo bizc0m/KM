@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Accéder aux services AWS via Python.
+Avantages · Intégration avec S3, EC2 et autres services.
+Gain · Configurer des clés et régions pour lancer des tâches.
 
 ## Identité
 

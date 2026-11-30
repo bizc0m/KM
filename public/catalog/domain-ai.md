@@ -1,42 +1,108 @@
 # Intelligence artificielle
 
-- [agent-browser](../../watch/technical-401c6af5b51d16a5ed2f.md)
-- [agent-desktop](../../watch/technical-23746973c38c4e68bc89.md)
-- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md)
-- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md)
-- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md)
-- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md)
-- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md)
-- [qmd](../../watch/technical-79f49fc219e62c153dd6.md)
-- [shardmind](../../watch/technical-8cd79d2a3421062e8b8f.md)
-- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md)
-- [system-one-adapter-python](../../watch/technical-9030808704b6bf9050c8.md)
-- [agent-skills](../../watch/technical-dae9f02535f7c22f84f1.md)
-- [ai-hedge-fund](../../watch/technical-93b2cfb4f88278ad5c7f.md)
-- [cache-dit](../../watch/technical-159ec935b39905997411.md)
-- [claude-animation-skill](../../watch/technical-bcd0154c6d60ef4c770e.md)
-- [CosyVoice](../../watch/technical-4dbf8b61c8b24b3bf369.md)
-- [dagu](../../watch/technical-ba28cf8980c41a0f6c5e.md)
-- [deep_research_from_scratch](../../watch/technical-c6da3fadca4d3b47a86c.md)
-- [DeepResearch Bench](../../watch/technical-a99452c8e16aa64919f7.md)
-- [deepseek-harness](../../watch/technical-890a56b0d2aff0c91c90.md)
+- [agent-browser](../../watch/technical-401c6af5b51d16a5ed2f.md) — Fonction · Automate le navigateur via des commandes CLI pour les agents AI.
+Avantages · Capture la page en texte compact avec des références d'éléments.
+Gain · Interagir directement sur les éléments via leurs références sans interface graphique.
+- [agent-desktop](../../watch/technical-23746973c38c4e68bc89.md) — Fonction · Faire opérer des apps de bureau par un agent IA.
+Avantages · Arbre d’accessibilité en JSON, sans captures d’écran ; CLI et bibliothèque C.
+Gain · Cliquer ou saisir dans une app via une référence d’élément.
+- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md) — Fonction · Génère un système de connaissances personnalisé via un dialogue.
+Avantages · Structure de dossiers, fichiers et pipelines adaptés à votre domaine.
+Gain · Créer des notes, des templates et des hooks sans configuration manuelle.
+- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md) — Fonction · Extraire des données et automatiser des tâches web.
+Avantages · Gère HTTP, Puppeteer, Playwright et proxy.
+Gain · Lancer des crawlers sans config complexe.
+- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Extraire des données structurées ou contrôler un navigateur.
+Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md) — Fonction · Automatiser des actions sur le navigateur.
+Avantages · Intégration avec NotePlan et GitHub.
+Gain · Exécuter des tâches sans interface graphique.
+- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md) — Fonction · Donner une mémoire persistante aux agents de code via Obsidian.
+Avantages · Coffre Obsidian prêt, crochets Claude Code, Codex CLI, Gemini CLI.
+Gain · Reprendre une session sans réexpliquer objectifs et décisions.
+- [qmd](../../watch/technical-79f49fc219e62c153dd6.md) — Fonction · Recherche locale dans des documents markdown et notes.
+Avantages · Combinaison de BM25, vector search et reranking LLM.
+Gain · Exporter des résultats pour des agents sans interface.
+- [shardmind](../../watch/technical-8cd79d2a3421062e8b8f.md) — Fonction · Gère les mises à jour des templates Obsidian.
+Avantages · Distingue fichiers modifiés et non modifiés.
+Gain · Éviter de perdre les modifications lors des mises à jour.
+- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md) — Fonction · Crawler et scraper web en Rust avec rendu JavaScript.
+Avantages · Streaming en temps réel et gestion de proxies intégrée.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [system-one-adapter-python](../../watch/technical-9030808704b6bf9050c8.md) — Fonction · Remplace l'API TypeSafe avec des LLM.
+Avantages · Mesure coûts, vitesse, intelligence des LLM.
+Gain · Comparer les modèles sans changer de framework.
+- [agent-skills](../../watch/technical-dae9f02535f7c22f84f1.md) — Fonction · Automatise workflows de développement avec des compétences prédéfinies.
+Avantages · Commandes slash pour déclencher des étapes de développement.
+Gain · Lancer des tâches sans configuration manuelle.
+- [ai-hedge-fund](../../watch/technical-93b2cfb4f88278ad5c7f.md) — Fonction · Simuler des stratégies de trading avec des fonds virtuels.
+Avantages · Historique des sessions et suivi de la valeur nette.
+Gain · Tester des stratégies sans risque financier.
+- [cache-dit](../../watch/technical-159ec935b39905997411.md) — Fonction · Accélérer l’inférence des modèles de diffusion DiT.
+Avantages · Cache, parallélisme, quantification et déchargement CPU, natif PyTorch.
+Gain · Servir plus de 60 familles DiT sur GPU NVIDIA ou AMD.
+- [claude-animation-skill](../../watch/technical-bcd0154c6d60ef4c770e.md) — Fonction · Génère des animations 2D manuelles en code avec son.
+Avantages · Détails sur les textures, anatomie et rigging.
+Gain · Créer des scènes avec des outils de rendu et de son.
+- [CosyVoice](../../watch/technical-4dbf8b61c8b24b3bf369.md) — Fonction · Synthèse vocale textuelle multilingue.
+Avantages · Support 9 langues et 18 dialectes chinois.
+Gain · Générer du speech sans frontend module.
+- [dagu](../../watch/technical-ba28cf8980c41a0f6c5e.md) — Fonction · Exécuter des scripts, conteneurs, commandes SSH en workflow.
+Avantages · Définition de DAGs en YAML, sans base de données externe.
+Gain · Lancer des tâches sans modifier les scripts existants.
+- [deep_research_from_scratch](../../watch/technical-c6da3fadca4d3b47a86c.md) — Fonction · Créer un système de recherche approfondie avec agent.
+Avantages · Intégration de serveurs MCP et outils de recherche externes.
+Gain · Exécuter des recherches parallèles avec coordination d'agents.
+- [DeepResearch Bench](../../watch/technical-a99452c8e16aa64919f7.md) — Fonction · Évalue les agents de recherche profonde via RACE et FACT.
+Avantages · Comparaison des performances avec des modèles GPT-5.5 et Gemini.
+Gain · Soumettre des résultats pour obtenir un classement officiel.
+- [deepseek-harness](../../watch/technical-890a56b0d2aff0c91c90.md) — Fonction · Exécute des agents via des plugins modulables.
+Avantages · Architecture basée sur Cordis pour composabilité.
+Gain · Lancer des tâches sans configuration complexe.
 - [DesignCraft](../../watch/technical-ba11e79c961dab6dc314.md)
-- [desloppify](../../watch/technical-273aed2396317e012b08.md)
-- [EchoShot](../../watch/technical-de2f95b61d2c02d5ce4d.md)
-- [facebookresearch/DiT](../../watch/technical-99f7e720fd6c858f2647.md)
-- [FireRed-OpenStoryline](../../watch/technical-78dddd0d96a910917d94.md)
-- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md)
-- [gsap-skills](../../watch/technical-ef984a9e4c84dd12f20d.md)
-- [impeccable](../../watch/technical-ec673bd7694d3a658bba.md)
-- [krita-ai-diffusion](../../watch/technical-2ef347c5b5044c98dbe3.md)
-- [llama_index](../../watch/technical-6af4ace5040a22ac0365.md)
-- [llamafile](../../watch/technical-48b940fe487c37d639ca.md)
-- [LlamaIndex Framework](../../watch/technical-e7f1aab302e1f0371ea5.md)
-- [MCP Registry](../../watch/technical-0ab174b3cfd6fa55ca88.md)
+- [desloppify](../../watch/technical-273aed2396317e012b08.md) — Fonction · Améliorer la qualité d’un code avec un agent IA.
+Avantages · Détection de code mort, duplication, complexité, plus revue LLM.
+Gain · Réduire la dette technique sur plusieurs sessions suivies.
+- [EchoShot](../../watch/technical-de2f95b61d2c02d5ce4d.md) — Fonction · Génère des vidéos de portraits avec plusieurs scènes.
+Avantages · Contrôle via des prompts personnalisés.
+Gain · Créer des vidéos sans montage manuel.
+- [facebookresearch/DiT](../../watch/technical-99f7e720fd6c858f2647.md) — Fonction · Génère des images via des modèles de diffusion basés sur des transformateurs.
+Avantages · Performances élevées sur des benchmarks ImageNet avec FID réduit.
+Gain · Éviter la configuration complexe pour des modèles pré-entraînés.
+- [FireRed-OpenStoryline](../../watch/technical-78dddd0d96a910917d94.md) — Fonction · Édite des vidéos via des instructions naturelles.
+Avantages · Génère des scripts et musique en fonction du thème.
+Gain · Appliquer des compétences d'édition sans coder.
+- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md) — Fonction · Recherche automatisée avec LLM pour rapports cités.
+Avantages · Filtrage contextuel Jev plus pertinent.
+Gain · Générer images inline avec Gemini pour visuels.
+- [gsap-skills](../../watch/technical-ef984a9e4c84dd12f20d.md) — Fonction · Génère des animations avec GSAP, timelines, ScrollTrigger, plugins.
+Avantages · Documentation et exemples pour chaque module GSAP.
+Gain · Créer des animations sans erreur, sans configuration complexe.
+- [impeccable](../../watch/technical-ec673bd7694d3a658bba.md) — Fonction · Analyse et améliore l'interface de vos outils de codage.
+Avantages · Détecte 62 règles de qualité et accessibilité.
+Gain · Appliquer des corrections sans API ou clé.
+- [krita-ai-diffusion](../../watch/technical-2ef347c5b5044c98dbe3.md) — Fonction · Génère des images via des modèles de diffusion.
+Avantages · Contrôle précis via masques et textes.
+Gain · Éditer en temps réel sans quitter Krita.
+- [llama_index](../../watch/technical-6af4ace5040a22ac0365.md) — Fonction · Créer des applications basées sur des documents avec des LLM.
+Avantages · Intégration de divers fournisseurs de modèles et de stockages.
+Gain · Exécuter des requêtes avec des contextes extraits directement.
+- [llamafile](../../watch/technical-48b940fe487c37d639ca.md) — Fonction · Exécuter des modèles LLM localement via un fichier unique.
+Avantages · Intégration de llama.cpp et Cosmopolitan Libc.
+Gain · Lancer un modèle sans installation, sur divers systèmes.
+- [LlamaIndex Framework](../../watch/technical-e7f1aab302e1f0371ea5.md) — Fonction · Génère des indices pour des documents avec des LLM.
+Avantages · Intègre des outils de parsing et d'indexation.
+Gain · Éviter de coder des workflows de traitement de documents.
+- [MCP Registry](../../watch/technical-0ab174b3cfd6fa55ca88.md) — Fonction · Lister les serveurs MCP disponibles pour les clients MCP.
+Avantages · Registre officiel du protocole avec API publique.
+Gain · Publier son serveur MCP dans le registre.
 - [mcp-retrieval](../../watch/technical-91de4f59eb790e03de9e.md)
 - [mcp-webresearch](../../watch/technical-6b0d6844a1825aa4d5da.md)
 - [Motion](../../watch/technical-d0d951d500e0a6ae2a0e.md)
-- [Motion Design Skill](../../watch/technical-17c9d333777b6545efcf.md)
+- [Motion Design Skill](../../watch/technical-17c9d333777b6545efcf.md) — Fonction · Enseigner aux agents IA les principes du motion design.
+Avantages · Timing, courbes d’accélération, chorégraphie ; tout système d’animation.
+Gain · Ajouter la skill à Claude Code, Cursor ou Codex.
 - [new-term-radar](../../watch/technical-baffcb4d50a5b911d3b9.md)
 - [opencode](../../watch/technical-ffccace0ba14fd154d90.md)
 - [OpenMausBot](../../watch/technical-a9b556051dc6e3270941.md)
@@ -47,7 +113,9 @@
 - [photopea/photopea](../../watch/technical-34a75990427dfeb34af2.md)
 - [qlib](../../watch/technical-c750f525fc3dfb26b9af.md)
 - [RAGFlow](../../watch/technical-5ff4bf30ae94874f6dd3.md)
-- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md)
+- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md) — Fonction · Installer les bonnes pratiques Remotion pour agents de code.
+Avantages · Compatible Claude Code, Codex, Cursor, Kimi Code et OpenCode.
+Gain · Ajouter les skills Remotion à un projet en une commande.
 - [retrieval-go](../../watch/technical-dca806554efeda77bfb9.md)
 - [scrapecreators-cli](../../watch/technical-fcf0bfc48ab0ce73e30a.md)
 - [Searchlight](../../watch/technical-d4d044cd39765ba2f35d.md)
@@ -56,19 +124,19 @@
 - [12-factor-agents](../../watch/technical-e9eb05e2bf38f125a62f.md) — Fonction · Définir des principes pour construire des applications LLM fiables et scalables.
 Avantages · Structurer la logique et les interactions avec les outils.
 Gain · Réduire la complexité et améliorer la maintenance du code.
-- [agency-agents](../../watch/technical-1e83b6596b947b071d50.md) — Fonction · Profils d’agents Dev, design, marketing.
-Avantages · Consignes et livrables prédéfinis.
-Gain · Adapter au projet, lancer les tâches rapidement.
+- [agency-agents](../../watch/technical-1e83b6596b947b071d50.md) — Fonction · Installer des personas d’agents IA dans ses outils de code.
+Avantages · Catalogue filtrable par division, registre local des installations.
+Gain · Déployer un persona vers chaque outil depuis une app native.
 - [Agent Skills](../../watch/technical-48dbbdd8fd0d302995a7.md) — Définir un format ouvert pour partager les compétences des agents.
-- [Agentic Inbox](../../watch/cloudflare-agentic-inbox.md) — Fonction · Client email self-hosted avec agent AI.
-Avantages · Isolation par boîte mail et stockage R2.
-Gain · Générer des réponses en temps réel via Workers AI.
+- [Agentic Inbox](../../watch/cloudflare-agentic-inbox.md) — Fonction · Héberger sa messagerie avec un agent IA sur Cloudflare.
+Avantages · Boîte isolée en Durable Object, base SQLite, pièces jointes dans R2.
+Gain · Faire lire la boîte et rédiger des réponses par l’agent.
 - [agentmemory](../../watch/technical-ea311829e667eb1acdcc.md) — Fonction · Capture · Recall · Continue · Inspect
 Avantages · Secret scrubbing · Recherche sémantique · Graph fusion · Export
 Gain · Productivité · Réutilisation · Contexte · Collaboration
-- [AiToEarn](../../watch/technical-252e5a55f7318a7eec1e.md) — Fonction · Créer, publier et monétiser du contenu sur 14 plateformes.
-Avantages · Automatisation de la publication et des interactions.
-Gain · Publier directement sans configuration complexe.
+- [AiToEarn](../../watch/technical-252e5a55f7318a7eec1e.md) — Fonction · Créer, publier et monétiser du contenu par agent IA.
+Avantages · Publication sur TikTok, YouTube, Instagram, X, LinkedIn et plateformes chinoises.
+Gain · Non établi par la source
 - [Anthropic-Cybersecurity-Skills](../../watch/technical-a2235eb2a97eb8aaa5cb.md) — Fonction · Mappage des compétences en cybersécurité aux frameworks MITRE.
 Avantages · Alignement des compétences avec des modèles de menace standardisés.
 Gain · Adapter les agents IA à des scénarios de sécurité spécifiques.
@@ -82,13 +150,15 @@ Gain · Créer des apps personnalisées sans coder.
 Avantages · Intégre sandbox, orchestration multi-agents, MCP.
 Gain · Lancer des tâches sans interface graphique.
 - [BAML](../../watch/technical-b79207044bee1b2d7073.md) — Crée des agents fiables avec des types statiques.
-- [book-to-skill](../../watch/book-to-skill.md) — Transforme un livre en compétence accessible par un agent IA
+- [book-to-skill](../../watch/book-to-skill.md) — Fonction · Transformer un livre technique en skill d’agent.
+Avantages · Lecture via MCP, 24 à 51 fois moins de jetons.
+Gain · Consulter un livre dans Claude Code ou Codex sans le copier.
 - [book-to-skill](../../watch/technical-389040200a86ce208431.md) — Fonction · Convertir un livre en compétence pour usage concret.
 Avantages · Données précises sur le format et les tokens générés.
 Gain · Éviter de redéfinir les étapes de traitement du document.
-- [Browser-Use](../../watch/browser-use-web-automation.md) — Fonction · Automatise la navigation web avec des agents AI.
-Avantages · Supporte des navigateurs furtifs et des proxies résidentiels.
-Gain · Exécuter des tâches sans installer Chrome.
+- [Browser-Use](../../watch/browser-use-web-automation.md) — Fonction · Faire exécuter des actions web par un agent IA.
+Avantages · Le modèle écrit du Python piloté via Chrome DevTools Protocol.
+Gain · Automatiser une réservation en ligne de bout en bout.
 - [Claude SEO](../../watch/technical-2ac64d2afb7018ac9ff2.md) — Fonction · Audit SEO complet en 10 à 15 minutes.
 Avantages · 26 sous-compétences et 19 agents spécialisés.
 Gain · Lancer des tâches d'optimisation rapidement.
@@ -130,19 +200,18 @@ Gain · Lancer des tâches complexes sans configuration initiale.
 Avantages · Optimisé pour Apple Silicon, x86, RISC-V et GPU via CUDA/HIP.
 Gain · Exécuter des modèles quantifiés en 1.5-bit à 8-bit sans serveur.
 - [maigret](../../watch/technical-6d84c860baa5311d1e0f.md) — Recherche d'informations sur un utilisateur via des sites web.
-- [Mailcrew](../../watch/technical-0812a3e04271e2d82124.md) — Fonction · Agent email pour Stripe et Coinbase via API.
-Avantages · Interaction par email avec validation humaine.
-Gain · Exécuter des tâches sans interface complexe.
-- [Medusa](../../watch/technical-0096fb39d8f5defe169d.md) — Fonction · Plateforme e-commerce modulaire pour agents et développeurs.
-Avantages · Modules commerciaux et infrastructures prêts à l'emploi.
-Gain · Déployer un magasin ou marketplace sans réinventer la logique métier.
-- [Migration vers Kimi Code CLI](../../watch/technical-15ae02c43b612a6e8c46.md) — Migrer les configurations vers le nouveau CLI pour continuer à utiliser les serveurs MCP.
+- [Mailcrew](../../watch/technical-0812a3e04271e2d82124.md) — Fonction · Confier des actions à un agent LLM par courriel.
+Avantages · Interactions avec les API Stripe et Coinbase.
+Gain · Déclencher une action d’agent en envoyant un simple courriel.
+- [Migration vers Kimi Code CLI](../../watch/technical-15ae02c43b612a6e8c46.md) — Fonction · Signaler l’archivage de Kimi CLI au profit de Kimi Code CLI.
+Avantages · Dépôt en lecture seule, sans mise à jour de sécurité.
+Gain · Migrer vers Kimi Code CLI avec le guide fourni.
 - [Mistral Vibe](../../watch/technical-4fed931d247d6cb2a3df.md) — Fonction · Interagit avec le code via des commandes CLI.
 Avantages · Gère des tâches comme grep, edition de fichiers.
 Gain · Exécuter des commandes sans quitter le terminal.
-- [Multica](../../watch/technical-1c299b0df37a055a049d.md) — Fonction · Assigner des tâches aux agents AI sur un espace de travail.
-Avantages · Gestion des tâches avec des outils et runtimes prédéfinis.
-Gain · Lancer des tâches sans recontextualiser, avec suivi en temps réel.
+- [Multica](../../watch/technical-1c299b0df37a055a049d.md) — Fonction · Assigner des tickets à des agents de code comme à des collègues.
+Avantages · Suivi de progression, blocages signalés, retour en revue ; auto-hébergeable.
+Gain · Piloter Claude Code et Codex depuis un même tableau.
 - [notebooklm-py](../../watch/technical-78d472c25b2758a70776.md) — Fonction · Accès programmatique à Gemini Notebook via Python, CLI et agents AI.
 Avantages · Fonctionnalités non exposées via l'interface web.
 Gain · Générer des artefacts en masse, exporter en formats multiples.
@@ -152,15 +221,15 @@ Gain · Exécuter des analyses et optimisations sans configuration complexe.
 - [Open Generative AI](../../watch/technical-411490b28204e94a3778.md) — Fonction · Générer images et vidéos via 600+ modèles sans filtres.
 Avantages · Accès à des modèles comme Sora, Midjourney, Veo.
 Gain · Lancer des tâches sans abonnement, sans restrictions.
-- [Open-LLM-VTuber](../../watch/technical-00898489ed72fd55e12d.md) — Fonction · Créer un avatar interactif avec IA et Live2D.
-Avantages · Support multiplateforme et mode offline.
-Gain · Lancer des conversations en temps réel sans connexion.
+- [Open-LLM-VTuber](../../watch/technical-00898489ed72fd55e12d.md) — Fonction · Converser à la voix avec un LLM via un avatar.
+Avantages · Interruption vocale, avatar Live2D, exécution locale multiplateforme.
+Gain · Parler à un modèle local sans clavier.
 - [open-slide](../../watch/technical-690719855ba11af8d90c.md) — Fonction · Génère des diapositives React avec un canvas fixe.
 Avantages · Intégre un panneau d'agent et un mode commentaire.
 Gain · Lancer un deck en quelques secondes avec un CLI.
-- [openclaw](../../watch/technical-0b5c4741d1c147be5fdd.md) — Fonction · Assistant IA sur appareils personnels, intégré aux chats.
-Avantages · Modèles et outils interchangeables via plugins.
-Gain · Configurer et lancer des tâches sans service externe.
+- [openclaw](../../watch/technical-0b5c4741d1c147be5fdd.md) — Fonction · Héberger un assistant IA personnel joignable par messageries.
+Avantages · Discord, iMessage, Slack, Telegram, WhatsApp ; données sur son matériel.
+Gain · Changer de modèle sans reconfigurer l’assistant.
 - [OpenDesign](../../watch/technical-757ce536b0a4cbc2f860.md) — Fonction · Créer des prototypes, images, présentations et motion graphics.
 Avantages · Intégration avec 26 agents de codage, export direct, interface visuelle.
 Gain · Générer des artefacts interactifs sans serveur, modifier en temps réel.
@@ -194,9 +263,9 @@ Gain · Éviter les hallucinations avec détection VAD intégrée.
 - [agency-agents](../../watch/technical-b3d97a6bcd67a3be76f1.md) — Fonction · Définir des rôles d'agents pour des conseils spécialisés.
 Avantages · Intégration avec NotePlan, X/Twitter, GitHub.
 Gain · Automatiser la gestion des tâches via des rôles prédéfinis.
-- [AI Headshot Generator](../../watch/technical-0c9607a1c8e9eb918265.md) — Fonction · Génère des portraits professionnels via des prompts textuels.
-Avantages · Gère l'authentification, facturation et stockage des images.
-Gain · Lancer des générations en quelques clics sans configuration complexe.
+- [AI Headshot Generator](../../watch/technical-0c9607a1c8e9eb918265.md) — Fonction · Générer des portraits professionnels par IA.
+Avantages · Modèle SaaS complet en Next.js, open source.
+Gain · Lancer un service de portraits sans partir de zéro.
 - [AI Logo Studio](../../watch/technical-a20888d5cb6a1c399300.md) — Fonction · Générer des logos et identités visuelles à partir de textes ou d'esquisses.
 Avantages · Intégration Stripe, gestion des crédits et historique des créations.
 Gain · Lancer des générations en quelques secondes sans configuration complexe.
@@ -224,7 +293,9 @@ Gain · Lancer des workflows en un clic avec des recettes prêtes à exécuter.
 - [Napkin AI](../../watch/technical-2593ae994f558b741e0a.md) — Fonction · Génère des visuels à partir de texte pour illustrer des idées.
 Avantages · Intégre des outils de synthèse et clonage vocal.
 Gain · Créer des vidéos sans script, en utilisant la voix de l'utilisateur.
-- [Old Photo Restore](../../watch/technical-1a1b1c01fccbb652af5e.md) — Restaure des photos anciennes avec un moteur d'IA.
+- [Old Photo Restore](../../watch/technical-1a1b1c01fccbb652af5e.md) — Fonction · Restaurer et coloriser de vieilles photos par IA.
+Avantages · Modèle SaaS Next.js auto-hébergeable, alternative ouverte à Remini.
+Gain · Lancer un service de restauration photo sans partir de zéro.
 - [Ominis-OSINT](../../watch/technical-4d65fd0e0a726a41e3d2.md) — Fonction · Recherche web et analyse de mentions.
 Avantages · Résultats complets avec métadonnées et URLs.
 Gain · Éviter de scraper manuellement les pages.
@@ -238,9 +309,9 @@ Gain · Éviter les logs bruyants, lancer des tâches en contexte.
 - [Open-Poe-AI](../../watch/technical-2d163384adb685d9a51a.md) — Fonction · Créer, gérer et interagir avec des agents AI via une interface web.
 Avantages · Proxy backend pour intégrer des fournisseurs d'API sans code personnalisé.
 Gain · Déployer des agents sur infrastructure propre avec clé API personnalisée.
-- [Pixelrelay](../../watch/technical-140649096e6d8069b2f4.md) — Fonction · Route AI image/video via webhook, BYOK, self-hosted.
-Avantages · Webhooks-first, failover automatique, jobs persistants.
-Gain · Lancer des tâches sans polling, gérer les erreurs transparentement.
+- [Pixelrelay](../../watch/technical-140649096e6d8069b2f4.md) — Fonction · Router la génération d’images et vidéos IA sur 35 modèles.
+Avantages · API unique par webhook, clés personnelles, bascule automatique.
+Gain · Changer de fournisseur sans modifier l’application.
 - [Seedance 2.5 API](../../watch/technical-4f09686ddcb30b511532.md) — Génère des vidéos AI à partir de textes et d'images
 - [seedance-2-generator](../../watch/technical-ad3b72610e20f4f2c9a6.md) — Fonction · Génère et édite des vidéos AI avec Seedance 2.0 et Mini.
 Avantages · Interface responsive et gestion des crédits intégrée.
@@ -273,6 +344,9 @@ Gain · Lancer des tâches d'images avec un API unifié.
 - [VisoMaster](../../watch/technical-6b5abdd9cd34e8376d9f.md) — Fonction · Échange de visage dans images et vidéos.
 Avantages · Support des modèles DFL et restauration faciale.
 Gain · Lancer des tâches en temps réel sans configuration complexe.
+- [huashu-design](../../watch/technical-1a4e40e8e8763b4b6a1a.md) — Fonction · Produire un design livrable depuis une consigne à un agent.
+Avantages · Animations, prototypes d’app, présentations et infographies ; 92 styles.
+Gain · Installer la skill dans Claude Code, Cursor ou Codex.
 - [Raven](../../watch/technical-991d8b9d9433d93423eb.md) — Orchestre des agents pour exécuter des tâches complexes
 - [AI Creator Academy](../../watch/technical-21a78e48d74a8e6ab07f.md) — Fonction · Créer des services vendables avec IA générative.
 Avantages · Modules structurés avec pricing et clients.
@@ -305,16 +379,18 @@ Gain · Éviter de compiler manuellement des informations.
 Avantages · Intégration avec VS Code, Zed, JetBrains, Telegram, WeChat.
 Gain · Lancer des tâches sans configuration, utiliser des modèles Qwen locaux ou distants.
 - [SeekerClaw](../../watch/technical-6a7363072642ee3e6fc9.md) — Contrôle des appareils Android via un agent AI en temps réel
-- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Écrire, corriger et exécuter du code via un terminal.
-Avantages · Support multi-fournisseurs et mode serveur HTTP.
-Gain · Automatiser des tâches via des pipelines ou des scripts.
+- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Programmer en binôme avec un agent dans le terminal.
+Avantages · Écrit en Rust ; mode sans interface pour scripts.
+Gain · Enchaîner plusieurs appels de l’agent dans un script shell.
 - [Spec Kit](../../watch/technical-f4e0adf84666b0c986e7.md) — Fonction · Structurer des processus, templates et résultats pour agents de codage.
 Avantages · Processus prédéfinis pour développement, réparation de bugs et évaluation d'idées.
 Gain · Lancer des tâches sans configuration, adapter au projet directement.
-- [TweetClaw](../../watch/technical-1916507fd0ec17c5d818.md) — Fonction · Poste, répondez, recherchez des tweets.
-Avantages · Approbation requise pour chaque écriture.
-Gain · Lancer des tâches sans configuration complexe.
-- [User Scanner](../../watch/technical-1d55b4cad34f154042bf.md) — Analyse des emails et usernames pour extraire des données.
+- [TweetClaw](../../watch/technical-1916507fd0ec17c5d818.md) — Fonction · Rechercher, exporter et publier sur X depuis OpenClaw.
+Avantages · Chaque écriture attend une approbation ; données via Xquik.
+Gain · Exporter les abonnés d’un compte X depuis l’assistant.
+- [User Scanner](../../watch/technical-1d55b4cad34f154042bf.md) — Fonction · Vérifier l’inscription d’une adresse ou d’un pseudonyme sur des sites.
+Avantages · Plus de 210 sites pour courriels, plus de 2510 pour pseudonymes.
+Gain · Non établi par la source
 - [gemini-cli](../../watch/technical-24684c1ecca249c03e58.md) — Fonction · Exécuter des tâches via un terminal avec des modèles Gemini.
 Avantages · Authentification via clé API ou projet Cloud.
 Gain · Lancer des scripts sans interface graphique.
@@ -371,13 +447,15 @@ Gain · Publier directement sans révision.
 - [awesome-ai-marketing-tools](../../watch/technical-c9538405e52eaa888eec.md) — Fonction · Génère et optimise du contenu marketing.
 Avantages · Analyse prédictive des performances.
 Gain · Publier directement sans révision.
-- [Liste de serveurs MCP publics](../../watch/technical-0ddca6b2cefbbbc15347.md) — Fonction · Connecter assistants et agents à des outils, données et workflows.
-Avantages · Liens vers sources officielles et contexte pour évaluer les serveurs.
-Gain · Éviter de rechercher manuellement des serveurs MCP adaptés.
+- [Liste de serveurs MCP publics](../../watch/technical-0ddca6b2cefbbbc15347.md) — Fonction · Lister des serveurs MCP publics par usage.
+Avantages · Chaque entrée renvoie à une source officielle ou un dépôt.
+Gain · Choisir un serveur MCP avant de le connecter.
 - [Liste de serveurs MCP publics](../../watch/technical-8c7fcab8649bc99384b3.md) — Fonction · Connecter assistants et agents à des outils, données et workflows.
 Avantages · Liens vers sources officielles et contexte pour évaluer les serveurs.
 Gain · Éviter de rechercher des serveurs, lancer des connexions directement.
-- [Liste de startups AI](../../watch/technical-0c47943ed87a19d125dc.md) — Analyser les performances publicitaires avec un agent AI.
+- [Liste de startups AI](../../watch/technical-0c47943ed87a19d125dc.md) — Fonction · Recenser des startups IA indépendantes par catégorie.
+Avantages · Marketing, agents, code, audio, vidéo, image ; ajouts par PR.
+Gain · Non établi par la source
 - [Mac Mini pour l'IA](../../watch/technical-f0066d78062c33a0cb18.md) — Fonction · Exécuter des tâches IA via un serveur local.
 Avantages · Moins dépendant d'une connexion internet stable.
 Gain · Générer des modèles d'IA sans interruption réseau.
@@ -417,9 +495,9 @@ Gain · Lancer la création sans édition vidéo préalable.
 - [Agent AItoEarn pour la gestion de contenus sur plusieurs plateformes](../../watch/technical-126e0bcbd6b43332ca45.md) — Fonction · Publier des contenus sur 14 plateformes depuis un seul outil.
 Avantages · Intégration avec NotePlan et X / Twitter.
 Gain · Éviter de gérer plusieurs interfaces pour la publication.
-- [Agent de décision multi-competences basé sur des systèmes JEV](../../watch/technical-1b568dfd20e94e409912.md) — Fonction · Routage en temps réel des flux via MCP.
-Avantages · Optimisation des trajectoires par IA.
-Gain · Éviter les blocages sans intervention humaine.
+- [Agent de décision multi-competences basé sur des systèmes JEV](../../watch/technical-1b568dfd20e94e409912.md) — Fonction · Recenser 20 systèmes JEV de décision pour agents IA.
+Avantages · Routage de modèles, compression du contexte, revue de code, données d’entraînement.
+Gain · Non établi par la source
 - [Agentic-Bug-Hunter](../../watch/technical-f52ece2572fe00c08e7a.md) — Identifier automatiquement des vulnérabilités et générer des rapports exploitables.
 - [Aider](../../watch/technical-4125f24a0a6925019b78.md) — Fonction · Collaborer avec des LLMs pour coder et gérer des projets.
 Avantages · Intégration avec des modèles de langage et des agents de développement.
@@ -453,7 +531,9 @@ Gain · Éviter des tests manuels, accélérer l'apprentissage des agents.
 - [Find Skills](../../watch/technical-81d6a7fc9d142fbd431c.md) — Fonction · Installer des compétences pour répondre aux demandes spécifiques.
 Avantages · Adaptation aux besoins via des compétences prédéfinies.
 Gain · Éviter de créer des scripts depuis zéro.
-- [Firecrawl](../../watch/technical-08ba60d0377016e9eb0a.md) — Extraire des données web pour alimenter des applications IA.
+- [Firecrawl](../../watch/technical-08ba60d0377016e9eb0a.md) — Fonction · Convertir des sites web en Markdown pour agents IA.
+Avantages · Binaire local, serveur MCP et API, ou service hébergé.
+Gain · Brancher un agent sur le web sans écrire de scraper.
 - [HarnessRouter](../../watch/technical-d17c87ebf171c09eeed0.md) — Fonction · Exécute plusieurs harnesses d'agents localement.
 Avantages · Interface unique pour gérer les agents.
 Gain · Éviter de切换 entre plusieurs outils.
@@ -503,9 +583,9 @@ Gain · Éviter les failles critiques sans expertise manuelle.
 - [OpenCreator](../../watch/technical-e613d35c39dc20230888.md) — Fonction · Workspace unifié pour création et agents.
 Avantages · Génère vidéo, image, audio, sous-titres.
 Gain · Lancer tâches sans config, réutiliser modèles.
-- [Outils de cybersécurité basés sur l'IA pour les développeurs](../../watch/technical-266021fd17b5258b3da7.md) — Fonction · Détecte des vulnérabilités sans intervention humaine.
-Avantages · Analyse automatisée des systèmes et codes.
-Gain · Éviter les erreurs manuelles lors des tests de sécurité.
+- [Outils de cybersécurité basés sur l'IA pour les développeurs](../../watch/technical-266021fd17b5258b3da7.md) — Fonction · Recenser sept outils IA de cybersécurité.
+Avantages · PentestGPT, BurpGPT, Garak, Lakera Guard : offensif, défensif, LLM.
+Gain · Non établi par la source
 - [Outils et compétences pour la production vidéo automatisée et agente](../../watch/technical-88c715df4dbe74ef0c5a.md) — Fonction · Créer des vidéos MP4 à partir de textes avec des agents AI.
 Avantages · Génère des contenus vidéo sans intervention manuelle.
 Gain · Éviter la phase de montage pour lancer rapidement des vidéos.
@@ -532,9 +612,9 @@ Gain · Éviter la perte de données contextuelles lors des interactions.
 Avantages · Intégration de sources comme Raindrop et X/Twitter.
 Gain · Créer du contenu visuel sans outil externe.
 - [Repository d'ingénierie de l'IA open source](../../watch/technical-ef5aab160b2c3c97dd30.md) — Apprendre l'ingénierie de l'IA via des leçons et exercices pratiques.
-- [Ruflo](../../watch/technical-1b635fdf72be259a562c.md) — Fonction · Coordonner 100+ agents via plusieurs topologies.
-Avantages · Gérer des agents spécialisés en développement.
-Gain · Lancer des tâches sans configuration complexe.
+- [Ruflo](../../watch/technical-1b635fdf72be259a562c.md) — Fonction · Coordonner un essaim d’agents autour de Claude Code.
+Avantages · Plus de 100 agents spécialisés, mémoire persistante avec RAG.
+Gain · Ajouter l’orchestration sans changer l’usage de Claude Code.
 - [Spec Kit](../../watch/technical-03c3b9b214032004d035.md) — Fonction · Structurer les spécifications de codage dans un terminal.
 Avantages · Intégration avec NotePlan et X/Twitter.
 Gain · Automatiser la gestion des tâches de développement.
@@ -550,32 +630,36 @@ Gain · Éviter la création manuelle d'animations SVG.
 - [Vibe Coding et Spec Kit](../../watch/technical-9379cc03e3266df7017b.md) — Fonction · Structurer la collaboration pour améliorer la précision du code.
 Avantages · Précision accrue grâce à la structuration des tâches.
 Gain · Réduire les erreurs en organisant les interactions entre les agents.
-- [Agent Rules Books](../../watch/agent-rules-books.md) — Fonction · Règles et compétences pour agents de codage basées sur des livres.
-Avantages · Règles structurées pour architecture, refactorisation et qualité du code.
-Gain · Appliquer directement des bonnes pratiques sans configuration complexe.
-- [Agent Skills Library](../../watch/agent-skills-library.md) — Fonction · Catalogue de compétences réutilisables pour agents.
-Avantages · Organise et classe des compétences IA.
-Gain · Réutiliser des prompts pour accélérer le développement.
-- [AIRI AI Companion](../../watch/airi-ai-companion.md)
+- [Agent Rules Books](../../watch/agent-rules-books.md) — Fonction · Fournir des règles d’agents tirées de livres de génie logiciel.
+Avantages · Versions mini, nano et complète selon le budget de contexte.
+Gain · Installer les règles dans Codex, Claude Code ou Cursor.
+- [Agent Skills Library](../../watch/agent-skills-library.md) — Fonction · Rechercher et installer des skills pour ChatGPT et Claude.
+Avantages · Skills officielles classées par éditeur : Microsoft, Anthropic, AWS.
+Gain · Équiper un assistant d’une skill en un clic.
+- [AIRI AI Companion](../../watch/airi-ai-companion.md) — Fonction · Créer un personnage virtuel IA inspiré de Neuro-sama.
+Avantages · Mémoire, RAG et Live2D développés en sous-projets dédiés.
+Gain · Installer le compagnon via winget, Scoop ou Homebrew.
 - [AnyV2V Video Editing Framework](../../watch/anyv2v-video-editing-framework.md) — Fonction · Éditer des vidéos avec une seule image.
 Avantages · Pas de formation ni de finetuning requis.
 Gain · Modifier directement la première image pour lancer l'édition.
-- [Calyx MacOS Agent Terminal](../../watch/calyx-macos-agent-terminal.md)
-- [Claude OSINT Skills](../../watch/claude-osint-skills.md) — Fonction · Reconnaissance structurée pour red-team et bug-bounty.
-Avantages · 100+ capacités avec 80 regex secrets et 80+ dorks.
-Gain · Lancer des tâches sans configuration, rester en conformité.
-- [Devin Desktop Agent App](../../watch/devin-desktop-agent-app.md) — Fonction · Interface de bureau pour agents Devin.
-Avantages · Gestion des tâches et interactions IA.
-Gain · Éviter la configuration manuelle des agents.
+- [Calyx MacOS Agent Terminal](../../watch/calyx-macos-agent-terminal.md) — Fonction · Superviser plusieurs agents de code dans un terminal macOS.
+Avantages · Boîte d’approbation unique, sessions persistantes, revue des diffs en ligne.
+Gain · Approuver les actions de chaque agent depuis un seul endroit.
+- [Claude OSINT Skills](../../watch/claude-osint-skills.md) — Fonction · Fournir des skills Claude de reconnaissance externe autorisée.
+Avantages · Méthodologie, motifs de secrets, dorks et modèles de chemins d’attaque.
+Gain · Structurer une mission de red team ou de bug bounty.
+- [Devin Desktop Agent App](../../watch/devin-desktop-agent-app.md) — Fonction · Gérer des agents locaux ou distants depuis une application.
+Avantages · Sessions, automatisations, revue de sécurité et wiki réunis.
+Gain · Planifier, relire et livrer avec plusieurs agents.
 - [EchoVessel Persona Memory Engine](../../watch/echovessel-persona-memory-engine.md) — Fonction · Créer des personas numériques avec mémoire et interaction.
 Avantages · Communication via Web et Discord avec messages vocaux.
 Gain · Lancer un daemon pour gérer les canaux et les tâches.
 - [Hermes VPS Setup Skill](../../watch/hermes-vps-setup-skill.md) — Fonction · Installer un VPS Hermes pour un agent.
 Avantages · Intégration avec les compétences IA de l’agent.
 Gain · Éviter la configuration manuelle du VPS.
-- [OpenBot AI Coworkers](../../watch/openbot-ai-coworkers.md) — Fonction · Créer et gérer des bots avec des outils et des fichiers.
-Avantages · Gestion des accès et des permissions par bot.
-Gain · Lancer des tâches sans configuration complexe.
+- [OpenBot AI Coworkers](../../watch/openbot-ai-coworkers.md) — Fonction · Héberger un espace de travail pour collègues IA.
+Avantages · Modèles au choix, agents existants, approbation avant envoi.
+Gain · Reprendre la main quand un agent attend une validation.
 - [ChatHub](../../watch/chathub-multi-llm-workspace.md) — Fonction · Comparer réponses de plusieurs LLM en simultané.
 Avantages · Aide à évaluer et scorer les prompts utilisés.
 Gain · Contrôler et valider des fiches KM sans déplacement.
@@ -588,47 +672,51 @@ Gain · Éviter l'envoi de données vers le cloud.
 - [Right Click Prompt Browser Prompt Library](../../watch/right-click-prompt-browser-prompt-library.md) — Fonction · Accéder à des prompts depuis le menu contextuel.
 Avantages · Bibliothèque structurée par catégories.
 Gain · Éviter de chercher des prompts en ligne.
-- [Kata Tracker Local-First Issue Tracker](../../watch/kata-tracker-local-first-issue-tracker.md) — Fonction · Suivi local des tâches et problèmes pour agents de code.
-Avantages · Gestion des projets sans dépendance réseau.
-Gain · Éviter la perte de données en cas de déconnexion.
-- [Graft](../../watch/graft-codebase-context-for-coding-agents.md) — Fonction · Carte du code et apprentissages pour agents.
-Avantages · Réduit les appels d'API et les tokens utilisés.
-Gain · Éviter de redécouvrir le code pour chaque tâche.
+- [Kata Tracker Local-First Issue Tracker](../../watch/kata-tracker-local-first-issue-tracker.md) — Fonction · Suivre des tickets en local pour humains et agents.
+Avantages · Gestionnaire de tickets léger et local d’abord.
+Gain · Non établi par la source
+- [Graft](../../watch/graft-codebase-context-for-coding-agents.md) — Fonction · Donner aux agents de code une mémoire partagée d’équipe.
+Avantages · Index des fonctions et appelants, plus décisions passées de l’équipe.
+Gain · Reprendre un travail dans Claude Code, Cursor ou Codex sans réexpliquer.
 - [Memory Engineering](../../watch/memory-engineering-agent-past.md) — Fonction · Conserver le contexte des interactions passées.
 Avantages · Permet de maintenir une cohérence dans les dialogues.
 Gain · Éviter de répéter des informations déjà fournies.
 - [Prompt Cache](../../watch/prompt-cache-semantic-llm-cache.md)
 - [Awesome AI Companion](../../watch/awesome-ai-companion.md)
-- [Herdr Multiplexer](../../watch/herdr-agent-multiplexer.md)
-- [MacOS26 Agent Desktop Harness](../../watch/macos26-agent-desktop-harness.md) — Fonction · Exécute des tâches via des API LLM et Apple Intelligence.
-Avantages · Gère des projets, code, calendrier et apps macOS.
-Gain · Lancer des tâches sans compilation, avec API prédéfinies.
+- [Herdr Multiplexer](../../watch/herdr-agent-multiplexer.md) — Fonction · Faire tourner les agents de code dans des terminaux persistants.
+Avantages · Serveur en arrière-plan, plusieurs machines SSH dans une fenêtre.
+Gain · Repérer l’agent bloqué grâce à l’état de chaque panneau.
+- [MacOS26 Agent Desktop Harness](../../watch/macos26-agent-desktop-harness.md) — Fonction · Piloter n’importe quelle app Mac par un agent IA.
+Avantages · Accessibilité, Xcode, AppleScript, JXA ; 23 fournisseurs de LLM.
+Gain · Automatiser une app macOS sans script écrit à la main.
 - [Open Maestri macOS Agent Orchestration](../../watch/open-maestri-macos-agent-orchestration.md)
-- [OpenCode Download](../../watch/opencode-telechargement.md) — Fonction · Surveillance des mises à jour de modèles LLM via API.
-Avantages · Intégration avec interfaces de gestion de modèles.
-Gain · Automatiser le suivi des mises à jour de modèles.
-- [Tailscale Secure Connectivity For AI IoT Multi Cloud](../../watch/tailscale-secure-connectivity-for-ai-iot-multi-cloud.md) — Fonction · Connectivité sécurisée entre appareils AI, IoT et cloud.
-Avantages · Réseau privé zero trust sans infrastructure complexe.
-Gain · Éviter configuration manuelle, sécuriser communications automatiquement.
-- [Auto Company Autonomous AI Company](../../watch/auto-company-autonomous-ai-company.md) — Fonction · Gère des tâches autonomes via des agents AI.
-Avantages · Exécute recherche, codage, déploiement et marketing.
-Gain · Lancer des projets sans intervention manuelle.
-- [Agency Agents](../../watch/agency-agents-ai-agency.md) — Fonction · Installer des agents AI dans des outils comme Claude Code ou Gemini.
-Avantages · Agents prêts à l'emploi avec code et processus validés.
-Gain · Lancer des tâches sans configuration, directement via l'interface.
-- [Alook](../../watch/alook-ai-workforce-collaboration.md)
-- [Pentagi](../../watch/pentagi-autonomous-pentest-agents.md) — Fonction · Test pénétration automatisé via agents AI.
-Avantages · Isolation Docker, 20+ outils professionnels.
-Gain · Lancer des tâches sans configuration complexe.
+- [OpenCode Download](../../watch/opencode-telechargement.md) — Fonction · Utiliser un même agent de code sur bureau, terminal et mobile.
+Avantages · Sessions, onglets, diffs, navigateur intégré, extensions et SDK.
+Gain · Reprendre une session commencée sur un autre appareil.
+- [Tailscale Secure Connectivity For AI IoT Multi Cloud](../../watch/tailscale-secure-connectivity-for-ai-iot-multi-cloud.md) — Fonction · Relier appareils, serveurs et clouds en réseau privé.
+Avantages · Accès Zero Trust par identité, remplaçant VPN et bastions.
+Gain · Accéder en SSH ou K8s sans exposer de port public.
+- [Auto Company Autonomous AI Company](../../watch/auto-company-autonomous-ai-company.md) — Fonction · Faire travailler une équipe d’agents IA en continu.
+Avantages · Quatorze rôles d’agents, sous objectifs, permissions et budget humains.
+Gain · Suivre le travail des agents dans un tableau de bord local.
+- [Agency Agents](../../watch/agency-agents-ai-agency.md) — Fonction · Fournir des profils d’agents IA spécialisés par métier.
+Avantages · Personnalité, méthode et livrables définis pour chaque agent.
+Gain · Installer les profils dans Claude Code, Cursor ou Codex.
+- [Alook](../../watch/alook-ai-workforce-collaboration.md) — Fonction · Partager des agents de code locaux dans des salons d’équipe.
+Avantages · Identité persistante par agent : pseudonyme, boîte de réception, salons.
+Gain · Interroger un agent local depuis ordinateur ou téléphone.
+- [Pentagi](../../watch/pentagi-autonomous-pentest-agents.md) — Fonction · Conduire des tests d’intrusion avec des agents IA autonomes.
+Avantages · Supervision des agents, accès Docker, nombreux fournisseurs de LLM.
+Gain · Exécuter plusieurs instances de test en parallèle.
 - [TencentDB Agent Memory](../../watch/tencentdb-agent-memory.md) — Fonction · Gère la mémoire commune entre agents pour éviter la répétition.
 Avantages · Extraction automatique de connaissances et de compétences.
 Gain · Importer des données et lancer des tâches sans reconfiguration.
-- [Aliens Eye AI OSINT Platform](../../watch/aliens-eye-ai-osint-platform.md) — Fonction · Analyse d'empreintes numériques via IA.
-Avantages · Détection de risques de confidentialité.
-Gain · Éviter les fuites d'informations sensibles.
-- [Google AI Studio Free Token Tier](../../watch/google-ai-studio-free-token-tier.md) — Fonction · Surveillance des quotas API IA.
-Avantages · Alertes sur l'utilisation des tokens.
-Gain · Éviter les dépassements de limite.
+- [Aliens Eye AI OSINT Platform](../../watch/aliens-eye-ai-osint-platform.md) — Fonction · Rechercher un pseudonyme sur plus de 840 plateformes.
+Avantages · Apprentissage automatique et 25 signaux pour un niveau de confiance.
+Gain · Estimer si deux profils appartiennent à la même personne.
+- [Google AI Studio Free Token Tier](../../watch/google-ai-studio-free-token-tier.md) — Fonction · Non établi par la source
+Avantages · Quota gratuit annoncé, sans carte bancaire ni abonnement.
+Gain · Non établi par la source
 - [AI Video Plugins And Skills Ayi AInotes](../../watch/ai-video-plugins-skills-ayi-ainotes.md) — Fonction · Générer des vidéos via des compétences IA.
 Avantages · Intégration avec des agents IA existants.
 Gain · Créer des contenus vidéo sans logiciel spécialisé.
@@ -638,27 +726,27 @@ Gain · Créer des contenus vidéo sans outil externe.
 - [Internet Scraping GitHub Repos Lucy Love AI](../../watch/internet-scraping-github-repos-lucy-love-ai.md) — Fonction · Extraire des données GitHub via scraping.
 Avantages · Accès à des repos et métadonnées.
 Gain · Analyser activité et tendances sans API.
-- [AI Engineering From Scratch Repository](../../watch/este-repositorio-te-ensena-ingenieria-de-ia-desde-cero.md) — Fonction · Suivi et analyse des tendances en intelligence artificielle.
-Avantages · Collecte et organisation de connaissances spécialisées.
-Gain · Accéder rapidement aux informations vérifiées et structurées.
+- [AI Engineering From Scratch Repository](../../watch/este-repositorio-te-ensena-ingenieria-de-ia-desde-cero.md) — Fonction · Apprendre l’ingénierie de l’IA depuis zéro.
+Avantages · 435 leçons en Python, TypeScript et Rust, avec exercices.
+Gain · Pratiquer agents, LLM et MCP leçon par leçon.
 - [AI Sales Automation Agent](../../watch/l-ia-vient-de-tuer-le-metier-de-commercial-en-vendant-a-ta-place-24h-2.md) — Fonction · Analyse et propose des ventes en temps réel.
 Avantages · Intègre données clients et comportements.
 Gain · Éviter les mauvaises prospection, optimiser le pipeline.
-- [ByteDance Open Source Computer Control Agent](../../watch/bytedance-acaba-de-abrir-el-codigo-del-agente-que-controla-tu-ordenado.md) — Fonction · Agent IA pour surveillance et veille technologique.
-Avantages · Analyse en temps réel des données d'entraînement.
-Gain · Éviter les erreurs de configuration manuelle.
-- [Claude Code ya es potente solo.](../../watch/claude-code-ya-es-potente-solo.md) — Fonction · Analyse et exécute du code en temps réel.
-Avantages · Intégre des connaissances en développement avancé.
-Gain · Éviter les erreurs de syntaxe et de logique.
+- [ByteDance Open Source Computer Control Agent](../../watch/bytedance-acaba-de-abrir-el-codigo-del-agente-que-controla-tu-ordenado.md) — Fonction · Contrôler un ordinateur par l’IA à partir de captures d’écran.
+Avantages · Exécution locale, sans API ni accès au DOM.
+Gain · Automatiser une app dépourvue d’API en langage naturel.
+- [Claude Code ya es potente solo.](../../watch/claude-code-ya-es-potente-solo.md) — Fonction · Coordonner un essaim d’agents autour de Claude Code.
+Avantages · Plus de 100 agents spécialisés, mémoire persistante avec RAG.
+Gain · Ajouter l’orchestration sans changer l’usage de Claude Code.
 - [Danyltn | IA & Automatisation (@danyltn) • Instagram reel](../../watch/danyltn-ia-automatisation-danyltn-instagram-reel.md) — Fonction · Automatiser des actions via IA.
 Avantages · Reconnaissance de contenus visuels.
 Gain · Éviter la répétition manuelle.
 - [Essential MCP Servers Collection](../../watch/this-github-repo-contains-50-of-the-most-essential-mcp-servers-that-gi.md) — Fonction · Serveurs MCP pour veille et monitoring.
 Avantages · Intégration agents IA et protocoles MCP.
 Gain · Éviter configuration manuelle des serveurs MCP.
-- [Experimental AI Tool Discovery](../../watch/cok-cilginca-bir-ai-araci-buldum.md) — Fonction · Surveille et analyse des outils AI via des flux de données.
-Avantages · Intégre des modèles de langage pour l'interprétation.
-Gain · Identifier des outils AI sans recherche manuelle.
+- [Experimental AI Tool Discovery](../../watch/cok-cilginca-bir-ai-araci-buldum.md) — Fonction · Générer un projet complet à partir d’une consigne.
+Avantages · Gratuit, open source, exécution sur sa propre machine.
+Gain · Installer les dépendances et corriger les erreurs automatiquement.
 - [Free Claude Code Execution Repository](../../watch/alguien-creo-un-repo-en-github-que-te-permite-ejecutar-claude-code-com.md) — Fonction · Exécuter du code Claude dans un environnement GitHub.
 Avantages · Intégration avec les outils de développement existants.
 Gain · Tester et déboguer du code sans quitter l'IDE.
@@ -671,6 +759,9 @@ Gain · Automatiser la veille sans inscription ni frais.
 - [Google Chrome Web Best Practices Skill](../../watch/un-skill-md-signe-google-chrome-pour-injecter-les-bonnes-pratiques-web.md) — Fonction · Injecter des bonnes pratiques web dans Chrome.
 Avantages · Optimiser le rendu et la compatibilité des sites.
 Gain · Réduire les erreurs de développement sans outil externe.
+- [Guide_Claude_Code_Remotion_IA_Boss](../../watch/guide-claude-code-remotion-ia-boss.md) — Fonction · Créer des vidéos animées avec Claude Code et Remotion.
+Avantages · Agent Skill Remotion : vidéos générées en code React.
+Gain · Décrire une animation sans manipuler timeline ni images clés.
 - [Guide_ScrapeGraph_AI_IA_Boss.pdf](../../watch/guide-scrapegraph-ai-ia-boss-pdf.md) — Fonction · Extraire des données depuis des PDF web.
 Avantages · Compatibilité avec les formats PDF.
 Gain · Éviter l'import manuel des données.
@@ -686,51 +777,57 @@ Gain · Éviter de répéter les informations.
 - [Infinite Memory For Claude, Codex And Cursor](../../watch/ahora-puedes-darle-memoria-infinita-a-claude-codex-y-cursor.md) — Fonction · Conserver le contexte des agents.
 Avantages · Mémoriser les interactions et données.
 Gain · Éviter de répéter les informations.
-- [JARVIS OS](../../watch/jarvis-os.md)
+- [JARVIS OS](../../watch/jarvis-os.md) — Fonction · Héberger un assistant IA personnel texte et voix.
+Avantages · Serveur FastAPI, voix temps réel via LiveKit, mémoire des conversations.
+Gain · Connecter Gmail, Google Calendar et Spotify à un LLM au choix.
 - [Last 30 Days Research Agent Skill](../../watch/mvanhorn-last30days-skill.md) — Fonction · Recherche des documents dans les 30 derniers jours.
 Avantages · Accès à des données récentes et actualisées.
 Gain · Éviter de consulter des sources obsolètes.
-- [Late Night AI Tool Discovery](../../watch/sabtu-malem-jam-2-pagi-gue-masih-melek.md) — Fonction · Surveille les publications de modèles LLM sur Twitter.
-Avantages · Filtrer les mises à jour en temps réel sur les modèles.
-Gain · Éviter de perdre des mises à jour clés sur les LLM.
-- [Odysseus Self-Hosted AI Workspace](../../watch/pewdiepie-archdaemon-odysseus.md) — Fonction · Workspace AI local pour chat, agents, recherche, documents, email, notes, calendrier.
-Avantages · Intégration de modèles locaux/API, outils, mémoire et gestion de tâches.
-Gain · Lancer des workflows sans dépendance externe, configurer rapidement.
-- [Open Source NotebookLM Alternative](../../watch/alternativa-gratuita-y-de-codigo-abierto-a-notebooklm.md) — Fonction · Surveillance des notes et modèles LLM.
-Avantages · Intégration avec des outils de veille.
-Gain · Automatiser la gestion des modèles LLM.
-- [Removes LLM censorship with a single click.](../../watch/removes-llm-censorship-with-a-single-click.md) — Fonction · Désactive la censure des modèles LLM en un clic.
-Avantages · Permet l'accès à des contenus filtrés.
-Gain · Éviter les restrictions de contenu sans configuration.
-- [Uncensored Open Source Image And Video AI Tool](../../watch/sansursuz-k-s-tlamas-z-ac-k-kaynakl-bir-yapay-zeka-goruntu-ve-video-ol.md) — Fonction · Analyse et gère des images et vidéos via IA.
-Avantages · Outils de création et de surveillance intégrés.
-Gain · Éviter la recherche manuelle de ressources.
+- [Late Night AI Tool Discovery](../../watch/sabtu-malem-jam-2-pagi-gue-masih-melek.md) — Fonction · Lister dix dépôts GitHub d’agents autonomes.
+Avantages · Étoiles et usage indiqués pour chaque dépôt.
+Gain · Non établi par la source
+- [Odysseus Self-Hosted AI Workspace](../../watch/pewdiepie-archdaemon-odysseus.md) — Fonction · Héberger un espace IA : discussion, agents, documents, courriel.
+Avantages · Notes, calendrier et modèles locaux dans le même espace.
+Gain · Déployer l’ensemble avec docker compose.
+- [Open Source NotebookLM Alternative](../../watch/alternativa-gratuita-y-de-codigo-abierto-a-notebooklm.md) — Fonction · Discuter avec ses documents et générer des podcasts.
+Avantages · Open source, exécution locale, choix du modèle IA.
+Gain · Remplacer NotebookLM sans abonnement ni envoi de données.
+- [Removes LLM censorship with a single click.](../../watch/removes-llm-censorship-with-a-single-click.md) — Fonction · Retirer les refus d’un LLM au niveau des poids.
+Avantages · Analyse SVD et différence de moyennes, sans réentraînement.
+Gain · Tester plus de 100 modèles Hugging Face via Gradio.
+- [Uncensored Open Source Image And Video AI Tool](../../watch/sansursuz-k-s-tlamas-z-ac-k-kaynakl-bir-yapay-zeka-goruntu-ve-video-ol.md) — Fonction · Générer images et vidéos avec plus de 200 modèles.
+Avantages · Plateforme ouverte : synchronisation labiale, contrôle cinématique, sans filtrage.
+Gain · Non établi par la source
 - [Understand Anything Code Knowledge Graph](../../watch/xamto-ai-understand-anything-x-post.md) — Fonction · Analyse et interprète du code pour créer un graphe de connaissances.
 Avantages · Intégre des données de veille et des sources Twitter.
 Gain · Éviter la répétition en structurant automatiquement les informations.
-- [Aider AI Pair Programming](../../watch/aider-ai-pair-programming.md)
+- [Aider AI Pair Programming](../../watch/aider-ai-pair-programming.md) — Fonction · Programmer en binôme avec un LLM dans le terminal.
+Avantages · Carte du code, commits Git automatiques, LLM locaux ou distants.
+Gain · Annuler une modification de l’IA avec les commandes Git habituelles.
 - [Awesome MCP Servers](../../watch/awesome-mcp-servers.md) — Fonction · Dépôt GitHub avec liste de serveurs MCP.
 Avantages · Serveurs configurés pour modding Minecraft.
 Gain · Éviter la configuration de base des serveurs.
-- [Claude Task Master](../../watch/claude-task-master-ai-task-management.md) — Fonction · Gère les tâches via des API d'IA dans un éditeur.
-Avantages · Intègre des modèles comme Claude, OpenAI, Gemini.
-Gain · Lancer des tâches sans config complexe.
-- [CrewAI](../../watch/crewai-agent-orchestration.md) — Fonction · Orchestre des agents AI en équipe et workflows événementiels.
-Avantages · Gestion centralisée des agents, contrôle précis des flux.
-Gain · Déployer des automatisations complexes sans code complexe.
-- [CyberStrike](../../watch/cyberstrike-ai-red-team-agent.md) — Fonction · Automatisation des tests de pénétration via un agent AI.
-Avantages · Intégration de 7600+ compétences de sécurité et 120+ cas de test OWASP.
-Gain · Exécuter des attaques sans configuration API, avec des outils distants.
+- [Claude Task Master](../../watch/claude-task-master-ai-task-management.md) — Fonction · Gérer les tâches d’un développement assisté par IA.
+Avantages · Commandes CLI et outils MCP, compatible Cursor et autres éditeurs.
+Gain · Suivre les dépendances entre tâches pendant le développement.
+- [CrewAI](../../watch/crewai-agent-orchestration.md) — Fonction · Construire des systèmes multi-agents en Python.
+Avantages · Crews pour l’autonomie par rôles, Flows pour le contrôle événementiel.
+Gain · Combiner agents autonomes et appels LLM précis dans un projet.
+- [CyberStrike](../../watch/cyberstrike-ai-red-team-agent.md) — Fonction · Conduire des tests d’intrusion complets avec un agent IA.
+Avantages · Compatible Claude, GPT, Gemini et plus de 150 LLM.
+Gain · Enchaîner reconnaissance, exploitation et rapport depuis le terminal.
 - [LangGraph](../../watch/langgraph-resilient-agents.md) — Fonction · Orchestre des agents étatiques et longs.
 Avantages · Exécution durable, mémoire complète, interruption humaine.
 Gain · Déployer des agents sans reprise manuelle.
-- [n8n Workflow Automation](../../watch/n8n-workflow-automation.md) — Fonction · Créer et exécuter des workflows et agents AI.
-Avantages · Intégrations 1500+ et modèles prêts à l'emploi.
-Gain · Déployer des tâches sans coder, via un canvas visuel.
-- [OpenHands](../../watch/openhands-ai-development.md) — Fonction · Gère des agents de développement sur des backends locaux ou distants.
-Avantages · Intègre des outils comme GitHub, Slack et Notion.
-Gain · Lancer des tâches automatiques sans configuration complexe.
-- [MoneyPrinterTurbo](../../watch/moneyprinterturbo-ai-short-video.md)
+- [n8n Workflow Automation](../../watch/n8n-workflow-automation.md) — Fonction · Automatiser des processus et agents IA visuellement ou en code.
+Avantages · Auto-hébergé ou cloud, plus de 400 intégrations.
+Gain · Changer de fournisseur de modèle sans refaire l’automatisation.
+- [OpenHands](../../watch/openhands-ai-development.md) — Fonction · Héberger un centre de contrôle pour agents de code.
+Avantages · Compatible OpenHands, Claude Code, Codex, Gemini et agents ACP.
+Gain · Automatiser rapports Slack et découpage d’issues GitHub en tâches.
+- [MoneyPrinterTurbo](../../watch/moneyprinterturbo-ai-short-video.md) — Fonction · Générer une vidéo courte à partir d’un thème ou mot-clé.
+Avantages · Script, recherche d’images, sous-titres et musique générés automatiquement.
+Gain · Obtenir une vidéo HD sans monter les éléments soi-même.
 - [PromptSpy](../../watch/promptspy-ai-android-malware.md) — Fonction · Analyse comportementale d'applications Android via IA.
 Avantages · Détection d'appels vers API IA pour evasion.
 Gain · Éviter les malwares adaptatifs via surveillance réseau.
@@ -741,25 +838,29 @@ Gain · Comparer les coûts sans lancer un serveur.
 - [AI Open Source Tools Watch](../../watch/ai-open-source-tools-watch.md) — Fonction · Suivi et analyse des outils open source IA.
 Avantages · Informations actualisées et sources vérifiées.
 Gain · Identifier les outils adaptés à ses besoins.
-- [AutoResearchClaw](../../watch/autoresearchclaw-autonomous-research.md)
-- [Awesome Free LLM APIs](../../watch/awesome-free-llm-apis.md)
+- [AutoResearchClaw](../../watch/autoresearchclaw-autonomous-research.md) — Fonction · Produire un article de recherche à partir d’une idée.
+Avantages · Agents d’expérience spécialisés : physique, biologie, statistiques.
+Gain · Rédiger un article avec ou sans copilotage humain.
+- [Awesome Free LLM APIs](../../watch/awesome-free-llm-apis.md) — Fonction · Lister les API LLM à offre gratuite permanente.
+Avantages · Limites de débit, contexte et URL de base par modèle.
+Gain · Choisir un fournisseur gratuit sans comparer chaque site.
 - [CC-GUI / MossX](../../watch/ccgui-mossx-vibecoding-editor.md)
 - [Free LLM API Resources](../../watch/free-llm-api-resources.md)
 - [Inspiration Competitors Tools Watch](../../watch/inspiration-competitors-tools-watch.md) — Fonction · Centraliser les sites inspirants, concurrents et outils utiles.
 Avantages · Identifier les patterns, risques et opportunités d'intégration.
 Gain · Éviter la copie, analyser sans reproduire les identités visuelles.
-- [NanoClaw](../../watch/nanoclaw-personal-agent.md) — Fonction · Exécute des agents dans des conteneurs sécurisés pour messagerie et tâches.
-Avantages · Isolation OS, conteneurs Linux, gestion des clés via un gateway.
-Gain · Lancer un agent en quelques étapes, sans configuration complexe.
+- [NanoClaw](../../watch/nanoclaw-personal-agent.md) — Fonction · Héberger un assistant IA permanent qui exécute des agents.
+Avantages · Chaque agent isolé dans son conteneur, sur Claude Code ou Codex.
+Gain · Parler à ses agents depuis Slack, WhatsApp ou Telegram.
 - [Open Source SaaS Alternatives](../../watch/open-source-saas-alternatives-nicos-ai.md) — Fonction · Génère du texte et des images localement.
 Avantages · Supporte plusieurs modèles et langages.
 Gain · Éviter l'envoi de données vers le cloud.
 - [OSINT Tools Watch](../../watch/osint-tools-watch.md) — Fonction · Suivi et analyse d'outils OSINT.
 Avantages · Informations sur les outils de veille.
 Gain · Identifier des outils pour la veille OSINT.
-- [PentestGPT](../../watch/pentestgpt-autonomous-pentest.md) — Fonction · Automatise tests de pénétration avec des modèles LLM.
-Avantages · Pipeline multi-étapes avec persistences de sessions.
-Gain · Exécuter des tests sans intervention humaine.
+- [PentestGPT](../../watch/pentestgpt-autonomous-pentest.md) — Fonction · Automatiser des tests d’intrusion avec un agent IA.
+Avantages · Pipeline par étapes : reconnaissance, exploitation ; publié à USENIX Security.
+Gain · Non établi par la source
 - [Red Team Risk Tools Watch](../../watch/red-team-risk-tools-watch.md) — Fonction · Identifier et surveiller les outils offensifs ou abusables.
 Avantages · Distinguer usage légitime et usage abusif documenté.
 Gain · Éviter diffusion publique et exploitation offensive.
@@ -772,9 +873,9 @@ Gain · Éviter de rechercher manuellement des ressources inspirantes.
 - [AI Trending](../../watch/ai-trending.md) — Fonction · Suivre les projets open source IA en tendance.
 Avantages · Filtrer par agents, LLM, RAG et multimodal.
 Gain · Comparer les tendances sans quitter l'outil.
-- [Claude AGENTS.md Config](../../watch/claude-agents-md-config-alexsoyes.md) — Fonction · Configuration des agents Claude via un fichier AGENTS.md.
-Avantages · Centralisation des instructions et paramètres d'intégration.
-Gain · Éviter de répéter les configurations pour chaque agent.
+- [Claude AGENTS.md Config](../../watch/claude-agents-md-config-alexsoyes.md) — Fonction · Fournir un fichier AGENTS.md de consignes pour agents de code.
+Avantages · Vingt règles : réponses courtes, changements minimaux, documentation d’abord.
+Gain · Réduire les jetons consommés par Codex, Cursor ou Claude.
 - [Free Api Key](../../watch/free-api-key-instagram-reel.md) — Fonction · Fournir une clé API pour accéder aux données Instagram Reel.
 Avantages · Permet d’intégrer des données de vidéos Instagram dans des applications.
 Gain · Éviter de créer un compte et de gérer l’authentification manuellement.
@@ -784,9 +885,9 @@ Gain · Comprendre l'histoire et les tendances des LLM.
 - [Lovable Build For The Web 20x Faster](../../watch/lovable-build-for-the-web-20x-faster.md) — Fonction · Génère des applications web via IA.
 Avantages · Intégre déploiement et hébergement.
 Gain · Éviter les étapes de configuration manuelle.
-- [NotePlan MCP Server](../../watch/noteplan-mcp-server.md) — Fonction · Connecte NotePlan à MCP pour notes, tâches et calendrier.
-Avantages · Intégration avec protocole MCP et outils IA.
-Gain · Automatiser transferts et synchronisations entre outils.
+- [NotePlan MCP Server](../../watch/noteplan-mcp-server.md) — Fonction · Connecter NotePlan à Claude, ChatGPT ou Codex via MCP.
+Avantages · Connecteur intégré à NotePlan, mis à jour avec l’app.
+Gain · Gérer notes, tâches et calendrier par conversation.
 - [Notion](../../watch/notion-les-7-docs-avant-de-coder-avec-ia.md) — Fonction · Structurer les 7 documents clés avant le développement IA.
 Avantages · Centraliser les besoins, données et contraintes du projet.
 Gain · Éviter les retours en arrière, accélérer la phase de préparation.
@@ -802,6 +903,6 @@ Gain · Éviter de vérifier manuellement les mises à jour.
 - [Reverse Skill](../../watch/reverse-skill-hacker-skills.md) — Fonction · Développer des compétences de hacking et reverse engineering pour agents.
 Avantages · Accès à des compétences prêtes à l'emploi en cybersécurité.
 Gain · Éviter la création de compétences depuis zéro pour des agents.
-- [Taste Skill](../../watch/taste-skill.md) — Fonction · Étendre les compétences d’un agent IA.
-Avantages · Compétences prédéfinies pour des tâches spécifiques.
-Gain · Lancer des tâches sans configuration complexe.
+- [Taste Skill](../../watch/taste-skill.md) — Fonction · Donner aux agents de code des règles de design d’interface.
+Avantages · Références visuelles, règles anti-mises en page génériques, vérification navigateur.
+Gain · Contrôler l’espacement d’une interface jusqu’au format mobile.

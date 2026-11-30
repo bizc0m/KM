@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Metadonnées MPEG-4, iTunes, 3GPP, droits d'auteur.  
-Avantages · Gestion des tags, extraction d'artwork, test de fichiers.  
-Gain · Modifier, analyser, exporter des métadonnées sans interface.
+Fonction · Lire et écrire les métadonnées de fichiers MPEG-4.
+Avantages · Métadonnées de style iTunes, en ligne de commande.
+Gain · Étiqueter des fichiers vidéo ou audio par script.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Modifier, analyser, exporter des métadonnées sans interface.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified source.noteplan source.github source.x lifecycle.active
-- Sujets : À qualifier
+- Identifiants : domain.media.audio domain.media.video source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Audio ; Audio, vidéo et création > Vidéo
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

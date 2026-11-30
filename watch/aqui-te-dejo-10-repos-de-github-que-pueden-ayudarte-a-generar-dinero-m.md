@@ -39,6 +39,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Suivre des dépôts GitHub pour projets d'automatisation de revenus.  
-Avantages · Alertes sur nouveaux projets et tendances en revenus automatisés.  
-Gain · Identifier rapidement des outils pour générer des revenus sans code.
+Fonction · Lister dix dépôts GitHub d’IA orientés revenus automatisés.
+Avantages · Non établi par la source
+Gain · Non établi par la source

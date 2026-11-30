@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Rédige et analyse du code avec des outils adaptés aux développeurs.
+Fonction · Éditer du texte brut sur macOS.
+Avantages · Coloration syntaxique de plus de 60 langages, lancement rapide.
+Gain · Ouvrir un fichier texte immédiatement, sans éditeur lourd.
 
 ## Métadonnées
 

@@ -44,6 +44,6 @@ Veille ressource IA / quotas API.
 
 ## Intérêts
 
-Fonction · Surveillance des quotas API IA.  
-Avantages · Alertes sur l'utilisation des tokens.  
-Gain · Éviter les dépassements de limite.
+Fonction · Non établi par la source
+Avantages · Quota gratuit annoncé, sans carte bancaire ni abonnement.
+Gain · Non établi par la source

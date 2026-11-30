@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des indices pour des documents avec des LLM.
+Avantages · Intègre des outils de parsing et d'indexation.
+Gain · Éviter de coder des workflows de traitement de documents.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle
+- Identifiants : domain.ai.llm source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Modèles de langage
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

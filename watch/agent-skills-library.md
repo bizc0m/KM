@@ -45,6 +45,6 @@ catalogue public de skills agents reutilisables.
 
 ## Intérêts
 
-Fonction · Catalogue de compétences réutilisables pour agents.  
-Avantages · Organise et classe des compétences IA.  
-Gain · Réutiliser des prompts pour accélérer le développement.
+Fonction · Rechercher et installer des skills pour ChatGPT et Claude.
+Avantages · Skills officielles classées par éditeur : Microsoft, Anthropic, AWS.
+Gain · Équiper un assistant d’une skill en un clic.

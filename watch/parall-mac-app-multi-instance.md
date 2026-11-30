@@ -32,6 +32,6 @@ Veille Raindrop KM Monitor / utilitaire macOS.
 
 ## Intérêts
 
-Fonction · Surveille l'activité de l'application Parall sur macOS.  
-Avantages · Multi-instance supporté pour plusieurs utilisateurs.  
-Gain · Éviter les conflits d'accès entre instances.
+Fonction · Lancer plusieurs instances d’une même app sur Mac.
+Avantages · Icônes Dock et comptes séparés selon les apps compatibles.
+Gain · Garder sessions travail, personnelle et client ouvertes côte à côte.

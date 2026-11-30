@@ -50,3 +50,9 @@
 ### v0.1 - 2026-09-09
 
 - Objectif: creer la fiche individuelle depuis l'archive NotePlan 2026.
+
+## Intérêts
+
+Fonction · Superviser plusieurs agents de code dans un terminal macOS.
+Avantages · Boîte d’approbation unique, sessions persistantes, revue des diffs en ligne.
+Gain · Approuver les actions de chaque agent depuis un seul endroit.

@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Conversion de texte japonais en romaji.
+Avantages · Support des systèmes Hepburn, Kunrei-shiki, Nihon-shiki.
+Gain · Générer des URLs avec des slugs personnalisés.
 
 ## Identité
 

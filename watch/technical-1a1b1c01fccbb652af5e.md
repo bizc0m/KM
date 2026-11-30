@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Restaure des photos anciennes avec un moteur d'IA.
+Fonction · Restaurer et coloriser de vieilles photos par IA.
+Avantages · Modèle SaaS Next.js auto-hébergeable, alternative ouverte à Remini.
+Gain · Lancer un service de restauration photo sans partir de zéro.
 
 ## Identité
 

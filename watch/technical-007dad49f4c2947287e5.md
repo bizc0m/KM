@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Automatise des requêtes Google pour OSINT.  
-Avantages · Filtre et classe des résultats de recherche.  
-Gain · Éviter de saisir manuellement des requêtes.
+Fonction · Générer des Google dorks pour un domaine cible.
+Avantages · Plus de 1000 requêtes : sous-domaines, panneaux exposés, fuites d’API.
+Gain · Copier toutes les requêtes d’une reconnaissance en un clic.
 
 ## Métadonnées
 

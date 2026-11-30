@@ -31,6 +31,6 @@ Veille Raindrop KM Monitor / plateforme OSINT.
 
 ## Intérêts
 
-Fonction · Recherche de fuites et intelligence menaces.  
-Avantages · Analyse automatisée de sources ouvertes.  
-Gain · Identifier rapidement les risques cybernétiques.
+Fonction · Rechercher un identifiant dans des données de fuites.
+Avantages · 22 outils de recherche, surveillance quotidienne de son adresse.
+Gain · Être alerté le jour où son adresse apparaît dans une fuite.

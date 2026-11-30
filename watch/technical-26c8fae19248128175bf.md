@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Crée des plans de sol avec des mesures exactes.
+Fonction · Dessiner des plans d’intérieur dans une app open source.
+Avantages · Ajout et modification de murs et de meubles.
+Gain · Vérifier qu’un meuble rentre avant de déménager.
 
 ## Métadonnées
 

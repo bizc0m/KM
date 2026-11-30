@@ -2,15 +2,9 @@
 
 ## Type
 
-veille agents IA / automatisation.
+Veille Raindrop KM Monitor.
 
 ## Tags
-
-#agents, #automation
-
-## Appel canonique
-
-`watch:guide-claude-code-remotion-ia-boss`
 
 ## Métadonnées
 
@@ -21,40 +15,29 @@ veille agents IA / automatisation.
 - Accès : À vérifier
 - Preuve : À vérifier
 
+
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents capability.automation
-- Sujets : Intelligence artificielle > Agents IA
-- Fonctions : Automatiser des actions
+- Identifiants : domain.ai risk.sensitive
+- Sujets : Intelligence artificielle
+- Risques : Risque signalé
 
 ## Sources
-- Source: [https://docs.google.com/document/u/0/d/1oAATWl9iCTVELCmEUv1PvMYbxig86ezjncWkEPl1YoY/mobilebasic](https://docs.google.com/document/u/0/d/1oAATWl9iCTVELCmEUv1PvMYbxig86ezjncWkEPl1YoY/mobilebasic)
 
-## Resume court
-
-Sert a suivre un outil d'automatisation ou d'agents IA.
-
-
-
-## Usage KM
-
-- Evaluer l'apport pour automatiser, orchestrer ou superviser des workflows agents.
+- https://docs.google.com/document/u/0/d/1oAATWl9iCTVELCmEUv1PvMYbxig86ezjncWkEPl1YoY/mobilebasic](https://docs.google.com/document/u/0/d/1oAATWl9iCTVELCmEUv1PvMYbxig86ezjncWkEPl1YoY/mobilebasic
 
 ## A_VERIFIER
 
 - ressource longue referencee sans copie du contenu complet
 
-## Relations
-
-- `watch:index`
-- `watch:ai-open-source-tools-watch`
-
-## Changelog
-
 ### v0.1 - 2026-06-26
 
-- Objectif: integrer le backlog Raindrop KM Monitor sans copier de contenu brut.
-- Fichiers touches: `watch/guide-claude-code-remotion-ia-boss.md`, `watch/index.md`, `index.md`, `km/history.md`.
-- Risques: Risque sensible: exposition de donnees, secrets, comptes, traces personnelles, claims non verifies ou automatisations non cadrees.
-- Rollback possible: supprimer cette fiche et retirer les lignes d'index.
+- Objectif : integrer le backlog Raindrop KM Monitor sans copier de contenu brut.
+- Risques : Risque sensible : exposition de donnees, secrets, comptes, traces personnelles, claims non verifies ou automatisations non cadrees.
+
+## Intérêts
+
+Fonction · Créer des vidéos animées avec Claude Code et Remotion.
+Avantages · Agent Skill Remotion : vidéos générées en code React.
+Gain · Décrire une animation sans manipuler timeline ni images clés.

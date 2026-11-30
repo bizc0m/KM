@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Configure Django via des variables d'environnement.
+Avantages · Conversion automatique des variables en types Python.
+Gain · Éviter de gérer des fichiers de configuration multiples.
 
 ## Identité
 

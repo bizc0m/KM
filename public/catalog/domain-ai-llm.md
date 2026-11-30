@@ -1,26 +1,61 @@
 # Modèles de langage
 
-- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md)
-- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md)
-- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md)
-- [qmd](../../watch/technical-79f49fc219e62c153dd6.md)
-- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md)
-- [system-one-adapter-python](../../watch/technical-9030808704b6bf9050c8.md)
-- [cache-dit](../../watch/technical-159ec935b39905997411.md)
-- [CosyVoice](../../watch/technical-4dbf8b61c8b24b3bf369.md)
-- [DeepResearch Bench](../../watch/technical-a99452c8e16aa64919f7.md)
-- [deepseek-harness](../../watch/technical-890a56b0d2aff0c91c90.md)
-- [desloppify](../../watch/technical-273aed2396317e012b08.md)
-- [facebookresearch/DiT](../../watch/technical-99f7e720fd6c858f2647.md)
-- [llamafile](../../watch/technical-48b940fe487c37d639ca.md)
+- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Extraire des données structurées ou contrôler un navigateur.
+Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md) — Fonction · Automatiser des actions sur le navigateur.
+Avantages · Intégration avec NotePlan et GitHub.
+Gain · Exécuter des tâches sans interface graphique.
+- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md) — Fonction · Donner une mémoire persistante aux agents de code via Obsidian.
+Avantages · Coffre Obsidian prêt, crochets Claude Code, Codex CLI, Gemini CLI.
+Gain · Reprendre une session sans réexpliquer objectifs et décisions.
+- [qmd](../../watch/technical-79f49fc219e62c153dd6.md) — Fonction · Recherche locale dans des documents markdown et notes.
+Avantages · Combinaison de BM25, vector search et reranking LLM.
+Gain · Exporter des résultats pour des agents sans interface.
+- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md) — Fonction · Crawler et scraper web en Rust avec rendu JavaScript.
+Avantages · Streaming en temps réel et gestion de proxies intégrée.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [system-one-adapter-python](../../watch/technical-9030808704b6bf9050c8.md) — Fonction · Remplace l'API TypeSafe avec des LLM.
+Avantages · Mesure coûts, vitesse, intelligence des LLM.
+Gain · Comparer les modèles sans changer de framework.
+- [cache-dit](../../watch/technical-159ec935b39905997411.md) — Fonction · Accélérer l’inférence des modèles de diffusion DiT.
+Avantages · Cache, parallélisme, quantification et déchargement CPU, natif PyTorch.
+Gain · Servir plus de 60 familles DiT sur GPU NVIDIA ou AMD.
+- [CosyVoice](../../watch/technical-4dbf8b61c8b24b3bf369.md) — Fonction · Synthèse vocale textuelle multilingue.
+Avantages · Support 9 langues et 18 dialectes chinois.
+Gain · Générer du speech sans frontend module.
+- [DeepResearch Bench](../../watch/technical-a99452c8e16aa64919f7.md) — Fonction · Évalue les agents de recherche profonde via RACE et FACT.
+Avantages · Comparaison des performances avec des modèles GPT-5.5 et Gemini.
+Gain · Soumettre des résultats pour obtenir un classement officiel.
+- [deepseek-harness](../../watch/technical-890a56b0d2aff0c91c90.md) — Fonction · Exécute des agents via des plugins modulables.
+Avantages · Architecture basée sur Cordis pour composabilité.
+Gain · Lancer des tâches sans configuration complexe.
+- [desloppify](../../watch/technical-273aed2396317e012b08.md) — Fonction · Améliorer la qualité d’un code avec un agent IA.
+Avantages · Détection de code mort, duplication, complexité, plus revue LLM.
+Gain · Réduire la dette technique sur plusieurs sessions suivies.
+- [facebookresearch/DiT](../../watch/technical-99f7e720fd6c858f2647.md) — Fonction · Génère des images via des modèles de diffusion basés sur des transformateurs.
+Avantages · Performances élevées sur des benchmarks ImageNet avec FID réduit.
+Gain · Éviter la configuration complexe pour des modèles pré-entraînés.
+- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md) — Fonction · Recherche automatisée avec LLM pour rapports cités.
+Avantages · Filtrage contextuel Jev plus pertinent.
+Gain · Générer images inline avec Gemini pour visuels.
+- [llama_index](../../watch/technical-6af4ace5040a22ac0365.md) — Fonction · Créer des applications basées sur des documents avec des LLM.
+Avantages · Intégration de divers fournisseurs de modèles et de stockages.
+Gain · Exécuter des requêtes avec des contextes extraits directement.
+- [llamafile](../../watch/technical-48b940fe487c37d639ca.md) — Fonction · Exécuter des modèles LLM localement via un fichier unique.
+Avantages · Intégration de llama.cpp et Cosmopolitan Libc.
+Gain · Lancer un modèle sans installation, sur divers systèmes.
+- [LlamaIndex Framework](../../watch/technical-e7f1aab302e1f0371ea5.md) — Fonction · Génère des indices pour des documents avec des LLM.
+Avantages · Intègre des outils de parsing et d'indexation.
+Gain · Éviter de coder des workflows de traitement de documents.
 - [RAGFlow](../../watch/technical-5ff4bf30ae94874f6dd3.md)
 - [retrieval-go](../../watch/technical-dca806554efeda77bfb9.md)
 - [12-factor-agents](../../watch/technical-e9eb05e2bf38f125a62f.md) — Fonction · Définir des principes pour construire des applications LLM fiables et scalables.
 Avantages · Structurer la logique et les interactions avec les outils.
 Gain · Réduire la complexité et améliorer la maintenance du code.
-- [Browser-Use](../../watch/browser-use-web-automation.md) — Fonction · Automatise la navigation web avec des agents AI.
-Avantages · Supporte des navigateurs furtifs et des proxies résidentiels.
-Gain · Exécuter des tâches sans installer Chrome.
+- [Browser-Use](../../watch/browser-use-web-automation.md) — Fonction · Faire exécuter des actions web par un agent IA.
+Avantages · Le modèle écrit du Python piloté via Chrome DevTools Protocol.
+Gain · Automatiser une réservation en ligne de bout en bout.
 - [CodeWhale](../../watch/technical-4ae9875513059238a6b2.md) — Fonction · Exécute des tâches, modifie des fichiers, exécute des commandes.
 Avantages · Supporte plus de 40 fournisseurs et modèles locaux.
 Gain · Lancer des tâches sans interface, avec ou sans sandbox.
@@ -34,15 +69,18 @@ Gain · Éviter d'envoyer des données redondantes sans altérer les réponses.
 - [llama.cpp](../../watch/technical-8f4d2163b5e697a72c77.md) — Fonction · Inférer des LLM et VLM en C/C++ sans dépendances.
 Avantages · Optimisé pour Apple Silicon, x86, RISC-V et GPU via CUDA/HIP.
 Gain · Exécuter des modèles quantifiés en 1.5-bit à 8-bit sans serveur.
+- [Mailcrew](../../watch/technical-0812a3e04271e2d82124.md) — Fonction · Confier des actions à un agent LLM par courriel.
+Avantages · Interactions avec les API Stripe et Coinbase.
+Gain · Déclencher une action d’agent en envoyant un simple courriel.
 - [Mistral Vibe](../../watch/technical-4fed931d247d6cb2a3df.md) — Fonction · Interagit avec le code via des commandes CLI.
 Avantages · Gère des tâches comme grep, edition de fichiers.
 Gain · Exécuter des commandes sans quitter le terminal.
 - [notebooklm-py](../../watch/technical-78d472c25b2758a70776.md) — Fonction · Accès programmatique à Gemini Notebook via Python, CLI et agents AI.
 Avantages · Fonctionnalités non exposées via l'interface web.
 Gain · Générer des artefacts en masse, exporter en formats multiples.
-- [Open-LLM-VTuber](../../watch/technical-00898489ed72fd55e12d.md) — Fonction · Créer un avatar interactif avec IA et Live2D.
-Avantages · Support multiplateforme et mode offline.
-Gain · Lancer des conversations en temps réel sans connexion.
+- [Open-LLM-VTuber](../../watch/technical-00898489ed72fd55e12d.md) — Fonction · Converser à la voix avec un LLM via un avatar.
+Avantages · Interruption vocale, avatar Live2D, exécution locale multiplateforme.
+Gain · Parler à un modèle local sans clavier.
 - [Pi](../../watch/technical-97416d4ba88591c565b7.md) — Fonction · Agent de codage extensible avec extensions, compétences et modèles de prompt.
 Avantages · Intégration de fournisseurs LLM via une API unifiée.
 Gain · Exécuter des tâches de codage sans configuration complexe.
@@ -77,9 +115,9 @@ Gain · Éviter de compiler manuellement des informations.
 - [Qwen Code](../../watch/technical-897197daef92f370c451.md) — Fonction · Exécuter des tâches de codage via terminal, éditeur, chat ou application.
 Avantages · Intégration avec VS Code, Zed, JetBrains, Telegram, WeChat.
 Gain · Lancer des tâches sans configuration, utiliser des modèles Qwen locaux ou distants.
-- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Écrire, corriger et exécuter du code via un terminal.
-Avantages · Support multi-fournisseurs et mode serveur HTTP.
-Gain · Automatiser des tâches via des pipelines ou des scripts.
+- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Programmer en binôme avec un agent dans le terminal.
+Avantages · Écrit en Rust ; mode sans interface pour scripts.
+Gain · Enchaîner plusieurs appels de l’agent dans un script shell.
 - [gemini-cli](../../watch/technical-24684c1ecca249c03e58.md) — Fonction · Exécuter des tâches via un terminal avec des modèles Gemini.
 Avantages · Authentification via clé API ou projet Cloud.
 Gain · Lancer des scripts sans interface graphique.
@@ -105,6 +143,9 @@ Gain · Lancer la création d'images sans configuration complexe.
 - [LLM2Jev](../../watch/technical-84aeec11b9701e1a5103.md) — Fonction · Convertir un LLM en modèle de décision Jev.
 Avantages · Prise de décision sans entraînement.
 Gain · Réutiliser des préfixes pour accélérer les requêtes.
+- [Outils de cybersécurité basés sur l'IA pour les développeurs](../../watch/technical-266021fd17b5258b3da7.md) — Fonction · Recenser sept outils IA de cybersécurité.
+Avantages · PentestGPT, BurpGPT, Garak, Lakera Guard : offensif, défensif, LLM.
+Gain · Non établi par la source
 - [Project NOMAD](../../watch/technical-3d7c7b2843ae85360da7.md) — Fonction · Serveur de connaissance hors ligne avec outils AI et bibliothèques.
 Avantages · Contenu médical, encyclopédique et éducatif préinstallé.
 Gain · Accéder aux ressources sans connexion, gérer des modèles LLM localement.
@@ -125,34 +166,43 @@ Gain · Importer des données sans suppression, structurer les informations.
 Avantages · Bibliothèque structurée par catégories.
 Gain · Éviter de chercher des prompts en ligne.
 - [Prompt Cache](../../watch/prompt-cache-semantic-llm-cache.md)
-- [OpenCode Download](../../watch/opencode-telechargement.md) — Fonction · Surveillance des mises à jour de modèles LLM via API.
-Avantages · Intégration avec interfaces de gestion de modèles.
-Gain · Automatiser le suivi des mises à jour de modèles.
-- [Google AI Studio Free Token Tier](../../watch/google-ai-studio-free-token-tier.md) — Fonction · Surveillance des quotas API IA.
-Avantages · Alertes sur l'utilisation des tokens.
-Gain · Éviter les dépassements de limite.
-- [Experimental AI Tool Discovery](../../watch/cok-cilginca-bir-ai-araci-buldum.md) — Fonction · Surveille et analyse des outils AI via des flux de données.
-Avantages · Intégre des modèles de langage pour l'interprétation.
-Gain · Identifier des outils AI sans recherche manuelle.
+- [OpenCode Download](../../watch/opencode-telechargement.md) — Fonction · Utiliser un même agent de code sur bureau, terminal et mobile.
+Avantages · Sessions, onglets, diffs, navigateur intégré, extensions et SDK.
+Gain · Reprendre une session commencée sur un autre appareil.
+- [Google AI Studio Free Token Tier](../../watch/google-ai-studio-free-token-tier.md) — Fonction · Non établi par la source
+Avantages · Quota gratuit annoncé, sans carte bancaire ni abonnement.
+Gain · Non établi par la source
+- [Experimental AI Tool Discovery](../../watch/cok-cilginca-bir-ai-araci-buldum.md) — Fonction · Générer un projet complet à partir d’une consigne.
+Avantages · Gratuit, open source, exécution sur sa propre machine.
+Gain · Installer les dépendances et corriger les erreurs automatiquement.
 - [Free Google Gemini 2.5 Pro Token Context](../../watch/you-can-run-google-gemini-2-5-pro-with-a-massive-2-milion-free-token-c.md) — Fonction · Suivre les mises à jour des modèles Gemini.
 Avantages · Alertes sur les nouvelles versions et fonctionnalités.
 Gain · Éviter de manquer des mises à jour clés.
-- [JARVIS OS](../../watch/jarvis-os.md)
-- [Late Night AI Tool Discovery](../../watch/sabtu-malem-jam-2-pagi-gue-masih-melek.md) — Fonction · Surveille les publications de modèles LLM sur Twitter.
-Avantages · Filtrer les mises à jour en temps réel sur les modèles.
-Gain · Éviter de perdre des mises à jour clés sur les LLM.
-- [Open Source NotebookLM Alternative](../../watch/alternativa-gratuita-y-de-codigo-abierto-a-notebooklm.md) — Fonction · Surveillance des notes et modèles LLM.
-Avantages · Intégration avec des outils de veille.
-Gain · Automatiser la gestion des modèles LLM.
-- [Removes LLM censorship with a single click.](../../watch/removes-llm-censorship-with-a-single-click.md) — Fonction · Désactive la censure des modèles LLM en un clic.
-Avantages · Permet l'accès à des contenus filtrés.
-Gain · Éviter les restrictions de contenu sans configuration.
-- [MoneyPrinterTurbo](../../watch/moneyprinterturbo-ai-short-video.md)
+- [JARVIS OS](../../watch/jarvis-os.md) — Fonction · Héberger un assistant IA personnel texte et voix.
+Avantages · Serveur FastAPI, voix temps réel via LiveKit, mémoire des conversations.
+Gain · Connecter Gmail, Google Calendar et Spotify à un LLM au choix.
+- [Late Night AI Tool Discovery](../../watch/sabtu-malem-jam-2-pagi-gue-masih-melek.md) — Fonction · Lister dix dépôts GitHub d’agents autonomes.
+Avantages · Étoiles et usage indiqués pour chaque dépôt.
+Gain · Non établi par la source
+- [Open Source NotebookLM Alternative](../../watch/alternativa-gratuita-y-de-codigo-abierto-a-notebooklm.md) — Fonction · Discuter avec ses documents et générer des podcasts.
+Avantages · Open source, exécution locale, choix du modèle IA.
+Gain · Remplacer NotebookLM sans abonnement ni envoi de données.
+- [Removes LLM censorship with a single click.](../../watch/removes-llm-censorship-with-a-single-click.md) — Fonction · Retirer les refus d’un LLM au niveau des poids.
+Avantages · Analyse SVD et différence de moyennes, sans réentraînement.
+Gain · Tester plus de 100 modèles Hugging Face via Gradio.
+- [CyberStrike](../../watch/cyberstrike-ai-red-team-agent.md) — Fonction · Conduire des tests d’intrusion complets avec un agent IA.
+Avantages · Compatible Claude, GPT, Gemini et plus de 150 LLM.
+Gain · Enchaîner reconnaissance, exploitation et rapport depuis le terminal.
+- [MoneyPrinterTurbo](../../watch/moneyprinterturbo-ai-short-video.md) — Fonction · Générer une vidéo courte à partir d’un thème ou mot-clé.
+Avantages · Script, recherche d’images, sous-titres et musique générés automatiquement.
+Gain · Obtenir une vidéo HD sans monter les éléments soi-même.
 - [PromptSpy](../../watch/promptspy-ai-android-malware.md) — Fonction · Analyse comportementale d'applications Android via IA.
 Avantages · Détection d'appels vers API IA pour evasion.
 Gain · Éviter les malwares adaptatifs via surveillance réseau.
 - [AI Open Source Tools Inventory](../../watch/ai-open-source-tools-inventory.md)
-- [Awesome Free LLM APIs](../../watch/awesome-free-llm-apis.md)
+- [Awesome Free LLM APIs](../../watch/awesome-free-llm-apis.md) — Fonction · Lister les API LLM à offre gratuite permanente.
+Avantages · Limites de débit, contexte et URL de base par modèle.
+Gain · Choisir un fournisseur gratuit sans comparer chaque site.
 - [Free LLM API Resources](../../watch/free-llm-api-resources.md)
 - [Open Source SaaS Alternatives](../../watch/open-source-saas-alternatives-nicos-ai.md) — Fonction · Génère du texte et des images localement.
 Avantages · Supporte plusieurs modèles et langages.

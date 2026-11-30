@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Backtest et exécution d'ordres automatisés.  
-Avantages · Interface web et notifications mobiles.  
-Gain · Lancer des stratégies sans configuration complexe.
+Fonction · Tester et exécuter des stratégies de trading personnelles.
+Avantages · Backtest multi-actifs basé sur Backtesting.py, interface web.
+Gain · Passer automatiquement les ordres d’une stratégie testée.
 
 ## Métadonnées
 

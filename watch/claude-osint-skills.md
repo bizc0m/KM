@@ -53,6 +53,6 @@
 
 ## Intérêts
 
-Fonction · Reconnaissance structurée pour red-team et bug-bounty.  
-Avantages · 100+ capacités avec 80 regex secrets et 80+ dorks.  
-Gain · Lancer des tâches sans configuration, rester en conformité.
+Fonction · Fournir des skills Claude de reconnaissance externe autorisée.
+Avantages · Méthodologie, motifs de secrets, dorks et modèles de chemins d’attaque.
+Gain · Structurer une mission de red team ou de bug bounty.

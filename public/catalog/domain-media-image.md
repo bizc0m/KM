@@ -1,37 +1,79 @@
 # Images et graphisme
 
-- [aesthetic-predictor-v2-5](../../watch/technical-bd69dc0d4bb066bb0ea3.md)
-- [AnimateDiff](../../watch/technical-013b39bacbc70af1bc3e.md)
-- [claude-animation-skill](../../watch/technical-bcd0154c6d60ef4c770e.md)
-- [CogKit](../../watch/technical-d19bb531a3fa1cced1d5.md)
-- [CogVideo & CogVideoX](../../watch/technical-7f0fab5ea6c7bf3c66b8.md)
-- [editly](../../watch/technical-4363f9e6c05405225725.md)
-- [facebookresearch/DiT](../../watch/technical-99f7e720fd6c858f2647.md)
-- [FlowEdit](../../watch/technical-9cd479303e19239f0e30.md)
-- [GSAP](../../watch/technical-f017fa6f1c553ef834f0.md)
-- [HuMo](../../watch/technical-d758de2fa9fb5f8a8a0a.md)
-- [Image optimization](../../watch/technical-5df796ab503a8d739fed.md)
-- [invisible-watermark](../../watch/technical-005abdbffd4cbd1b8847.md)
-- [krita-ai-diffusion](../../watch/technical-2ef347c5b5044c98dbe3.md)
+- [aesthetic-predictor-v2-5](../../watch/technical-bd69dc0d4bb066bb0ea3.md) — Fonction · Prédit une note d'esthétique d'une image sur 10.
+Avantages · Évalue des domaines variés comme les illustrations.
+Gain · Lancer l'analyse d'une image en quelques étapes.
+- [AnimateDiff](../../watch/technical-013b39bacbc70af1bc3e.md) — Fonction · Animer des images issues de modèles texte-vers-image.
+Avantages · Module ajouté à Stable Diffusion, sans réentraînement spécifique.
+Gain · Obtenir une animation depuis un modèle personnalisé existant.
+- [claude-animation-skill](../../watch/technical-bcd0154c6d60ef4c770e.md) — Fonction · Génère des animations 2D manuelles en code avec son.
+Avantages · Détails sur les textures, anatomie et rigging.
+Gain · Créer des scènes avec des outils de rendu et de son.
+- [CogKit](../../watch/technical-d19bb531a3fa1cced1d5.md) — Fonction · Outils de finetuning et inférence pour CogView4 et CogVideoX.
+Avantages · Optimisation du training avec caching et mémoire efficace.
+Gain · Déployer modèles via CLI, API ou interface Gradio.
+- [CogVideo & CogVideoX](../../watch/technical-7f0fab5ea6c7bf3c66b8.md) — Fonction · Générer des vidéos à partir de texte ou d'images.
+Avantages · Supporte la génération de vidéos à résolution variable.
+Gain · Créer des vidéos en quelques secondes avec un GPU.
+- [ComfyUI-LTXVideo](../../watch/technical-788ada22f51fe2f2fa47.md) — Fonction · Génère des vidéos à partir d'images ou de textes avec LTX-2.
+Avantages · Intègre des modèles pré-entraînés et des workflows prêts à l'emploi.
+Gain · Lancer des tâches de génération sans configuration complexe.
+- [editly](../../watch/technical-4363f9e6c05405225725.md) — Fonction · Créer des vidéos avec des clips, images, textes et sons.
+Avantages · Édition déclarative avec transitions et effets.
+Gain · Générer des vidéos sans coder, avec des paramètres prédéfinis.
+- [facebookresearch/DiT](../../watch/technical-99f7e720fd6c858f2647.md) — Fonction · Génère des images via des modèles de diffusion basés sur des transformateurs.
+Avantages · Performances élevées sur des benchmarks ImageNet avec FID réduit.
+Gain · Éviter la configuration complexe pour des modèles pré-entraînés.
+- [FlowEdit](../../watch/technical-9cd479303e19239f0e30.md) — Fonction · Édition d'images via des prompts textuels.
+Avantages · Utilise des modèles de flux pré-entraînés.
+Gain · Modifier des images sans inversion de modèle.
+- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md) — Fonction · Recherche automatisée avec LLM pour rapports cités.
+Avantages · Filtrage contextuel Jev plus pertinent.
+Gain · Générer images inline avec Gemini pour visuels.
+- [GSAP](../../watch/technical-f017fa6f1c553ef834f0.md) — Fonction · Animer CSS, SVG, canvas, React, Vue, WebGL, etc.
+Avantages · Contrôle précis, performances élevées, compatibilité croisée.
+Gain · Intégrer des animations sans dépendances, sans code complexe.
+- [HuMo](../../watch/technical-d758de2fa9fb5f8a8a0a.md) — Fonction · Générer des vidéos humaines via textes, images et audio.
+Avantages · Synchronisation audio-vidéo et préservation des sujets.
+Gain · Créer des vidéos sans image de référence en utilisant audio et texte.
+- [Image optimization](../../watch/technical-5df796ab503a8d739fed.md) — Fonction · Optimiser les images pour le web.
+Avantages · Réduire la taille sans perte de qualité.
+Gain · Charger plus rapidement les pages web.
+- [invisible-watermark](../../watch/technical-005abdbffd4cbd1b8847.md) — Fonction · Insérer un filigrane invisible dans une image.
+Avantages · Méthode dwtDCT, sans besoin de l’image originale pour décoder.
+Gain · Marquer des images depuis Python ou la ligne de commande.
+- [krita-ai-diffusion](../../watch/technical-2ef347c5b5044c98dbe3.md) — Fonction · Génère des images via des modèles de diffusion.
+Avantages · Contrôle précis via masques et textes.
+Gain · Éditer en temps réel sans quitter Krita.
+- [LiteParse](../../watch/technical-8ba92212f68080ea31a0.md) — Fonction · Parser des PDF, DOCX, XLSX, PPTX et images.
+Avantages · OCR intégré Tesseract, API standard pour serveurs OCR.
+Gain · Générer des captures d'écran, exporter en JSON/Markdown.
 - [LTX-Video](../../watch/technical-ce7290d953bccb2d84d8.md)
 - [LTX-Video (Legacy)](../../watch/technical-8c429240f3eff91a1b36.md)
 - [lucide](../../watch/technical-4f826eb69fc40d075e63.md)
 - [Lynx](../../watch/technical-552480b4f83f4b977645.md)
 - [mcp-retrieval](../../watch/technical-91de4f59eb790e03de9e.md)
 - [MoCha](../../watch/technical-bfbf509a4b3bf34e42fa.md)
+- [MuseTalk](../../watch/technical-240047400ae5b10cd237.md) — Fonction · Synchroniser les lèvres d’une vidéo sur un audio en temps réel.
+Avantages · Plus de 30 images par seconde sur NVIDIA Tesla V100.
+Gain · Doubler une vidéo dans une autre langue.
 - [node-qrcode](../../watch/technical-e4d3b81674545d24dce2.md)
-- [Pasteboard Viewer](../../watch/technical-1d1f56d738ca1db480ae.md)
+- [Pasteboard Viewer](../../watch/technical-1d1f56d738ca1db480ae.md) — Fonction · Inspecter le contenu des presse-papiers système sur Mac.
+Avantages · Aperçu en direct du texte, RTF, images et types Quick Look.
+Gain · Vérifier les données qu’une app place dans NSPasteboard.
 - [photopea/photopea](../../watch/technical-34a75990427dfeb34af2.md)
 - [Pillow](../../watch/technical-b16a853fd3330c5eaa09.md)
 - [RF-Solver-Edit](../../watch/technical-4c623ce305ac3d1576ec.md)
 - [SteadyDancer](../../watch/technical-8317f5fa97f4954a5d4f.md)
 - [TalkVerse](../../watch/technical-b9a75739439a1096d99d.md)
 - [VACE](../../watch/vace-video-creation-editing.md)
-- [Wan2.1](../../watch/technical-20e40e65da16af4ff766.md)
+- [Wan2.1](../../watch/technical-20e40e65da16af4ff766.md) — Fonction · Générer des vidéos avec des modèles ouverts Wan2.1.
+Avantages · Suite de modèles vidéo de fondation ; rapport technique publié.
+Gain · Non établi par la source
 - [Wan2.2](../../watch/technical-4f061292f12439d8c314.md)
-- [AiToEarn](../../watch/technical-252e5a55f7318a7eec1e.md) — Fonction · Créer, publier et monétiser du contenu sur 14 plateformes.
-Avantages · Automatisation de la publication et des interactions.
-Gain · Publier directement sans configuration complexe.
+- [AiToEarn](../../watch/technical-252e5a55f7318a7eec1e.md) — Fonction · Créer, publier et monétiser du contenu par agent IA.
+Avantages · Publication sur TikTok, YouTube, Instagram, X, LinkedIn et plateformes chinoises.
+Gain · Non établi par la source
 - [Assembler3d](../../watch/technical-674690abd042252d5376.md) — Fonction · Assembler 3D via diffusion de points d'ancrage.
 Avantages · Génère des assemblages à partir de modèles et d'images de référence.
 Gain · Éviter la modélisation manuelle des assemblages 3D.
@@ -46,7 +88,9 @@ Gain · Lancer des générations en quelques lignes de code.
 Avantages · Vitesse d'inférence 12,2× plus rapide grâce à SSA.
 Gain · Créer des modèles 1024³ avec 8 GPU au lieu de 32.
 - [Génération d'actifs 3D structurés](../../watch/technical-37356cc78499d8e4af94.md) — Génère des modèles 3D à partir d'images ou de textes.
-- [huashu-md-html](../../watch/technical-02e627709adedd541e23.md) — Convertir des fichiers vers markdown et générer des html ou docx.
+- [huashu-md-html](../../watch/technical-02e627709adedd541e23.md) — Fonction · Convertir tout fichier en Markdown, puis en HTML ou DOCX.
+Avantages · Basé sur markitdown, Pandoc et trafilatura ; quatre thèmes HTML.
+Gain · Produire un DOCX éditorial depuis du Markdown en une commande.
 - [idn-solver](../../watch/technical-3f991f224eb64ace6e0c.md) — Analyse des données stéréoscopiques avec des modèles préentraînés.
 - [LongCat-Video](../../watch/technical-3794fe05156a712cb6fd.md) — Convertir du texte ou des images en vidéos longues.
 - [markdown-to-image](../../watch/technical-10eda570000d9c7eeda1.md) — Fonction · Convertir Markdown en images pour réseaux sociaux.
@@ -65,7 +109,9 @@ Gain · Générer des artefacts interactifs sans serveur, modifier en temps rée
 - [Penpot](../../watch/technical-c0d4875dd605f77caf57.md) — Fonction · Créer et collaborer sur des designs et prototypes.
 Avantages · Intégration avec des outils de développement via API.
 Gain · Exporter directement du code HTML/CSS/SVG sans intermédiaire.
-- [Pixal3D](../../watch/technical-1158f7d0b091e0866c17.md) — Convertir des images en modèles 3D avec des réseaux de neurones
+- [Pixal3D](../../watch/technical-1158f7d0b091e0866c17.md) — Fonction · Générer un objet 3D à partir d’une seule image.
+Avantages · Projection inverse des pixels en 3D ; publié à SIGGRAPH 2026.
+Gain · Non établi par la source
 - [Pixal3D-ComfyUI](../../watch/technical-62ff8b189d833243b52d.md) — Permet de générer des modèles 3D à partir d'images 2D
 - [StdGEN](../../watch/technical-39708b126c037da50e56.md) — Fonction · Génère des personnages 3D à partir d'une image 2D.
 Avantages · Découpage sémantique et génération multi-vue.
@@ -80,9 +126,9 @@ Gain · Lancer des tâches sans installation, configurer rapidement.
 - [VisoMaster-Fusion](../../watch/technical-f26060981b4112b4411f.md) — Fonction · Traiter des visages localement sans partage de données.
 Avantages · Utilisation gratuite et open source.
 Gain · Éviter le transfert de données sensibles.
-- [AI Headshot Generator](../../watch/technical-0c9607a1c8e9eb918265.md) — Fonction · Génère des portraits professionnels via des prompts textuels.
-Avantages · Gère l'authentification, facturation et stockage des images.
-Gain · Lancer des générations en quelques clics sans configuration complexe.
+- [AI Headshot Generator](../../watch/technical-0c9607a1c8e9eb918265.md) — Fonction · Générer des portraits professionnels par IA.
+Avantages · Modèle SaaS complet en Next.js, open source.
+Gain · Lancer un service de portraits sans partir de zéro.
 - [AI Logo Studio](../../watch/technical-a20888d5cb6a1c399300.md) — Fonction · Générer des logos et identités visuelles à partir de textes ou d'esquisses.
 Avantages · Intégration Stripe, gestion des crédits et historique des créations.
 Gain · Lancer des générations en quelques secondes sans configuration complexe.
@@ -106,19 +152,23 @@ Gain · Lancer des workflows en un clic avec des recettes prêtes à exécuter.
 - [Napkin AI](../../watch/technical-2593ae994f558b741e0a.md) — Fonction · Génère des visuels à partir de texte pour illustrer des idées.
 Avantages · Intégre des outils de synthèse et clonage vocal.
 Gain · Créer des vidéos sans script, en utilisant la voix de l'utilisateur.
-- [Old Photo Restore](../../watch/technical-1a1b1c01fccbb652af5e.md) — Restaure des photos anciennes avec un moteur d'IA.
+- [Old Photo Restore](../../watch/technical-1a1b1c01fccbb652af5e.md) — Fonction · Restaurer et coloriser de vieilles photos par IA.
+Avantages · Modèle SaaS Next.js auto-hébergeable, alternative ouverte à Remini.
+Gain · Lancer un service de restauration photo sans partir de zéro.
 - [Open AI Agents Hub](../../watch/technical-af32c93f6e9c60ab06b7.md) — Fonction · Créer, gérer et interagir avec des agents AI via une interface web.
 Avantages · Proxy backend pour intégration flexible avec des API personnalisées.
 Gain · Déployer des agents sans dépendance à un fournisseur spécifique.
 - [Open AI Design Agent](../../watch/technical-34d5505e0a9890ad64f6.md) — Orchestre 200+ modèles AI pour générer des campagnes graphiques
-- [Pixelrelay](../../watch/technical-140649096e6d8069b2f4.md) — Fonction · Route AI image/video via webhook, BYOK, self-hosted.
-Avantages · Webhooks-first, failover automatique, jobs persistants.
-Gain · Lancer des tâches sans polling, gérer les erreurs transparentement.
+- [Pixelrelay](../../watch/technical-140649096e6d8069b2f4.md) — Fonction · Router la génération d’images et vidéos IA sur 35 modèles.
+Avantages · API unique par webhook, clés personnelles, bascule automatique.
+Gain · Changer de fournisseur sans modifier l’application.
 - [Seedance 2.5 API](../../watch/technical-4f09686ddcb30b511532.md) — Génère des vidéos AI à partir de textes et d'images
 - [stable-diffusion.cpp](../../watch/technical-94c4f976278cef504540.md) — Fonction · Inférence de modèles de diffusion en C/C++.
 Avantages · Support de modèles image, vidéo et édition.
 Gain · Générer des images avec un seul commande.
-- [TikTok-User-Info-Scraper](../../watch/technical-0a0ff4b87cf292fe8c93.md) — Récupère des données utilisateur TikTok sans connexion.
+- [TikTok-User-Info-Scraper](../../watch/technical-0a0ff4b87cf292fe8c93.md) — Fonction · Récupérer les informations publiques d’un compte TikTok.
+Avantages · Sans connexion ni clé d’API ; abonnés, vidéos, mentions j’aime.
+Gain · Non établi par la source
 - [Veo 3.1 Studio Generator](../../watch/technical-75510e336991262df5d4.md) — Fonction · Générer, éditer et gérer des vidéos AI haute fidélité.
 Avantages · Interface responsive et gestion des crédits intégrée.
 Gain · Lancer des tâches de génération sans configuration complexe.
@@ -150,9 +200,9 @@ Gain · Analyser des images en domaine temporel sans prétraitement.
 - [cmapfile](../../watch/technical-a5c98bf9207583bed63d.md) — Fonction · Créer des fichiers CMAP à partir de données volumiques.
 Avantages · Conversion depuis BIN, TIFF, LSM, OIF, OIB.
 Gain · Générer des fichiers HDF5 visualisables avec Chimera.
-- [czi2b64](../../watch/technical-092f153418d9f0fea556.md) — Fonction · Convertir fichiers CZI en B64 pour SimFCS.
-Avantages · Gère les images Fast Airyscan avec groupes détecteurs.
-Gain · Éviter de retraiter les données CZI pour FCS.
+- [czi2b64](../../watch/technical-092f153418d9f0fea556.md) — Fonction · Convertir des fichiers Zeiss CZI en fichiers SimFCS B64.
+Avantages · Non établi par la source
+Gain · Non établi par la source
 - [czifile](../../watch/technical-2c7618ba43d1b3a66f75.md) — Fonction · Lire et extraire données et métadonnées de fichiers CZI.
 Avantages · Support compression Zstd, JPEG XR, Chunked, et gestion des segments ZISRAW.
 Gain · Accéder directement aux données sans conversion intermédiaire.
@@ -201,9 +251,9 @@ Gain · Traiter images multidimensionnelles sans conversion.
 - [Cleanup.pictures](../../watch/technical-6e8858c6b6c8c8c1712a.md) — Fonction · Supprime des éléments indésirables d'une image en ligne.
 Avantages · Utilise un modèle d'intelligence artificielle pour la retouche.
 Gain · Éviter de redessiner ou recadrer manuellement des images.
-- [react-native-svg](../../watch/technical-0d363f6aa6eaa85ad3ca.md) — Fonction · Affiche SVG sur iOS, Android, web.
-Avantages · Conversion facile SVG vers code.
-Gain · Lancer graphismes sans réécriture.
+- [react-native-svg](../../watch/technical-0d363f6aa6eaa85ad3ca.md) — Fonction · Afficher des SVG dans React Native.
+Avantages · iOS, Android, macOS, Windows et web ; éléments SVG courants.
+Gain · Convertir un code SVG existant en composant React Native.
 - [gemini-cli](../../watch/technical-24684c1ecca249c03e58.md) — Fonction · Exécuter des tâches via un terminal avec des modèles Gemini.
 Avantages · Authentification via clé API ou projet Cloud.
 Gain · Lancer des scripts sans interface graphique.
@@ -212,7 +262,12 @@ Gain · Lancer des scripts sans interface graphique.
 Avantages · Intégration de MuAPI pour image et vidéo.
 Gain · Éviter la fragmentation des outils et créer des scènes cohérentes.
 - [ai-b-roll](../../watch/technical-cfc247fd5cb1bebffe4a.md) — Ajouter des b-roll à une vidéo sans intervention manuelle.
-- [notfair-nextjs-blog](../../watch/technical-1fca81e0d4c208d8ff35.md) — Afficher des articles NotFair avec Next.js et un API privé
+- [notfair-nextjs-blog](../../watch/technical-1fca81e0d4c208d8ff35.md) — Fonction · Afficher des articles NotFair sur un blog Next.js.
+Avantages · Récupération côté serveur par clé privée, rien poussé vers le site.
+Gain · Non établi par la source
+- [Liste de startups AI](../../watch/technical-0c47943ed87a19d125dc.md) — Fonction · Recenser des startups IA indépendantes par catégorie.
+Avantages · Marketing, agents, code, audio, vidéo, image ; ajouts par PR.
+Gain · Non établi par la source
 - [open-ai-ugc](../../watch/technical-dbe2e54164b357ddcb32.md) — Fonction · Générer des publicités vidéo UGC avec des acteurs AI.
 Avantages · Support multi-modèles et gestion de crédits intégrée.
 Gain · Lancer des générations sans interface, gérer les paiements.
@@ -232,9 +287,12 @@ Gain · Créer du contenu visuel sans outil externe.
 - [Vector Wizard](../../watch/technical-608ce5a66bf90d5c0383.md) — Fonction · Animer des SVG à partir de textes ou images.
 Avantages · Résultat directement utilisable sans ajustements.
 Gain · Éviter la création manuelle d'animations SVG.
-- [Uncensored Open Source Image And Video AI Tool](../../watch/sansursuz-k-s-tlamas-z-ac-k-kaynakl-bir-yapay-zeka-goruntu-ve-video-ol.md) — Fonction · Analyse et gère des images et vidéos via IA.
-Avantages · Outils de création et de surveillance intégrés.
-Gain · Éviter la recherche manuelle de ressources.
+- [Ideogram 4.0](../../watch/ideogram-4-0-the-open-model-for-visual-intelligence.md) — Fonction · Générer et retoucher des images avec les modèles Ideogram.
+Avantages · Espace créatif, applications dédiées et API de génération.
+Gain · Intégrer génération et retouche d’images dans un produit.
+- [Uncensored Open Source Image And Video AI Tool](../../watch/sansursuz-k-s-tlamas-z-ac-k-kaynakl-bir-yapay-zeka-goruntu-ve-video-ol.md) — Fonction · Générer images et vidéos avec plus de 200 modèles.
+Avantages · Plateforme ouverte : synchronisation labiale, contrôle cinématique, sans filtrage.
+Gain · Non établi par la source
 - [AI Open Source Tools Inventory](../../watch/ai-open-source-tools-inventory.md)
 - [Inspiration Competitors Tools Watch](../../watch/inspiration-competitors-tools-watch.md) — Fonction · Centraliser les sites inspirants, concurrents et outils utiles.
 Avantages · Identifier les patterns, risques et opportunités d'intégration.
@@ -248,6 +306,6 @@ Gain · Éviter diffusion publique et exploitation offensive.
 - [Vibe Shit](../../watch/vibeshit-vibe-coding-directory.md) — Fonction · Identifier des outils IA, agents et projets open source.
 Avantages · Suivre les tendances sans dépendre exclusivement de GitHub.
 Gain · Éviter de rechercher manuellement des ressources inspirantes.
-- [Brandfetch](../../watch/brandfetch.md) — Fonction · Surveillance de marques et assets publics.
-Avantages · Intégration d'API pour accès aux données.
-Gain · Automatiser la veille et l'analyse des marques.
+- [Brandfetch](../../watch/brandfetch.md) — Fonction · Rechercher logos, couleurs et éléments de marque.
+Avantages · Bibliothèque de millions de logos, accessible par API.
+Gain · Intégrer les données de marque dans une app.

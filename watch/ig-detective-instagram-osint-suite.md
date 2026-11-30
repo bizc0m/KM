@@ -35,3 +35,9 @@ Veille outil OSINT / investigation Instagram.
 ### v0.1 - 2026-06-28
 
 - Integration depuis Raindrop KM Monitor.
+
+## Intérêts
+
+Fonction · Analyser un compte Instagram en investigation OSINT.
+Avantages · Cartographie géographique, cercle proche, signature linguistique, analyse temporelle.
+Gain · Non établi par la source

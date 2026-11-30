@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Reconstruire DX-Ball 1.07 en C/C++ à partir de l'exécutable original.
+Avantages · Comparaison exacte des fonctions avec le compilateur VC4.
+Gain · Compiler et jouer directement sans dépendances externes.
 
 ## Identité
 

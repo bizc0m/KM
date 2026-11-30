@@ -1,31 +1,31 @@
 # Index des sujets KM
 
-- [Intelligence artificielle](domain-ai.md) — 339 fiches
-- [Agents IA](domain-ai-agents.md) — 217 fiches
-- [Mémoire des agents](domain-ai-agents-memory.md) — 28 fiches
-- [Orchestration des agents](domain-ai-agents-orchestration.md) — 16 fiches
-- [Agents de développement](domain-ai-agents-coding.md) — 57 fiches
-- [Compétences des agents](domain-ai-agents-skills.md) — 45 fiches
-- [Modèles de langage](domain-ai-llm.md) — 77 fiches
-- [Développement logiciel](domain-dev.md) — 143 fiches
+- [Intelligence artificielle](domain-ai.md) — 340 fiches
+- [Agents IA](domain-ai-agents.md) — 219 fiches
+- [Mémoire des agents](domain-ai-agents-memory.md) — 29 fiches
+- [Orchestration des agents](domain-ai-agents-orchestration.md) — 17 fiches
+- [Agents de développement](domain-ai-agents-coding.md) — 61 fiches
+- [Compétences des agents](domain-ai-agents-skills.md) — 46 fiches
+- [Modèles de langage](domain-ai-llm.md) — 83 fiches
+- [Développement logiciel](domain-dev.md) — 145 fiches
 - [Développement web](domain-dev-web.md) — 30 fiches
-- [Qualité du code](domain-dev-quality.md) — 38 fiches
-- [Audio, vidéo et création](domain-media.md) — 219 fiches
-- [Audio](domain-media-audio.md) — 53 fiches
+- [Qualité du code](domain-dev-quality.md) — 39 fiches
+- [Audio, vidéo et création](domain-media.md) — 226 fiches
+- [Audio](domain-media-audio.md) — 57 fiches
 - [Voix](domain-media-audio-voice.md) — 25 fiches
 - [Identification audio](domain-media-audio-identification.md) — 1 fiches
-- [Vidéo](domain-media-video.md) — 111 fiches
-- [Images et graphisme](domain-media-image.md) — 119 fiches
-- [Création 3D](domain-media-3d.md) — 26 fiches
-- [Cybersécurité](domain-security.md) — 79 fiches
+- [Vidéo](domain-media-video.md) — 114 fiches
+- [Images et graphisme](domain-media-image.md) — 125 fiches
+- [Création 3D](domain-media-3d.md) — 27 fiches
+- [Cybersécurité](domain-security.md) — 80 fiches
 - [Sécurité web](domain-security-web.md) — 4 fiches
 - [Analyse de logiciels malveillants](domain-security-malware.md) — 5 fiches
 - [Tests de sécurité](domain-security-testing.md) — 16 fiches
-- [Renseignement en sources ouvertes](domain-osint.md) — 49 fiches
-- [Protection des données](domain-privacy.md) — 11 fiches
-- [Infrastructure](domain-infrastructure.md) — 92 fiches
+- [Renseignement en sources ouvertes](domain-osint.md) — 50 fiches
+- [Protection des données](domain-privacy.md) — 12 fiches
+- [Infrastructure](domain-infrastructure.md) — 94 fiches
 - [Réseaux](domain-infrastructure-network.md) — 3 fiches
-- [Données et connaissances](domain-data.md) — 100 fiches
+- [Données et connaissances](domain-data.md) — 102 fiches
 - [Collecte web](domain-data-web.md) — 37 fiches
 - [Documents](domain-data-documents.md) — 9 fiches
 - [Notes et organisation](domain-data-notes.md) — 16 fiches
@@ -36,23 +36,23 @@
 - [Sciences et prévision](domain-science.md) — 7 fiches
 - [Prévisions météorologiques](domain-science-weather.md) — 7 fiches
 - [Communication et publication](domain-communication.md) — 18 fiches
-- [Applications et interfaces de bureau](domain-dev-desktop.md) — 19 fiches
+- [Applications et interfaces de bureau](domain-dev-desktop.md) — 22 fiches
 - [Conception d’interfaces](domain-dev-ui.md) — 11 fiches
-- [Connecteurs et outils des agents](domain-ai-agents-integration.md) — 36 fiches
+- [Connecteurs et outils des agents](domain-ai-agents-integration.md) — 38 fiches
 - [Instructions et prompts](domain-ai-prompts.md) — 3 fiches
-- [Catalogues de ressources](domain-data-catalogues.md) — 12 fiches
+- [Catalogues de ressources](domain-data-catalogues.md) — 14 fiches
 - [Recherche et indexation](domain-data-search.md) — 4 fiches
 - [Infrastructure de contrôle et commande](domain-security-c2.md) — 1 fiches
 - [Création et diffusion en direct](domain-media-live.md) — 3 fiches
 - [Paquets et dépendances](domain-dev-dependencies.md) — 7 fiches
 - [Environnements d’exécution](domain-dev-runtime.md) — 4 fiches
 - [Tests logiciels](domain-dev-testing.md) — 1 fiches
-- [API et services applicatifs](domain-dev-api.md) — 5 fiches
+- [API et services applicatifs](domain-dev-api.md) — 4 fiches
 - [Déploiement et hébergement](domain-infrastructure-deployment.md) — 5 fiches
 - [Bases de données](domain-infrastructure-database.md) — 21 fiches
 - [Analyse de fréquentation](domain-data-analytics.md) — 3 fiches
 - [Publication de contenus](domain-communication-publishing.md) — 2 fiches
-- [Messagerie](domain-communication-messaging.md) — 10 fiches
+- [Messagerie](domain-communication-messaging.md) — 9 fiches
 - [Organisation du travail](domain-data-organization.md) — 18 fiches
 - [Outils de navigateur](domain-dev-browser.md) — 12 fiches
 - [Productivité](domain-productivity.md) — 1 fiches

@@ -43,6 +43,6 @@ Veille outil OSINT / recherche d'empreinte numerique.
 
 ## Intérêts
 
-Fonction · Analyse d'empreintes numériques via IA.  
-Avantages · Détection de risques de confidentialité.  
-Gain · Éviter les fuites d'informations sensibles.
+Fonction · Rechercher un pseudonyme sur plus de 840 plateformes.
+Avantages · Apprentissage automatique et 25 signaux pour un niveau de confiance.
+Gain · Estimer si deux profils appartiennent à la même personne.

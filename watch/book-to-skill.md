@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Transforme un livre en compétence accessible par un agent IA
+Fonction · Transformer un livre technique en skill d’agent.
+Avantages · Lecture via MCP, 24 à 51 fois moins de jetons.
+Gain · Consulter un livre dans Claude Code ou Codex sans le copier.
 
 ## Identité
 
@@ -29,9 +31,10 @@ Transforme un livre en compétence accessible par un agent IA
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.skills capability.skills source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA > Compétences des agents
+- Identifiants : domain.ai.agents.skills domain.ai.agents.coding domain.ai.agents.integration capability.skills compatibility.protocol.mcp source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Compétences des agents ; Intelligence artificielle > Agents IA > Agents de développement ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents
 - Fonctions : Étendre les compétences d’un agent
+- Compatibilités : Protocoles > MCP
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

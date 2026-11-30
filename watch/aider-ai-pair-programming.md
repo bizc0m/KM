@@ -51,3 +51,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : integrer Aider depuis Raindrop KM Monitor.
 - Risques : contexte code et secrets.
+
+## Intérêts
+
+Fonction · Programmer en binôme avec un LLM dans le terminal.
+Avantages · Carte du code, commits Git automatiques, LLM locaux ou distants.
+Gain · Annuler une modification de l’IA avec les commandes Git habituelles.

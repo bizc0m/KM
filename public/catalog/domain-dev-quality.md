@@ -1,8 +1,17 @@
 # Qualité du code
 
-- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md)
-- [agent-skills](../../watch/technical-dae9f02535f7c22f84f1.md)
-- [impeccable](../../watch/technical-ec673bd7694d3a658bba.md)
+- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md) — Fonction · Donner une mémoire persistante aux agents de code via Obsidian.
+Avantages · Coffre Obsidian prêt, crochets Claude Code, Codex CLI, Gemini CLI.
+Gain · Reprendre une session sans réexpliquer objectifs et décisions.
+- [agent-skills](../../watch/technical-dae9f02535f7c22f84f1.md) — Fonction · Automatise workflows de développement avec des compétences prédéfinies.
+Avantages · Commandes slash pour déclencher des étapes de développement.
+Gain · Lancer des tâches sans configuration manuelle.
+- [ImHex](../../watch/technical-520e4da6a7c1579f99e5.md) — Fonction · Editeur hexadécimal avec analyse et débogage.
+Avantages · Détection automatique de formats et encodages.
+Gain · Modifier et visualiser des données sans toucher le fichier source.
+- [impeccable](../../watch/technical-ec673bd7694d3a658bba.md) — Fonction · Analyse et améliore l'interface de vos outils de codage.
+Avantages · Détecte 62 règles de qualité et accessibilité.
+Gain · Appliquer des corrections sans API ou clé.
 - [node-qrcode](../../watch/technical-e4d3b81674545d24dce2.md)
 - [agentmemory](../../watch/technical-ea311829e667eb1acdcc.md) — Fonction · Capture · Recall · Continue · Inspect
 Avantages · Secret scrubbing · Recherche sémantique · Graph fusion · Export
@@ -68,9 +77,9 @@ Gain · Exécuter tâches complexes sans session navigateur.
 - [Qwen Code](../../watch/technical-897197daef92f370c451.md) — Fonction · Exécuter des tâches de codage via terminal, éditeur, chat ou application.
 Avantages · Intégration avec VS Code, Zed, JetBrains, Telegram, WeChat.
 Gain · Lancer des tâches sans configuration, utiliser des modèles Qwen locaux ou distants.
-- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Écrire, corriger et exécuter du code via un terminal.
-Avantages · Support multi-fournisseurs et mode serveur HTTP.
-Gain · Automatiser des tâches via des pipelines ou des scripts.
+- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Programmer en binôme avec un agent dans le terminal.
+Avantages · Écrit en Rust ; mode sans interface pour scripts.
+Gain · Enchaîner plusieurs appels de l’agent dans un script shell.
 - [Spec Kit](../../watch/technical-f4e0adf84666b0c986e7.md) — Fonction · Structurer des processus, templates et résultats pour agents de codage.
 Avantages · Processus prédéfinis pour développement, réparation de bugs et évaluation d'idées.
 Gain · Lancer des tâches sans configuration, adapter au projet directement.

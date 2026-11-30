@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Conversion entre Hiragana, Katakana, Hankaku et Zenkaku.
+Avantages · Gestion des caractères spéciaux et normalisation Unicode.
+Gain · Convertir textes japonais sans dépendance externe.
 
 ## Identité
 

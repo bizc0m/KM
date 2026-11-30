@@ -51,6 +51,6 @@
 
 ## Intérêts
 
-Fonction · Projection mapping et visualisation en temps réel via navigateur.  
-Avantages · Contrôle MIDI, réactivité audio, génération de shaders IA.  
-Gain · Lancer des performances sans matériel coûteux.
+Fonction · Projeter des visuels en direct depuis le navigateur.
+Avantages · Contrôle MIDI, réactivité audio, mapping vidéo, shaders générés par IA.
+Gain · Mapper une surface sans matériel ni logiciel propriétaire.

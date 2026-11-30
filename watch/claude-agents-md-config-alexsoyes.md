@@ -33,6 +33,6 @@ Veille workflow agents / configuration AGENTS.md.
 
 ## Intérêts
 
-Fonction · Configuration des agents Claude via un fichier AGENTS.md.  
-Avantages · Centralisation des instructions et paramètres d'intégration.  
-Gain · Éviter de répéter les configurations pour chaque agent.
+Fonction · Fournir un fichier AGENTS.md de consignes pour agents de code.
+Avantages · Vingt règles : réponses courtes, changements minimaux, documentation d’abord.
+Gain · Réduire les jetons consommés par Codex, Cursor ou Claude.

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Collecte et analyse en temps réel des données COVID-19.  
-Avantages · Sauvegarde automatique des données historiques.  
-Gain · Exporter les données en JSON avec horodatage.
+Fonction · Suivre les données mondiales COVID-19 depuis le terminal.
+Avantages · Surveillance en temps réel et analyses comparatives par pays.
+Gain · Non établi par la source
 
 ## Identité
 
@@ -31,8 +31,9 @@ Gain · Exporter les données en JSON avec horodatage.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.osint source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.osint compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
 - Sujets : Cybersécurité > Renseignement en sources ouvertes
+- Compatibilités : Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

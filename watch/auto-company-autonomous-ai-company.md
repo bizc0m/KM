@@ -59,9 +59,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Gère des tâches autonomes via des agents AI.  
-Avantages · Exécute recherche, codage, déploiement et marketing.  
-Gain · Lancer des projets sans intervention manuelle.
+Fonction · Faire travailler une équipe d’agents IA en continu.
+Avantages · Quatorze rôles d’agents, sous objectifs, permissions et budget humains.
+Gain · Suivre le travail des agents dans un tableau de bord local.
 
 ## Aperçus
 

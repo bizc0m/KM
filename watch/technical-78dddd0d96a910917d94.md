@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Édite des vidéos via des instructions naturelles.
+Avantages · Génère des scripts et musique en fonction du thème.
+Gain · Appliquer des compétences d'édition sans coder.
 
 ## Identité
 

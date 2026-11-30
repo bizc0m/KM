@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Télécharger des vidéos de YouTube et d’autres plateformes.
+Avantages · Sélection de format, modèle de nom de fichier, configuration persistante.
+Gain · Récupérer une vidéo en ligne de commande.
 
 ## Identité
 

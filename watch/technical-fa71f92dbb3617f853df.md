@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des vidéos cohérentes avec un sujet.
+Avantages · Intègre des modalités via alignement et ancrage.
+Gain · Lancer la génération sans recalcul de features.
 
 ## Identité
 

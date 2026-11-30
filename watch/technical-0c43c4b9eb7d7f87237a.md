@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Ressources UI prêtes à l'emploi pour React.  
-Avantages · Accélère le développement avec des composants réutilisables.  
-Gain · Éviter de recréer des éléments UI complexes.
+Fonction · Recenser plus de 400 ressources de design pour développeurs.
+Avantages · Polices, icônes, photos, bibliothèques d’interface React, Vue, Svelte.
+Gain · Trouver une ressource graphique par catégorie.
 
 ## Métadonnées
 

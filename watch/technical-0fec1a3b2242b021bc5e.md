@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Fournir des données étiquetées pour désambiguïser les homographes anglais.
+Avantages · Phrases extraites de Wikipedia anglais, article de recherche 2018.
+Gain · Entraîner un modèle de prononciation des homographes.
 
 ## Identité
 

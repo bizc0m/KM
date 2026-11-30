@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Convertir des fichiers vers markdown et générer des html ou docx.
+Fonction · Convertir tout fichier en Markdown, puis en HTML ou DOCX.
+Avantages · Basé sur markitdown, Pandoc et trafilatura ; quatre thèmes HTML.
+Gain · Produire un DOCX éditorial depuis du Markdown en une commande.
 
 ## Identité
 

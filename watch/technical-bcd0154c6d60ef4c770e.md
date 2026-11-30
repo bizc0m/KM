@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des animations 2D manuelles en code avec son.
+Avantages · Détails sur les textures, anatomie et rigging.
+Gain · Créer des scènes avec des outils de rendu et de son.
 
 ## Identité
 

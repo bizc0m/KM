@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Analyse de binaires avec disassembly, instrumentation, exécution symbolique.
+Avantages · Support Python 3, documentation complète, exemples CTF.
+Gain · Lancer analyse sans configuration, exécuter scripts rapidement.
 
 ## Identité
 

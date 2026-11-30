@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Contrôle des modèles de diffusion via des conditions externes.
+Avantages · Préservation du modèle original grâce aux poids verrouillés.
+Gain · Utiliser des petits jeux de données sans altérer le modèle de base.
 
 ## Identité
 

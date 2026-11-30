@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Créer, publier et monétiser du contenu sur 14 plateformes.  
-Avantages · Automatisation de la publication et des interactions.  
-Gain · Publier directement sans configuration complexe.
+Fonction · Créer, publier et monétiser du contenu par agent IA.
+Avantages · Publication sur TikTok, YouTube, Instagram, X, LinkedIn et plateformes chinoises.
+Gain · Non établi par la source
 
 ## Identité
 

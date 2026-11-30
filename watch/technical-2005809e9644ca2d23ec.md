@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Extraire des données depuis GitHub, Twitter, NotePlan.  
-Avantages · Gère les avertissements et améliore le scraping Git.  
-Gain · Lancer l'extraction sans configuration complexe.
+Fonction · Obtenir géolocalisation et informations réseau d’une adresse IP.
+Avantages · Données ASN, géolocalisation, opérateur mobile et détection d’anonymisation.
+Gain · Non établi par la source
 
 ## Métadonnées
 
@@ -27,9 +27,9 @@ Gain · Lancer l'extraction sans configuration complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.data.web capability.scraping source.noteplan source.x source.github lifecycle.active
-- Sujets : Données et connaissances > Collecte web
-- Fonctions : Extraire des données web
+- Identifiants : domain.data.web domain.osint domain.privacy capability.scraping capability.privacy.anonymize source.noteplan source.x source.github lifecycle.active
+- Sujets : Données et connaissances > Collecte web ; Cybersécurité > Renseignement en sources ouvertes ; Cybersécurité > Protection des données
+- Fonctions : Extraire des données web ; Anonymiser
 - Provenance : NotePlan Calendar ; X / Twitter ; GitHub
 - État : Actif
 

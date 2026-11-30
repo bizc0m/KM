@@ -1,13 +1,21 @@
 # Outils de navigateur
 
-- [agent-browser](../../watch/technical-401c6af5b51d16a5ed2f.md)
-- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md)
-- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md)
-- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md)
+- [agent-browser](../../watch/technical-401c6af5b51d16a5ed2f.md) — Fonction · Automate le navigateur via des commandes CLI pour les agents AI.
+Avantages · Capture la page en texte compact avec des références d'éléments.
+Gain · Interagir directement sur les éléments via leurs références sans interface graphique.
+- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md) — Fonction · Extraire des données et automatiser des tâches web.
+Avantages · Gère HTTP, Puppeteer, Playwright et proxy.
+Gain · Lancer des crawlers sans config complexe.
+- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Extraire des données structurées ou contrôler un navigateur.
+Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md) — Fonction · Automatiser des actions sur le navigateur.
+Avantages · Intégration avec NotePlan et GitHub.
+Gain · Exécuter des tâches sans interface graphique.
 - [Playwright Python](../../watch/technical-ec8eeed6bdfe52f370a1.md)
-- [Browser-Use](../../watch/browser-use-web-automation.md) — Fonction · Automatise la navigation web avec des agents AI.
-Avantages · Supporte des navigateurs furtifs et des proxies résidentiels.
-Gain · Exécuter des tâches sans installer Chrome.
+- [Browser-Use](../../watch/browser-use-web-automation.md) — Fonction · Faire exécuter des actions web par un agent IA.
+Avantages · Le modèle écrit du Python piloté via Chrome DevTools Protocol.
+Gain · Automatiser une réservation en ligne de bout en bout.
 - [cloakbrowser-manager](../../watch/technical-f1bc36a07e9a8a388405.md) — Fonction · Gérer des profils de navigateurs isolés avec des empreintes uniques.
 Avantages · Profils indépendants avec GPU, proxy, cookies et historique distincts.
 Gain · Lancer des tâches sans lien entre les comptes ou l'utilisateur.
@@ -21,6 +29,6 @@ Gain · Exécuter tâches complexes sans session navigateur.
 - [Outils pour collecter des données web via des agents IA](../../watch/technical-985e97ab7a28702f6cd3.md) — Fonction · Explorer des plateformes web via CLI sans API.
 Avantages · Accès gratuit à des outils de scraping et automation.
 Gain · Éviter les frais d'API pour collecter des données.
-- [OpenBot AI Coworkers](../../watch/openbot-ai-coworkers.md) — Fonction · Créer et gérer des bots avec des outils et des fichiers.
-Avantages · Gestion des accès et des permissions par bot.
-Gain · Lancer des tâches sans configuration complexe.
+- [OpenBot AI Coworkers](../../watch/openbot-ai-coworkers.md) — Fonction · Héberger un espace de travail pour collègues IA.
+Avantages · Modèles au choix, agents existants, approbation avant envoi.
+Gain · Reprendre la main quand un agent attend une validation.

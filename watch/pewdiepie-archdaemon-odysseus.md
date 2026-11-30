@@ -57,9 +57,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Workspace AI local pour chat, agents, recherche, documents, email, notes, calendrier.  
-Avantages · Intégration de modèles locaux/API, outils, mémoire et gestion de tâches.  
-Gain · Lancer des workflows sans dépendance externe, configurer rapidement.
+Fonction · Héberger un espace IA : discussion, agents, documents, courriel.
+Avantages · Notes, calendrier et modèles locaux dans le même espace.
+Gain · Déployer l’ensemble avec docker compose.
 
 ## Aperçus
 

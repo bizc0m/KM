@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Construire ou analyser des paquets réseau.
+Avantages · Implémente SMB, MSRPC, LDAP et TDS.
+Gain · Tester des protocoles sans outil externe.
 
 ## Identité
 

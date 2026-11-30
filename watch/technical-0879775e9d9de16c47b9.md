@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Écrire, corriger et exécuter du code via un terminal.  
-Avantages · Support multi-fournisseurs et mode serveur HTTP.  
-Gain · Automatiser des tâches via des pipelines ou des scripts.
+Fonction · Programmer en binôme avec un agent dans le terminal.
+Avantages · Écrit en Rust ; mode sans interface pour scripts.
+Gain · Enchaîner plusieurs appels de l’agent dans un script shell.
 
 ## Identité
 

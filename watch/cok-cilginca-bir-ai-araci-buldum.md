@@ -41,6 +41,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Surveille et analyse des outils AI via des flux de données.  
-Avantages · Intégre des modèles de langage pour l'interprétation.  
-Gain · Identifier des outils AI sans recherche manuelle.
+Fonction · Générer un projet complet à partir d’une consigne.
+Avantages · Gratuit, open source, exécution sur sa propre machine.
+Gain · Installer les dépendances et corriger les erreurs automatiquement.

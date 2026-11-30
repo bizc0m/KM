@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Extraire des données structurées ou contrôler un navigateur.
+Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
+Gain · Lancer des tâches de scraping sans configuration complexe.
 
 ## Identité
 

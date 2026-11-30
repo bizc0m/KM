@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Convertit du texte en audio via un modèle TTS.
+Avantages · Modèle léger avec 82M de paramètres, qualité comparable.
+Gain · Génère et enregistre des fichiers audio sans dépendances externes.
 
 ## Identité
 

@@ -32,6 +32,6 @@ Veille Raindrop KM Monitor / connecteur MCP pour notes, taches et calendrier.
 
 ## Intérêts
 
-Fonction · Connecte NotePlan à MCP pour notes, tâches et calendrier.  
-Avantages · Intégration avec protocole MCP et outils IA.  
-Gain · Automatiser transferts et synchronisations entre outils.
+Fonction · Connecter NotePlan à Claude, ChatGPT ou Codex via MCP.
+Avantages · Connecteur intégré à NotePlan, mis à jour avec l’app.
+Gain · Gérer notes, tâches et calendrier par conversation.

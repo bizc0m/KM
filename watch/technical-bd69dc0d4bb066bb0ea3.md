@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Prédit une note d'esthétique d'une image sur 10.
+Avantages · Évalue des domaines variés comme les illustrations.
+Gain · Lancer l'analyse d'une image en quelques étapes.
 
 ## Identité
 

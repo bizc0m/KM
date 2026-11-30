@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Exécute des scripts JavaScript et TypeScript rapidement.
+Fonction · Exécuter, tester et empaqueter du JavaScript et TypeScript.
+Avantages · Runtime remplaçant Node.js, écrit en Rust sur JavaScriptCore.
+Gain · Non établi par la source
 
 ## Identité
 

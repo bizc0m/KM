@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Empêcher la mise en veille du Mac depuis la barre de menus.
+Avantages · Surcouche de la commande caffeinate d’Apple ; durée prédéfinie.
+Gain · Garder le Mac éveillé pendant une tâche longue.
 
 ## Identité
 

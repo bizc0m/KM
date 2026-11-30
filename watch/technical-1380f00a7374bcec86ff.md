@@ -10,9 +10,9 @@
 
 ## Intérêts
 
-Fonction · Attaque man-in-the-middle pour pirater des comptes.  
-Avantages · Fournit des certificats TLS et spoofing de site.  
-Gain · Éviter la détection par les protections du navigateur.
+Fonction · Intercepter identifiants et cookies de session par hameçonnage.
+Avantages · Proxy man-in-the-middle en Go, serveurs HTTP et DNS intégrés.
+Gain · Non établi par la source
 
 ## Métadonnées
 

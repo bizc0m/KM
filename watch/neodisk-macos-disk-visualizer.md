@@ -58,9 +58,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Visualise l'espace disque avec des vues treemap et sunburst.  
-Avantages · Recherche de fichiers dupliqués et suivi des changements.  
-Gain · Supprimer des fichiers inutiles sans risque de perte.
+Fonction · Visualiser l’occupation du disque sous macOS et Linux.
+Avantages · Vues treemap et sunburst, moteur d’analyse NeodiskKit.
+Gain · Repérer les dossiers volumineux à supprimer.
 
 ## Aperçus
 

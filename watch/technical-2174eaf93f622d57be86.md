@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Base de données mobile pour iOS, macOS, tvOS, watchOS.  
-Avantages · Modèle objet simplifié, pas besoin d'ORM.  
-Gain · Créer et gérer des objets sans code complexe.
+Fonction · Stocker des données dans une base locale sur iOS et macOS.
+Avantages · Modèle objet sans ORM, conçu pour l’usage hors ligne.
+Gain · Garder une app fonctionnelle sans connexion réseau.
 
 ## Identité
 

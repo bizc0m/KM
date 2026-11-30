@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des images via des modèles de diffusion.
+Avantages · Contrôle précis via masques et textes.
+Gain · Éditer en temps réel sans quitter Krita.
 
 ## Identité
 

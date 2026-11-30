@@ -39,6 +39,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Suivi des mises à jour et analyses de veille technologique.  
-Avantages · Intégration avec GitHub pour un suivi centralisé.  
-Gain · Éviter de consulter plusieurs sources pour les mises à jour.
+Fonction · Imposer un jugement de développeur senior aux agents IA.
+Avantages · Compatible Claude Code, Codex et Cursor.
+Gain · Non établi par la source

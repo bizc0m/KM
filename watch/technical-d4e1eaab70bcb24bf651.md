@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Décompile des fichiers APK, DEX en code Java.
+Avantages · Gère les formats variés et décode les manifestes.
+Gain · Éviter de réécrire le code depuis les binaires.
 
 ## Identité
 

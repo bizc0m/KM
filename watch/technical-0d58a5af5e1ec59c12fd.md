@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Automatiser l’interaction avec des sites web en Python.
+Avantages · Cookies, redirections, liens et formulaires gérés ; sans JavaScript.
+Gain · Soumettre des formulaires web sans navigateur.
 
 ## Identité
 

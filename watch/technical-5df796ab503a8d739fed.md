@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Optimiser les images pour le web.
+Avantages · Réduire la taille sans perte de qualité.
+Gain · Charger plus rapidement les pages web.
 
 ## Métadonnées
 

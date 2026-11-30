@@ -8,8 +8,8 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
+Fonction · Améliorer l’aide à la conduite de plus de 300 voitures.
+Avantages · Système d’exploitation robotique ouvert, installé sur un boîtier comma.
 Gain · Non établi par la source
 
 ## Identité

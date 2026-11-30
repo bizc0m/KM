@@ -59,3 +59,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : dedupliquer la nouvelle entree Raindrop `GitHub - Grominet95/jarvis-OS` avec la fiche existante JARVIS OS.
 - Risques : depot OS/LLM a verifier avant execution ; pas de classification #ROUGE faute de fonctionnalite offensive directe identifiee.
+
+## Intérêts
+
+Fonction · Héberger un assistant IA personnel texte et voix.
+Avantages · Serveur FastAPI, voix temps réel via LiveKit, mémoire des conversations.
+Gain · Connecter Gmail, Google Calendar et Spotify à un LLM au choix.

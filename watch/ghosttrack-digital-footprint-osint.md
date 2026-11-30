@@ -50,3 +50,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : integrer GhostTrack en veille `#ROUGE` privacy/OSINT.
 - Risques : doxxing, stalking, correlation de comptes et donnees personnelles.
+
+## Intérêts
+
+Fonction · Suivre une IP, un numéro de téléphone ou un pseudonyme.
+Avantages · Menus IP Tracker, Phone Tracker et Username Tracker en Python.
+Gain · Combiner avec Seeker pour obtenir l’IP d’une cible.

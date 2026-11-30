@@ -42,6 +42,6 @@
 
 ## Intérêts
 
-Fonction · Interface de bureau pour agents Devin.  
-Avantages · Gestion des tâches et interactions IA.  
-Gain · Éviter la configuration manuelle des agents.
+Fonction · Gérer des agents locaux ou distants depuis une application.
+Avantages · Sessions, automatisations, revue de sécurité et wiki réunis.
+Gain · Planifier, relire et livrer avec plusieurs agents.

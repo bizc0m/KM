@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Envoyer des requêtes HTTP en Python.
+Avantages · Chaînes de requête, formulaires et JSON gérés automatiquement.
+Gain · Appeler une API web en quelques lignes.
 
 ## Identité
 

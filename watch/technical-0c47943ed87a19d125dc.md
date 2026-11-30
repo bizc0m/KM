@@ -8,7 +8,9 @@ actif
 
 ## Intérêts
 
-Analyser les performances publicitaires avec un agent AI.
+Fonction · Recenser des startups IA indépendantes par catégorie.
+Avantages · Marketing, agents, code, audio, vidéo, image ; ajouts par PR.
+Gain · Non établi par la source
 
 ## Métadonnées
 
@@ -23,8 +25,8 @@ Analyser les performances publicitaires avec un agent AI.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA
+- Identifiants : domain.ai.agents domain.media.audio domain.media.video domain.media.image source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA ; Audio, vidéo et création > Audio ; Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Images et graphisme
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

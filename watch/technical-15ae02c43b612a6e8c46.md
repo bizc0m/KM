@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Migrer les configurations vers le nouveau CLI pour continuer à utiliser les serveurs MCP.
+Fonction · Signaler l’archivage de Kimi CLI au profit de Kimi Code CLI.
+Avantages · Dépôt en lecture seule, sans mise à jour de sécurité.
+Gain · Migrer vers Kimi Code CLI avec le guide fourni.
 
 ## Identité
 

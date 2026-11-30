@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Traiter le langage naturel en Python.
+Avantages · Pipelines préentraînés pour plus de 70 langues, entités nommées, classification.
+Gain · Extraire entités et structure d’un texte en production.
 
 ## Identité
 

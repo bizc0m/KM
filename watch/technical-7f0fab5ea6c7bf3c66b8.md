@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Générer des vidéos à partir de texte ou d'images.
+Avantages · Supporte la génération de vidéos à résolution variable.
+Gain · Créer des vidéos en quelques secondes avec un GPU.
 
 ## Identité
 

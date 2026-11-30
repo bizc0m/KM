@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Convertir fichiers CZI en B64 pour SimFCS.  
-Avantages · Gère les images Fast Airyscan avec groupes détecteurs.  
-Gain · Éviter de retraiter les données CZI pour FCS.
+Fonction · Convertir des fichiers Zeiss CZI en fichiers SimFCS B64.
+Avantages · Non établi par la source
+Gain · Non établi par la source
 
 ## Identité
 

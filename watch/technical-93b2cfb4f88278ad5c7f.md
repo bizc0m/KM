@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Simuler des stratégies de trading avec des fonds virtuels.
+Avantages · Historique des sessions et suivi de la valeur nette.
+Gain · Tester des stratégies sans risque financier.
 
 ## Identité
 

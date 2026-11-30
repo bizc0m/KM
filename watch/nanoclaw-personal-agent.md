@@ -72,6 +72,6 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Exécute des agents dans des conteneurs sécurisés pour messagerie et tâches.  
-Avantages · Isolation OS, conteneurs Linux, gestion des clés via un gateway.  
-Gain · Lancer un agent en quelques étapes, sans configuration complexe.
+Fonction · Héberger un assistant IA permanent qui exécute des agents.
+Avantages · Chaque agent isolé dans son conteneur, sur Claude Code ou Codex.
+Gain · Parler à ses agents depuis Slack, WhatsApp ou Telegram.

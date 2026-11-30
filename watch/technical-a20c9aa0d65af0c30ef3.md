@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Installer et gérer des logiciels précompilés sur macOS et Linux.
+Avantages · Workflow CLI simplifié pour l'installation sans interface graphique.
+Gain · Éviter les clics, glisser-déposer et manipulations manuelles.
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified compatibility.os.macos source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.unclassified compatibility.os.macos compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
 - Sujets : À qualifier
-- Compatibilités : Systèmes > macOS
+- Compatibilités : Systèmes > macOS ; Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

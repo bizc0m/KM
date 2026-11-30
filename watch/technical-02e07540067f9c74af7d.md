@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Contrôler Spotify depuis le terminal.
+Avantages · Client écrit en Rust, via l’API Spotify.
+Gain · Écouter et naviguer sans quitter le terminal.
 
 ## Identité
 

@@ -50,3 +50,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : integrer le nouveau signal Alook depuis Raindrop KM Monitor.
 - Risques : agents autonomes, email, memoire et actions externes.
+
+## Intérêts
+
+Fonction · Partager des agents de code locaux dans des salons d’équipe.
+Avantages · Identité persistante par agent : pseudonyme, boîte de réception, salons.
+Gain · Interroger un agent local depuis ordinateur ou téléphone.

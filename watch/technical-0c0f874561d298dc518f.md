@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Synthétiser la parole à partir de texte, hors ligne.
+Avantages · Plus de 100 langues, synthèse par formants, empreinte réduite.
+Gain · Lire du texte à voix haute à vitesse élevée.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified source.noteplan source.github source.x lifecycle.active
-- Sujets : À qualifier
+- Identifiants : domain.media.audio source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Audio
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

@@ -32,6 +32,6 @@ Veille Raindrop KM Monitor / kit frontend pour agents IA.
 
 ## Intérêts
 
-Fonction · Étendre les compétences d’un agent IA.  
-Avantages · Compétences prédéfinies pour des tâches spécifiques.  
-Gain · Lancer des tâches sans configuration complexe.
+Fonction · Donner aux agents de code des règles de design d’interface.
+Avantages · Références visuelles, règles anti-mises en page génériques, vérification navigateur.
+Gain · Contrôler l’espacement d’une interface jusqu’au format mobile.

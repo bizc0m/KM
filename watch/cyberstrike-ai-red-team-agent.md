@@ -10,9 +10,9 @@ Veille `#ROUGE` / agent IA offensif de red team.
 
 ## Intérêts
 
-Fonction · Automatisation des tests de pénétration via un agent AI.  
-Avantages · Intégration de 7600+ compétences de sécurité et 120+ cas de test OWASP.  
-Gain · Exécuter des attaques sans configuration API, avec des outils distants.
+Fonction · Conduire des tests d’intrusion complets avec un agent IA.
+Avantages · Compatible Claude, GPT, Gemini et plus de 150 LLM.
+Gain · Enchaîner reconnaissance, exploitation et rapport depuis le terminal.
 
 ## Métadonnées
 

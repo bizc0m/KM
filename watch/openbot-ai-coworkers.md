@@ -53,6 +53,6 @@
 
 ## Intérêts
 
-Fonction · Créer et gérer des bots avec des outils et des fichiers.  
-Avantages · Gestion des accès et des permissions par bot.  
-Gain · Lancer des tâches sans configuration complexe.
+Fonction · Héberger un espace de travail pour collègues IA.
+Avantages · Modèles au choix, agents existants, approbation avant envoi.
+Gain · Reprendre la main quand un agent attend une validation.

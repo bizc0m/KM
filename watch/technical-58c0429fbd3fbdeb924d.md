@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Extraire des données et automatiser des tâches web.
+Avantages · Gère HTTP, Puppeteer, Playwright et proxy.
+Gain · Lancer des crawlers sans config complexe.
 
 ## Identité
 

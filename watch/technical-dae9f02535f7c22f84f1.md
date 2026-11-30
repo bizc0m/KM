@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Automatise workflows de développement avec des compétences prédéfinies.
+Avantages · Commandes slash pour déclencher des étapes de développement.
+Gain · Lancer des tâches sans configuration manuelle.
 
 ## Identité
 

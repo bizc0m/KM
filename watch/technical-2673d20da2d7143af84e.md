@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Kalidokit est un outil pour rigiser des visages, corps et mains.
+Fonction · Calculer expressions et poses depuis le suivi MediaPipe.
+Avantages · Visage, yeux, pose et mains ; projet désormais obsolète.
+Gain · Non établi par la source
 
 ## Identité
 

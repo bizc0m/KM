@@ -15,9 +15,9 @@ Gain · Lancer des recherches sans saisir manuellement les requêtes.
 - [Ominis-OSINT](../../watch/technical-4d65fd0e0a726a41e3d2.md) — Fonction · Recherche web et analyse de mentions.
 Avantages · Résultats complets avec métadonnées et URLs.
 Gain · Éviter de scraper manuellement les pages.
-- [OSINT Cabal Live Center](../../watch/technical-1049081f67e5576ca9e6.md) — Fonction · Collecte d'informations publiques via OSINT.
-Avantages · Intégration de sources comme Twitter et GitHub.
-Gain · Suivre des sujets en temps réel sans outil externe.
+- [OSINT Cabal Live Center](../../watch/technical-1049081f67e5576ca9e6.md) — Fonction · Pister une adresse électronique en OSINT avec Zehef.
+Avantages · Comptes compromis, réseaux sociaux et variantes d’adresse.
+Gain · Non établi par la source
 - [OSINTSky](../../watch/technical-cdbdf85699a704f19664.md) — Fonction · Recherche et analyse d'informations sur BlueSky/AT Protocol.
 Avantages · Fonctionnalités de suivi en temps réel et analyse de réseau.
 Gain · Comparer des comptes pour identifier des connexions partagées.
@@ -36,9 +36,9 @@ Gain · Analyser rapidement un IP sans interface graphique.
 - [Cabal Weather Check](../../watch/technical-a194ad9339f6df4c73ea.md) — Fonction · Recherche météo via API NWS avec alertes, prévisions, observations.
 Avantages · Données en temps réel sans clé API, interface terminal.
 Gain · Lancer des requêtes météo sans configuration complexe.
-- [CoronavirOSINT](../../watch/technical-19c0251e942e91d7ee33.md) — Fonction · Collecte et analyse en temps réel des données COVID-19.
-Avantages · Sauvegarde automatique des données historiques.
-Gain · Exporter les données en JSON avec horodatage.
+- [CoronavirOSINT](../../watch/technical-19c0251e942e91d7ee33.md) — Fonction · Suivre les données mondiales COVID-19 depuis le terminal.
+Avantages · Surveillance en temps réel et analyses comparatives par pays.
+Gain · Non établi par la source
 - [Sublist3r](../../watch/technical-91a4ed33e0fa4b66d349.md) — Fonction · Enumère des sous-domaines via des moteurs de recherche.
 Avantages · Intègre subbrute pour force brute avec liste de mots.
 Gain · Lancer l'analyse de sous-domaines sans configuration complexe.
@@ -46,13 +46,18 @@ Gain · Lancer l'analyse de sous-domaines sans configuration complexe.
 - [Web-Check](../../watch/technical-654478eba9c74251531f.md) — Fonction · Analyse technique d'un site web pour détecter des vulnérabilités.
 Avantages · Intègre des API pour vérifier la sécurité et les serveurs.
 Gain · Lancer une analyse sans configuration complexe.
+- [H4X-Tools](../../watch/technical-2005809e9644ca2d23ec.md) — Fonction · Obtenir géolocalisation et informations réseau d’une adresse IP.
+Avantages · Données ASN, géolocalisation, opérateur mobile et détection d’anonymisation.
+Gain · Non établi par la source
 - [OpenOSINT](../../watch/technical-0be614d8a1eb180e4b8a.md) — Fonction · Orchestre des recherches OSINT avec modèle LLM.
 Avantages · Génère rapport structuré à partir de sources ouvertes.
 Gain · Éviter de compiler manuellement des informations.
-- [User Scanner](../../watch/technical-1d55b4cad34f154042bf.md) — Analyse des emails et usernames pour extraire des données.
-- [H4X-Tools](../../watch/technical-1805682cce69c18558d8.md) — Fonction · Scrapes Instagram, effectue des recherches web, analyse des numéros de téléphone.
-Avantages · Modes authentifiés et anonymes, export en formats multiples.
-Gain · Lancer des tâches sans connexion, récupérer des données sans interface.
+- [User Scanner](../../watch/technical-1d55b4cad34f154042bf.md) — Fonction · Vérifier l’inscription d’une adresse ou d’un pseudonyme sur des sites.
+Avantages · Plus de 210 sites pour courriels, plus de 2510 pour pseudonymes.
+Gain · Non établi par la source
+- [H4X-Tools](../../watch/technical-1805682cce69c18558d8.md) — Fonction · Mener OSINT et reconnaissance depuis le terminal.
+Avantages · Boîte à outils modulaire Python : Instagram, recherche, collecte.
+Gain · Non établi par la source
 - [Service d'identification de localisation IP gratuit](../../watch/technical-8d55a0f0b5e9b3b01fac.md) — Fonction · Identifier la localisation d'une adresse IP.
 Avantages · Données géolocalisées sans limitation de requêtes.
 Gain · Éviter les outils payants pour obtenir des informations IP.
@@ -68,44 +73,52 @@ Gain · Éviter la configuration manuelle des outils OSINT.
 - [Osintgram v2.0](../../watch/technical-e95daab6824047f93490.md) — Fonction · Collecte de données publiques d’un compte Instagram via son pseudo.
 Avantages · Analyse des interactions et métadonnées des publications.
 Gain · Éviter de scraper manuellement les informations du compte.
-- [ShadowDorks](../../watch/technical-007dad49f4c2947287e5.md) — Fonction · Automatise des requêtes Google pour OSINT.
-Avantages · Filtre et classe des résultats de recherche.
-Gain · Éviter de saisir manuellement des requêtes.
-- [Claude OSINT Skills](../../watch/claude-osint-skills.md) — Fonction · Reconnaissance structurée pour red-team et bug-bounty.
-Avantages · 100+ capacités avec 80 regex secrets et 80+ dorks.
-Gain · Lancer des tâches sans configuration, rester en conformité.
-- [Project Eyes On](../../watch/project-eyes-on-open-ip-camera-osint.md) — Fonction · Scanner massif de caméras IP via moteurs de recherche et Insecam.
-Avantages · Détection automatique de type de flux et géolocalisation précise.
-Gain · Lancer une reconnaissance sans configuration complexe en quelques secondes.
-- [Aliens Eye AI OSINT Platform](../../watch/aliens-eye-ai-osint-platform.md) — Fonction · Analyse d'empreintes numériques via IA.
-Avantages · Détection de risques de confidentialité.
-Gain · Éviter les fuites d'informations sensibles.
-- [IG-Detective Instagram OSINT Suite](../../watch/ig-detective-instagram-osint-suite.md)
+- [ShadowDorks](../../watch/technical-007dad49f4c2947287e5.md) — Fonction · Générer des Google dorks pour un domaine cible.
+Avantages · Plus de 1000 requêtes : sous-domaines, panneaux exposés, fuites d’API.
+Gain · Copier toutes les requêtes d’une reconnaissance en un clic.
+- [Claude OSINT Skills](../../watch/claude-osint-skills.md) — Fonction · Fournir des skills Claude de reconnaissance externe autorisée.
+Avantages · Méthodologie, motifs de secrets, dorks et modèles de chemins d’attaque.
+Gain · Structurer une mission de red team ou de bug bounty.
+- [Project Eyes On](../../watch/project-eyes-on-open-ip-camera-osint.md) — Fonction · Non établi par la source
+Avantages · Requêtes sur Yahoo, Bing, Mojeek et DuckDuckGo, plus annuaire Insecam.
+Gain · Non établi par la source
+- [Aliens Eye AI OSINT Platform](../../watch/aliens-eye-ai-osint-platform.md) — Fonction · Rechercher un pseudonyme sur plus de 840 plateformes.
+Avantages · Apprentissage automatique et 25 signaux pour un niveau de confiance.
+Gain · Estimer si deux profils appartiennent à la même personne.
+- [IG-Detective Instagram OSINT Suite](../../watch/ig-detective-instagram-osint-suite.md) — Fonction · Analyser un compte Instagram en investigation OSINT.
+Avantages · Cartographie géographique, cercle proche, signature linguistique, analyse temporelle.
+Gain · Non établi par la source
 - [OpenThreat Threat Intelligence Platform](../../watch/openthreat-threat-intelligence-platform.md) — Fonction · Collecte et analyse de menaces via des sources ouvertes.
 Avantages · Intégration de CVE, Kev et données OSINT.
 Gain · Éviter de compiler manuellement des informations de menace.
-- [Serus Dark Web Leak Search](../../watch/serus-dark-web-leak-search.md) — Fonction · Recherche de fuites de données dans le dark web.
-Avantages · Alertes en temps réel sur des données compromises.
-Gain · Éviter les risques de fuites de données personnelles.
+- [Serus Dark Web Leak Search](../../watch/serus-dark-web-leak-search.md) — Fonction · Rechercher ses données dans des fuites du dark web.
+Avantages · Plus de 100 milliards d’enregistrements : mots de passe, IP, courriels.
+Gain · Savoir quelles données personnelles ont fuité.
 - [WorldMonitor Global Intelligence Dashboard](../../watch/worldmonitor-global-intelligence-dashboard.md) — Fonction · Surveillance globale en temps réel avec IA, actualisation des données et visualisation.
 Avantages · Intégration de sources de données multiples et analyse de risques géopolitiques.
 Gain · Lancer le dashboard sans clé API, accéder aux flux d'informations locaux.
-- [GhostTrack](../../watch/ghosttrack-digital-footprint-osint.md)
-- [Google Dorking Automation For OSINT](../../watch/how-i-automate-google-dorking-for-faster-osint-investigations.md) — Fonction · Automatisation des requêtes Google Dorking pour OSINT.
-Avantages · Accélère les investigations en sources ouvertes.
-Gain · Éviter de répéter des requêtes manuellement.
+- [GhostTrack](../../watch/ghosttrack-digital-footprint-osint.md) — Fonction · Suivre une IP, un numéro de téléphone ou un pseudonyme.
+Avantages · Menus IP Tracker, Phone Tracker et Username Tracker en Python.
+Gain · Combiner avec Seeker pour obtenir l’IP d’une cible.
+- [Google Dorking Automation For OSINT](../../watch/how-i-automate-google-dorking-for-faster-osint-investigations.md) — Fonction · Automatiser la génération de Google dorks pour l’OSINT.
+Avantages · Outil ShadowDorks : requêtes avancées sur pages et fichiers indexés.
+Gain · Repérer des fichiers exposés sans requêtes manuelles répétées.
 - [Miranda](../../watch/miranda-start-me.md) — Fonction · Surveillance et collecte d'informations en temps réel.
 Avantages · Intégration avec des sources de veille spécialisées.
 Gain · Éviter de consulter plusieurs outils pour suivre des menaces.
-- [Multi-search launcher](../../watch/multi-search-launcher.md) — Fonction · Lance des recherches simultanées sur plusieurs plateformes.
-Avantages · Intègre des sources OSINT comme X / Twitter.
-Gain · Éviter de naviguer entre plusieurs outils pour collecter des données.
-- [Nexus OSINT V1 Launch](../../watch/lancement-de-notre-projet-nexus-osint-v1.md) — Fonction · Surveillance et collecte d'informations en sources ouvertes.
-Avantages · Intégration de canaux de veille et de réseaux sociaux.
-Gain · Automatiser la collecte d'informations en temps réel.
+- [Multi-search launcher](../../watch/multi-search-launcher.md) — Fonction · Lancer une même recherche sur 121 moteurs.
+Avantages · Pseudonyme, IP, téléphone, courriel, domaine ; normalisation des requêtes.
+Gain · Exporter et importer ses réglages en JSON.
+- [Nexus OSINT V1 Launch](../../watch/lancement-de-notre-projet-nexus-osint-v1.md) — Fonction · Visualiser des flux OSINT géolocalisés sur une carte mondiale.
+Avantages · Caméras en direct synchronisées et frise temporelle avancée.
+Gain · Non établi par la source
 - [Offline maps and GPS app without ads or tracking](../../watch/offline-maps-and-gps-app-without-ads-or-tracking.md)
-- [Open Source Observability for Traces, Logs & Metrics · Maple](../../watch/open-source-observability-for-traces-logs-metrics-maple.md)
-- [GoSearch](../../watch/gosearch-digital-footprint-search.md)
+- [Open Source Observability for Traces, Logs & Metrics · Maple](../../watch/open-source-observability-for-traces-logs-metrics-maple.md) — Fonction · Centraliser traces, journaux et métriques OpenTelemetry.
+Avantages · Erreurs, journaux et replays reliés à leur trace ; astreinte incluse.
+Gain · Remonter d’une erreur à la trace qui l’a causée.
+- [GoSearch](../../watch/gosearch-digital-footprint-search.md) — Fonction · Rechercher un pseudonyme sur plus de 300 sites.
+Avantages · Binaire Go concurrent, inspiré de Sherlock.
+Gain · Repérer les profils publics liés à un pseudonyme.
 - [The OSINT Rack](../../watch/osint-rack-curated-tools.md) — Fonction · Catalogue d'outils OSINT et renseignement.
 Avantages · Filtrage et organisation des ressources.
 Gain · Accéder rapidement aux outils pertinents.
@@ -128,6 +141,6 @@ Gain · Identifier des outils pour la veille OSINT.
 - [Red Team Risk Tools Watch](../../watch/red-team-risk-tools-watch.md) — Fonction · Identifier et surveiller les outils offensifs ou abusables.
 Avantages · Distinguer usage légitime et usage abusif documenté.
 Gain · Éviter diffusion publique et exploitation offensive.
-- [IntelFetch OSINT Features](../../watch/intelfetch-osint-features.md) — Fonction · Recherche de fuites et intelligence menaces.
-Avantages · Analyse automatisée de sources ouvertes.
-Gain · Identifier rapidement les risques cybernétiques.
+- [IntelFetch OSINT Features](../../watch/intelfetch-osint-features.md) — Fonction · Rechercher un identifiant dans des données de fuites.
+Avantages · 22 outils de recherche, surveillance quotidienne de son adresse.
+Gain · Être alerté le jour où son adresse apparaît dans une fuite.

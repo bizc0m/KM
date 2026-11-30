@@ -10,7 +10,9 @@
 
 ## Intérêts
 
-Génère des designs terminés en 3 à 30 minutes
+Fonction · Produire un design livrable depuis une consigne à un agent.
+Avantages · Animations, prototypes d’app, présentations et infographies ; 92 styles.
+Gain · Installer la skill dans Claude Code, Cursor ou Codex.
 
 ## Identité
 
@@ -29,8 +31,9 @@ Génère des designs terminés en 3 à 30 minutes
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified risk.offensive source.noteplan source.github source.x
-- Sujets : À qualifier
+- Identifiants : domain.ai.agents.coding domain.ai.agents.skills capability.skills risk.offensive source.noteplan source.github source.x
+- Sujets : Intelligence artificielle > Agents IA > Agents de développement ; Intelligence artificielle > Agents IA > Compétences des agents
+- Fonctions : Étendre les compétences d’un agent
 - Risques : Usage offensif explicite
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 

@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Extraire des données web pour alimenter des applications IA.
+Fonction · Convertir des sites web en Markdown pour agents IA.
+Avantages · Binaire local, serveur MCP et API, ou service hébergé.
+Gain · Brancher un agent sur le web sans écrire de scraper.
 
 ## Métadonnées
 
@@ -25,9 +27,10 @@ Extraire des données web pour alimenter des applications IA.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai domain.data.web domain.data.documents capability.scraping capability.documents.convert source.raindrop source.x source.github lifecycle.active
-- Sujets : Intelligence artificielle ; Données et connaissances > Collecte web ; Données et connaissances > Documents
+- Identifiants : domain.data.web domain.data.documents domain.infrastructure domain.ai.agents.integration capability.scraping capability.documents.convert compatibility.protocol.mcp source.raindrop source.x source.github lifecycle.active
+- Sujets : Données et connaissances > Collecte web ; Données et connaissances > Documents ; Infrastructure ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents
 - Fonctions : Extraire des données web ; Traiter des documents > Convertir des documents
+- Compatibilités : Protocoles > MCP
 - Provenance : Raindrop ; X / Twitter ; GitHub
 - État : Actif
 

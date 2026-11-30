@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Parser des PDF, DOCX, XLSX, PPTX et images.
+Avantages · OCR intégré Tesseract, API standard pour serveurs OCR.
+Gain · Générer des captures d'écran, exporter en JSON/Markdown.
 
 ## Identité
 
@@ -31,8 +31,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified compatibility.language.python compatibility.format.pdf source.noteplan source.github source.x lifecycle.active
-- Sujets : À qualifier
+- Identifiants : domain.media.image domain.infrastructure domain.dev.desktop compatibility.language.python compatibility.format.pdf source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Images et graphisme ; Infrastructure ; Développement logiciel > Applications et interfaces de bureau
 - Compatibilités : Langages > Python ; Formats > PDF
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
@@ -41,6 +41,8 @@ Gain · Non établi par la source
 
 - https://github.com/run-llama/liteparse
 - https://x.com/i/status/2112820932800811503
+- https://github.com/user-attachments/assets/67830896-4705-4051-9bdd-aa2d88fbb63f
+- https://raw.githubusercontent.com/run-llama/liteparse/HEAD/README.md
 
 ## Traçabilité
 
@@ -73,3 +75,9 @@ Gain · Non établi par la source
 - Source : https://github.com/run-llama/liteparse
 - Analyse source : 2026-11-12T19:43:36.837Z
 - Relecture humaine : non ; les affirmations restent à vérifier dans la source.
+
+## Aperçus
+
+![liteparse-demo](https://github.com/user-attachments/assets/67830896-4705-4051-9bdd-aa2d88fbb63f)
+
+[Origine](https://raw.githubusercontent.com/run-llama/liteparse/HEAD/README.md)

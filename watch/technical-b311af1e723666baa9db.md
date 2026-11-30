@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Connecter et trader sur 100+ exchanges cryptos.
+Avantages · API unifiée avec support WebSocket et REST.
+Gain · Exécuter des ordres en temps réel via une seule interface.
 
 ## Identité
 

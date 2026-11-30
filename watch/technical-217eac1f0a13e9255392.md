@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Recenser des ressources de sécurité Android.
+Avantages · Analyseurs en ligne, publications, exploits et vulnérabilités.
+Gain · Trouver un outil d’analyse d’app Android par catégorie.
 
 ## Identité
 

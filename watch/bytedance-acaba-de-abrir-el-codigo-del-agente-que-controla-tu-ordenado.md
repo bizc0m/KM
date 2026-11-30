@@ -39,6 +39,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Agent IA pour surveillance et veille technologique.  
-Avantages · Analyse en temps réel des données d'entraînement.  
-Gain · Éviter les erreurs de configuration manuelle.
+Fonction · Contrôler un ordinateur par l’IA à partir de captures d’écran.
+Avantages · Exécution locale, sans API ni accès au DOM.
+Gain · Automatiser une app dépourvue d’API en langage naturel.

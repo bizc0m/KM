@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des vidéos de portraits avec plusieurs scènes.
+Avantages · Contrôle via des prompts personnalisés.
+Gain · Créer des vidéos sans montage manuel.
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.video domain.ai capability.generate.video source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.media.video domain.ai capability.generate.video capability.edit.video source.noteplan source.github source.x lifecycle.active
 - Sujets : Audio, vidéo et création > Vidéo ; Intelligence artificielle
-- Fonctions : Générer des contenus > Générer une vidéo
+- Fonctions : Générer des contenus > Générer une vidéo ; Monter une vidéo
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

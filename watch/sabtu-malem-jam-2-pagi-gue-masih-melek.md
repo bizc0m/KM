@@ -41,6 +41,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Surveille les publications de modèles LLM sur Twitter.  
-Avantages · Filtrer les mises à jour en temps réel sur les modèles.  
-Gain · Éviter de perdre des mises à jour clés sur les LLM.
+Fonction · Lister dix dépôts GitHub d’agents autonomes.
+Avantages · Étoiles et usage indiqués pour chaque dépôt.
+Gain · Non établi par la source

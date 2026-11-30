@@ -791,8 +791,10 @@
 | `watch-213-000-estrellas-en-github-md` | `213-000-estrellas-en-github.md` | outil | sensible |
 | `watch-un-skill-md-signe-google-chrome-pour-injecter-les-bonnes-pratiques-web-md` | `un-skill-md-signe-google-chrome-pour-injecter-les-bonnes-pratiques-web.md` | outil | sensible |
 | `watch-how-i-automate-google-dorking-for-faster-osint-investigations-md` | `how-i-automate-google-dorking-for-faster-osint-investigations.md` | outil | #ROUGE |
+| `watch-guide-claude-code-remotion-ia-boss-md` | `guide-claude-code-remotion-ia-boss.md` | outil | sensible |
 | `watch-guide-scrapegraph-ai-ia-boss-pdf-md` | `guide-scrapegraph-ai-ia-boss-pdf.md` | outil | sensible |
 | `watch-here-are-10-ai-video-editor-github-repos-worth-bookmarking-md` | `here-are-10-ai-video-editor-github-repos-worth-bookmarking.md` | outil | sensible |
+| `watch-ideogram-4-0-the-open-model-for-visual-intelligence-md` | `ideogram-4-0-the-open-model-for-visual-intelligence.md` | outil | sensible |
 | `watch-im-agent-claude-code-codex-opencode-ai-agent-md` | `im-agent-claude-code-codex-opencode-ai-agent.md` | outil | sensible |
 | `watch-acaban-de-darle-memoria-infinita-a-claude-codex-y-cursor-md` | `acaban-de-darle-memoria-infinita-a-claude-codex-y-cursor.md` | outil | sensible |
 | `watch-ahora-puedes-darle-memoria-infinita-a-claude-codex-y-cursor-md` | `ahora-puedes-darle-memoria-infinita-a-claude-codex-y-cursor.md` | outil | sensible |

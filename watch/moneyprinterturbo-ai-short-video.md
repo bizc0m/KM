@@ -65,3 +65,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : ajouter le signal X secondaire detecte dans Raindrop, deduplique vers le repo existant.
 - Risques : promotion d'automatisation de shorts ; classement reste `sensible`.
+
+## Intérêts
+
+Fonction · Générer une vidéo courte à partir d’un thème ou mot-clé.
+Avantages · Script, recherche d’images, sous-titres et musique générés automatiquement.
+Gain · Obtenir une vidéo HD sans monter les éléments soi-même.

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Détecte des vulnérabilités sans intervention humaine.  
-Avantages · Analyse automatisée des systèmes et codes.  
-Gain · Éviter les erreurs manuelles lors des tests de sécurité.
+Fonction · Recenser sept outils IA de cybersécurité.
+Avantages · PentestGPT, BurpGPT, Garak, Lakera Guard : offensif, défensif, LLM.
+Gain · Non établi par la source
 
 ## Métadonnées
 
@@ -27,8 +27,8 @@ Gain · Éviter les erreurs manuelles lors des tests de sécurité.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai domain.security.testing capability.security.pentest capability.security.vulnerabilities source.raindrop source.x lifecycle.active
-- Sujets : Intelligence artificielle ; Cybersécurité > Tests de sécurité
+- Identifiants : domain.security.testing domain.ai.llm capability.security.pentest capability.security.vulnerabilities source.raindrop source.x lifecycle.active
+- Sujets : Cybersécurité > Tests de sécurité ; Intelligence artificielle > Modèles de langage
 - Fonctions : Tester la sécurité ; Détecter des vulnérabilités
 - Provenance : Raindrop ; X / Twitter
 - État : Actif

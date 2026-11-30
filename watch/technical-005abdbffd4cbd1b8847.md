@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Insérer un filigrane invisible dans une image.
+Avantages · Méthode dwtDCT, sans besoin de l’image originale pour décoder.
+Gain · Marquer des images depuis Python ou la ligne de commande.
 
 ## Identité
 

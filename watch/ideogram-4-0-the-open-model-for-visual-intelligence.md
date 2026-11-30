@@ -2,15 +2,9 @@
 
 ## Type
 
-veille agents IA / automatisation.
+Veille Raindrop KM Monitor.
 
 ## Tags
-
-#agents, #automation
-
-## Appel canonique
-
-`watch:ideogram-4-0-the-open-model-for-visual-intelligence`
 
 ## Métadonnées
 
@@ -21,40 +15,28 @@ veille agents IA / automatisation.
 - Accès : À vérifier
 - Preuve : À vérifier
 
+
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents domain.media.image capability.automation
-- Sujets : Intelligence artificielle > Agents IA ; Audio, vidéo et création > Images et graphisme
-- Fonctions : Automatiser des actions
+- Identifiants : domain.media.image risk.sensitive
+- Sujets : Audio, vidéo et création > Images et graphisme
+- Risques : Risque signalé
 
 ## Sources
-- Source: [https://ideogram.ai](https://ideogram.ai)
-
-## Resume court
-
-Sert a suivre un outil d'automatisation ou d'agents IA.
-
-
-
-## Usage KM
-
-- Evaluer l'apport pour automatiser, orchestrer ou superviser des workflows agents.
+- Source : [https://ideogram.ai](https://ideogram.ai)
 
 ## A_VERIFIER
 
 - Verifier source, date, claims et conditions avant usage operationnel.
 
-## Relations
-
-- `watch:index`
-- `watch:ai-open-source-tools-watch`
-
-## Changelog
-
 ### v0.1 - 2026-06-26
 
-- Objectif: integrer le backlog Raindrop KM Monitor sans copier de contenu brut.
-- Fichiers touches: `watch/ideogram-4-0-the-open-model-for-visual-intelligence.md`, `watch/index.md`, `index.md`, `km/history.md`.
-- Risques: Risque sensible: exposition de donnees, secrets, comptes, traces personnelles, claims non verifies ou automatisations non cadrees.
-- Rollback possible: supprimer cette fiche et retirer les lignes d'index.
+- Objectif : integrer le backlog Raindrop KM Monitor sans copier de contenu brut.
+- Risques : Risque sensible : exposition de donnees, secrets, comptes, traces personnelles, claims non verifies ou automatisations non cadrees.
+
+## Intérêts
+
+Fonction · Générer et retoucher des images avec les modèles Ideogram.
+Avantages · Espace créatif, applications dédiées et API de génération.
+Gain · Intégrer génération et retouche d’images dans un produit.

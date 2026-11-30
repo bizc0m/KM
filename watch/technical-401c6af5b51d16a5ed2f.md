@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Automate le navigateur via des commandes CLI pour les agents AI.
+Avantages · Capture la page en texte compact avec des références d'éléments.
+Gain · Interagir directement sur les éléments via leurs références sans interface graphique.
 
 ## Identité
 

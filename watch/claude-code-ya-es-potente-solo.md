@@ -39,6 +39,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Analyse et exécute du code en temps réel.  
-Avantages · Intégre des connaissances en développement avancé.  
-Gain · Éviter les erreurs de syntaxe et de logique.
+Fonction · Coordonner un essaim d’agents autour de Claude Code.
+Avantages · Plus de 100 agents spécialisés, mémoire persistante avec RAG.
+Gain · Ajouter l’orchestration sans changer l’usage de Claude Code.

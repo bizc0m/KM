@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Lire des vidéos et musiques avec des sous-titres et listes de lecture.
+Avantages · Support avancé pour les gestes et la barre tactile.
+Gain · Configurer rapidement l'interface et les contrôles.
 
 ## Identité
 

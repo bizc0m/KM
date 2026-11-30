@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Évalue la qualité vidéo en séparant aspects esthétique et technique.
+Avantages · Prédit des scores fusionnés via des normes ITU.
+Gain · Comparer rapidement une vidéo à des bases de données existantes.
 
 ## Identité
 

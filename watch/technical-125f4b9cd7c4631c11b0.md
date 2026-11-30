@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Filtrer des QuerySets via des paramètres URL.
+Avantages · Intégration avec Django et Django REST Framework.
+Gain · Réduire le code pour gérer des filtres dynamiques.
 
 ## Identité
 

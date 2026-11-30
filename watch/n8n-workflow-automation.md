@@ -10,9 +10,9 @@ Veille outil / automatisation workflows.
 
 ## Intérêts
 
-Fonction · Créer et exécuter des workflows et agents AI.  
-Avantages · Intégrations 1500+ et modèles prêts à l'emploi.  
-Gain · Déployer des tâches sans coder, via un canvas visuel.
+Fonction · Automatiser des processus et agents IA visuellement ou en code.
+Avantages · Auto-hébergé ou cloud, plus de 400 intégrations.
+Gain · Changer de fournisseur de modèle sans refaire l’automatisation.
 
 ## Métadonnées
 

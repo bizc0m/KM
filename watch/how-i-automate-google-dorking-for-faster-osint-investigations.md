@@ -41,6 +41,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Automatisation des requêtes Google Dorking pour OSINT.  
-Avantages · Accélère les investigations en sources ouvertes.  
-Gain · Éviter de répéter des requêtes manuellement.
+Fonction · Automatiser la génération de Google dorks pour l’OSINT.
+Avantages · Outil ShadowDorks : requêtes avancées sur pages et fichiers indexés.
+Gain · Repérer des fichiers exposés sans requêtes manuelles répétées.

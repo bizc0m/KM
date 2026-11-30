@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Exécute un modèle de 2,78万亿 paramètres sur CPU.
+Avantages · Charge le modèle en 8,24 GB sans GPU.
+Gain · Génère du texte en 26 secondes avec 8 GB de RAM.
 
 ## Identité
 

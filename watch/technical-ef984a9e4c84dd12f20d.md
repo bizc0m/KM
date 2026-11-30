@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des animations avec GSAP, timelines, ScrollTrigger, plugins.
+Avantages · Documentation et exemples pour chaque module GSAP.
+Gain · Créer des animations sans erreur, sans configuration complexe.
 
 ## Identité
 

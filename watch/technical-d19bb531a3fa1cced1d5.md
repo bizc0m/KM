@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Outils de finetuning et inférence pour CogView4 et CogVideoX.
+Avantages · Optimisation du training avec caching et mémoire efficace.
+Gain · Déployer modèles via CLI, API ou interface Gradio.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.dev domain.media.image source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.dev domain.media.image compatibility.interface.terminal source.noteplan source.github source.x lifecycle.active
 - Sujets : Développement logiciel ; Audio, vidéo et création > Images et graphisme
+- Compatibilités : Interfaces > Terminal
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

@@ -46,9 +46,9 @@ Veille Raindrop KM Monitor / utilitaire macOS open source pour controle avance d
 
 ## Intérêts
 
-Fonction · Gère les affichages macOS avec scaling, ajustements de couleur et contrôle DDC.  
-Avantages · Support HDR/XDR, 3D LUTs, gestion des écrans virtuels et PIP.  
-Gain · Configurer les displays sans débrancher, ajuster la luminosité en logiciel.
+Fonction · Régler finement les écrans connectés à un Mac.
+Avantages · Mise à l’échelle HiDPI, LUT 3D, luminosité XDR/HDR, écrans virtuels.
+Gain · Piloter un écran externe par DDC ou HDMI-CEC.
 
 ## Aperçus
 

@@ -57,3 +57,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : integrer `AutoResearchClaw` comme agent de recherche autonome.
 - Risques : generation de claims scientifiques, couts API, execution d'experiences, citations et publication non verifiee.
+
+## Intérêts
+
+Fonction · Produire un article de recherche à partir d’une idée.
+Avantages · Agents d’expérience spécialisés : physique, biologie, statistiques.
+Gain · Rédiger un article avec ou sans copilotage humain.

@@ -41,6 +41,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Surveillance des notes et modèles LLM.  
-Avantages · Intégration avec des outils de veille.  
-Gain · Automatiser la gestion des modèles LLM.
+Fonction · Discuter avec ses documents et générer des podcasts.
+Avantages · Open source, exécution locale, choix du modèle IA.
+Gain · Remplacer NotebookLM sans abonnement ni envoi de données.

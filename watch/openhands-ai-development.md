@@ -54,9 +54,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Gère des agents de développement sur des backends locaux ou distants.  
-Avantages · Intègre des outils comme GitHub, Slack et Notion.  
-Gain · Lancer des tâches automatiques sans configuration complexe.
+Fonction · Héberger un centre de contrôle pour agents de code.
+Avantages · Compatible OpenHands, Claude Code, Codex, Gemini et agents ACP.
+Gain · Automatiser rapports Slack et découpage d’issues GitHub en tâches.
 
 ## Aperçus
 

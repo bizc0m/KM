@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Gère les mises à jour des templates Obsidian.
+Avantages · Distingue fichiers modifiés et non modifiés.
+Gain · Éviter de perdre les modifications lors des mises à jour.
 
 ## Identité
 

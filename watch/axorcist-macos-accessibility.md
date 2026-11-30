@@ -55,6 +55,6 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Interroger, cliquer et inspecter l'interface d'applications macOS.  
-Avantages · API type-safe, recherche flexible et gestion d'attributs.  
-Gain · Exécuter des actions sans code complexe, gagner du temps.
+Fonction · Piloter l’interface des apps macOS via l’accessibilité en Swift.
+Avantages · Requêtes chaînables et approximatives pour lire, cliquer, inspecter.
+Gain · Automatiser ou tester une app macOS depuis Swift ou CLI.

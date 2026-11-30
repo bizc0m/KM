@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Routage en temps réel des flux via MCP.  
-Avantages · Optimisation des trajectoires par IA.  
-Gain · Éviter les blocages sans intervention humaine.
+Fonction · Recenser 20 systèmes JEV de décision pour agents IA.
+Avantages · Routage de modèles, compression du contexte, revue de code, données d’entraînement.
+Gain · Non établi par la source
 
 ## Métadonnées
 

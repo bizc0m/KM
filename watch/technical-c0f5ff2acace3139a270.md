@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère un schéma OpenAPI 3 pour Django REST framework.
+Avantages · Support des serializers imbriqués et des extensions.
+Gain · Configurer l'API en quelques lignes pour générer le schema.
 
 ## Identité
 

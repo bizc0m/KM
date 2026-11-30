@@ -49,3 +49,9 @@
 ### v0.1 - 2026-09-09
 
 - Objectif: creer la fiche individuelle depuis l'archive NotePlan 2026.
+
+## Intérêts
+
+Fonction · Retoucher une vidéo par instruction en langage naturel.
+Avantages · Encodeur MLLM et DiT vidéo, guidage par image de référence.
+Gain · Remplacer, ajouter ou retirer un objet dans une vidéo.

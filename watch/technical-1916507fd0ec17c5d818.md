@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Poste, répondez, recherchez des tweets.  
-Avantages · Approbation requise pour chaque écriture.  
-Gain · Lancer des tâches sans configuration complexe.
+Fonction · Rechercher, exporter et publier sur X depuis OpenClaw.
+Avantages · Chaque écriture attend une approbation ; données via Xquik.
+Gain · Exporter les abonnés d’un compte X depuis l’assistant.
 
 ## Métadonnées
 

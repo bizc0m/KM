@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Exécuter des modèles LLM localement via un fichier unique.
+Avantages · Intégration de llama.cpp et Cosmopolitan Libc.
+Gain · Lancer un modèle sans installation, sur divers systèmes.
 
 ## Identité
 

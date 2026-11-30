@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Installer les bonnes pratiques Remotion pour agents de code.
+Avantages · Compatible Claude Code, Codex, Cursor, Kimi Code et OpenCode.
+Gain · Ajouter les skills Remotion à un projet en une commande.
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.coding domain.ai.agents.skills domain.dev domain.media.video domain.data.organization capability.skills source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.ai.agents.coding domain.ai.agents.skills domain.dev domain.media.video domain.data.organization capability.skills capability.code.assist source.noteplan source.github source.x lifecycle.active
 - Sujets : Intelligence artificielle > Agents IA > Agents de développement ; Intelligence artificielle > Agents IA > Compétences des agents ; Développement logiciel ; Audio, vidéo et création > Vidéo ; Données et connaissances > Organisation du travail
-- Fonctions : Étendre les compétences d’un agent
+- Fonctions : Étendre les compétences d’un agent ; Assister le développement
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

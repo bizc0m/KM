@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Analyse des emails et usernames pour extraire des données.
+Fonction · Vérifier l’inscription d’une adresse ou d’un pseudonyme sur des sites.
+Avantages · Plus de 210 sites pour courriels, plus de 2510 pour pseudonymes.
+Gain · Non établi par la source
 
 ## Métadonnées
 

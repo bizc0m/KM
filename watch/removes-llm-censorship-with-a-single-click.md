@@ -41,6 +41,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Désactive la censure des modèles LLM en un clic.  
-Avantages · Permet l'accès à des contenus filtrés.  
-Gain · Éviter les restrictions de contenu sans configuration.
+Fonction · Retirer les refus d’un LLM au niveau des poids.
+Avantages · Analyse SVD et différence de moyennes, sans réentraînement.
+Gain · Tester plus de 100 modèles Hugging Face via Gradio.

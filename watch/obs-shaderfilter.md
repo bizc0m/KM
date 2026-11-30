@@ -52,6 +52,6 @@
 
 ## Intérêts
 
-Fonction · Applique des shaders HLSL aux sources OBS.  
-Avantages · Paramètres dynamiques avec annotations.  
-Gain · Éviter de coder un vertex shader complet.
+Fonction · Appliquer ses propres shaders aux sources OBS Studio.
+Avantages · Effets simples, comme ombres portées, écrits en code shader.
+Gain · Ajouter un effet visuel à une source sans autre logiciel.

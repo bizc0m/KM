@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Lister les serveurs MCP disponibles pour les clients MCP.
+Avantages · Registre officiel du protocole avec API publique.
+Gain · Publier son serveur MCP dans le registre.
 
 ## Identité
 

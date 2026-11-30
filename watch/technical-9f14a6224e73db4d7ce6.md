@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Server WSGI pour applications Python.
+Avantages · Support ASGI, HTTP/2 et Dirty Arbiters.
+Gain · Déployer des apps web avec gestion de workers.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.infrastructure compatibility.language.python source.noteplan source.github source.x lifecycle.active
 - Sujets : Infrastructure
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

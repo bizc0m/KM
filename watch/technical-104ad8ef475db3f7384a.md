@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécute des trades sur des marchés de prédictions sportives et esports.  
-Avantages · Intègre un moteur d'exécution partagé avec des contrôles de risque.  
-Gain · Lancer des trades en mode simulation avant de déployer en live.
+Fonction · Cartographier des stratégies de trading pour Better Fan.
+Avantages · Moteur partagé avec Predict.fun et Polymarket ; adaptateur non branché.
+Gain · Non établi par la source
 
 ## Métadonnées
 

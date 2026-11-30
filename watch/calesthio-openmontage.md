@@ -55,3 +55,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : integrer le backlog Raindrop KM Monitor sans copier de contenu brut.
 - Risques : Risque sensible : exposition de donnees, secrets, comptes, traces personnelles, claims non verifies ou automatisations non cadrees.
+
+## Intérêts
+
+Fonction · Produire des vidéos avec un assistant de code IA.
+Avantages · Recherche, script, génération d’éléments, montage et composition finale.
+Gain · Décrire une vidéo en langage naturel et obtenir le montage.

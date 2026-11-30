@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Intégrer Capsolver dans des frameworks web.
+Avantages · Configurer Capsolver via clé API sans téléchargement.
+Gain · Automatiser la résolution de CAPTCHA sans paramétrage complexe.
 
 ## Identité
 

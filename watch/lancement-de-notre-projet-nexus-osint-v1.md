@@ -41,6 +41,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Surveillance et collecte d'informations en sources ouvertes.  
-Avantages · Intégration de canaux de veille et de réseaux sociaux.  
-Gain · Automatiser la collecte d'informations en temps réel.
+Fonction · Visualiser des flux OSINT géolocalisés sur une carte mondiale.
+Avantages · Caméras en direct synchronisées et frise temporelle avancée.
+Gain · Non établi par la source

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Envoie d'e-mails, reconnaissance optique de texte, recherche YouTube, gestion de tâches.  
-Avantages · Intégration d'API pour les nouvelles dynamiques.  
-Gain · Lancer des tâches sans interface graphique.
+Fonction · Commander un assistant Python à la voix.
+Avantages · Reconnaissance vocale, synthèse pyttsx3, Wikipedia, navigateur, courriel.
+Gain · Non établi par la source
 
 ## Métadonnées
 
@@ -27,8 +27,8 @@ Gain · Lancer des tâches sans interface graphique.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.audio domain.media.video domain.science.weather domain.communication.messaging capability.forecast compatibility.language.python source.noteplan source.x source.github lifecycle.active
-- Sujets : Audio, vidéo et création > Audio ; Audio, vidéo et création > Vidéo ; Sciences et prévision > Prévisions météorologiques ; Communication et publication > Messagerie
+- Identifiants : domain.media.audio domain.media.video domain.science.weather capability.forecast compatibility.language.python source.noteplan source.x source.github lifecycle.active
+- Sujets : Audio, vidéo et création > Audio ; Audio, vidéo et création > Vidéo ; Sciences et prévision > Prévisions météorologiques
 - Fonctions : Prévoir des mesures
 - Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; X / Twitter ; GitHub

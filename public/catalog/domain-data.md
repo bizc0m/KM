@@ -1,27 +1,54 @@
 # Données et connaissances
 
-- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md)
-- [Crawlab](../../watch/technical-6056740628cf01a1e192.md)
-- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md)
-- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md)
-- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md)
-- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md)
-- [scrapy-playwright](../../watch/technical-2e317194feb446319292.md)
-- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md)
-- [trafilatura](../../watch/technical-aa8ca5206f8b696337e9.md)
-- [deep_research_from_scratch](../../watch/technical-c6da3fadca4d3b47a86c.md)
-- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md)
+- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md) — Fonction · Génère un système de connaissances personnalisé via un dialogue.
+Avantages · Structure de dossiers, fichiers et pipelines adaptés à votre domaine.
+Gain · Créer des notes, des templates et des hooks sans configuration manuelle.
+- [Crawlab](../../watch/technical-6056740628cf01a1e192.md) — Fonction · Gestion de spiders via interface web.
+Avantages · Support multi-langues et frameworks.
+Gain · Lancer des tâches sans configuration MongoDB.
+- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md) — Fonction · Extraire des données et automatiser des tâches web.
+Avantages · Gère HTTP, Puppeteer, Playwright et proxy.
+Gain · Lancer des crawlers sans config complexe.
+- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Extraire des données structurées ou contrôler un navigateur.
+Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md) — Fonction · Automatiser des actions sur le navigateur.
+Avantages · Intégration avec NotePlan et GitHub.
+Gain · Exécuter des tâches sans interface graphique.
+- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md) — Fonction · Donner une mémoire persistante aux agents de code via Obsidian.
+Avantages · Coffre Obsidian prêt, crochets Claude Code, Codex CLI, Gemini CLI.
+Gain · Reprendre une session sans réexpliquer objectifs et décisions.
+- [scrapy-playwright](../../watch/technical-2e317194feb446319292.md) — Fonction · Gère les requêtes avec Playwright dans Scrapy.
+Avantages · Traite les pages nécessitant JavaScript.
+Gain · Éviter d'implémenter manuellement le rendu.
+- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md) — Fonction · Crawler et scraper web en Rust avec rendu JavaScript.
+Avantages · Streaming en temps réel et gestion de proxies intégrée.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [trafilatura](../../watch/technical-aa8ca5206f8b696337e9.md) — Fonction · Extraire texte et métadonnées depuis le Web.
+Avantages · Reconnaissance de headers, footers et boilerplate.
+Gain · Exporter en JSON, CSV ou HTML sans manipulation manuelle.
+- [deep_research_from_scratch](../../watch/technical-c6da3fadca4d3b47a86c.md) — Fonction · Créer un système de recherche approfondie avec agent.
+Avantages · Intégration de serveurs MCP et outils de recherche externes.
+Gain · Exécuter des recherches parallèles avec coordination d'agents.
+- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md) — Fonction · Recherche automatisée avec LLM pour rapports cités.
+Avantages · Filtrage contextuel Jev plus pertinent.
+Gain · Générer images inline avec Gemini pour visuels.
 - [mcp-retrieval](../../watch/technical-91de4f59eb790e03de9e.md)
 - [mcp-webresearch](../../watch/technical-6b0d6844a1825aa4d5da.md)
 - [research-mcp](../../watch/technical-ffc05a5b982c09b92791.md)
 - [oxylabs/web-api-mcp](../../watch/technical-4d03aa0eeecb3abfcbad.md)
-- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md)
+- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md) — Fonction · Installer les bonnes pratiques Remotion pour agents de code.
+Avantages · Compatible Claude Code, Codex, Cursor, Kimi Code et OpenCode.
+Gain · Ajouter les skills Remotion à un projet en une commande.
 - [scrapecreators-cli](../../watch/technical-fcf0bfc48ab0ce73e30a.md)
 - [supermetry](../../watch/technical-9393728b99ba6f234816.md)
 - [uv](../../watch/technical-30e283a9b3f70e35d81a.md)
 - [web-scout-mcp](../../watch/technical-e54359e32dffb4db43b7.md)
 - [yt-dlp](../../watch/technical-511a5089717fad8aad51.md)
 - [SideNotes](../../watch/technical-863adbb8c03ef3ea3d6b.md)
+- [agency-agents](../../watch/technical-1e83b6596b947b071d50.md) — Fonction · Installer des personas d’agents IA dans ses outils de code.
+Avantages · Catalogue filtrable par division, registre local des installations.
+Gain · Déployer un persona vers chaque outil depuis une app native.
 - [ani-cli](../../watch/technical-2993f5bd5143a68eff85.md) — Fonction · CLI pour parcourir et visionner des anime via hianime.
 Avantages · Scrapes hianime pour accéder aux épisodes.
 Gain · Lancer des séances de visionnage sans navigateur.
@@ -43,7 +70,9 @@ Gain · Générer rapports PDF, optimiser pour plateformes spécifiques en 60 se
 - [Grok Build](../../watch/technical-cc7d258f82fc4f055019.md) — Fonction · Terminal basé sur AI pour coder, exécuter, gérer des tâches.
 Avantages · Interface TUI interactive, gestion de projets, outils intégrés.
 Gain · Lancer des tâches sans interface graphique, gérer des projets complexes.
-- [huashu-md-html](../../watch/technical-02e627709adedd541e23.md) — Convertir des fichiers vers markdown et générer des html ou docx.
+- [huashu-md-html](../../watch/technical-02e627709adedd541e23.md) — Fonction · Convertir tout fichier en Markdown, puis en HTML ou DOCX.
+Avantages · Basé sur markitdown, Pandoc et trafilatura ; quatre thèmes HTML.
+Gain · Produire un DOCX éditorial depuis du Markdown en une commande.
 - [LangChain](../../watch/technical-c5a32632e586ab2c7c9c.md) — Crée des agents capables de planifier et d'utiliser des sous-agents pour des tâches complexes.
 - [maigret](../../watch/technical-6d84c860baa5311d1e0f.md) — Recherche d'informations sur un utilisateur via des sites web.
 - [markdown-to-image](../../watch/technical-10eda570000d9c7eeda1.md) — Fonction · Convertir Markdown en images pour réseaux sociaux.
@@ -75,7 +104,9 @@ Gain · Éviter de scraper manuellement les pages.
 - [posy](../../watch/technical-eb37530b4bcfa1e9bde8.md) — Fonction · Installer Python et gérer les dépendances.
 Avantages · Utilise un résolveur basé sur PubGrub.
 Gain · Lancer des scripts sans installer Python.
-- [TikTok-User-Info-Scraper](../../watch/technical-0a0ff4b87cf292fe8c93.md) — Récupère des données utilisateur TikTok sans connexion.
+- [TikTok-User-Info-Scraper](../../watch/technical-0a0ff4b87cf292fe8c93.md) — Fonction · Récupérer les informations publiques d’un compte TikTok.
+Avantages · Sans connexion ni clé d’API ; abonnés, vidéos, mentions j’aime.
+Gain · Non établi par la source
 - [Uscrapper Vanta](../../watch/technical-9068e1e4bc2dea6a7322.md) — Fonction · Extraire emails, liens, noms, géolocations, numéros.
 Avantages · Crawl et scrape dans le même domaine.
 Gain · Générer un rapport pour analyser les données.
@@ -91,18 +122,21 @@ Gain · Analyser rapidement un IP sans interface graphique.
 - [Coolify](../../watch/technical-d9575f3020769f3b284b.md) — Fonction · Déployer des apps, bases de données et services sur des serveurs.
 Avantages · Support Git, Docker, Nixpacks et plus de 360 services prêts à l'emploi.
 Gain · Lancer des déploiements sans configuration complexe.
-- [H4X-Tools](../../watch/technical-2005809e9644ca2d23ec.md) — Fonction · Extraire des données depuis GitHub, Twitter, NotePlan.
-Avantages · Gère les avertissements et améliore le scraping Git.
-Gain · Lancer l'extraction sans configuration complexe.
+- [H4X-Tools](../../watch/technical-2005809e9644ca2d23ec.md) — Fonction · Obtenir géolocalisation et informations réseau d’une adresse IP.
+Avantages · Données ASN, géolocalisation, opérateur mobile et détection d’anonymisation.
+Gain · Non établi par la source
 - [Catalogue d'applications open-source pour workflows SaaS](../../watch/technical-d757b4c5c60f5bd16d56.md) — Fonction · Catalogue d'applications open-source pour workflows créatifs et SaaS.
 Avantages · Comparaisons honnêtes et projets étudiés pour remplacer des outils payants.
 Gain · Lancer des tâches sans abonnement, utiliser des outils libres.
+- [uciwebauth](../../watch/technical-05f2d81f059f3b669d94.md) — Fonction · Non établi par la source
+Avantages · Bibliothèque Python : WebAuth, annuaire LDAP, Active Directory.
+Gain · Non établi par la source
 - [OpenOSINT](../../watch/technical-0be614d8a1eb180e4b8a.md) — Fonction · Orchestre des recherches OSINT avec modèle LLM.
 Avantages · Génère rapport structuré à partir de sources ouvertes.
 Gain · Éviter de compiler manuellement des informations.
-- [Plausible Analytics](../../watch/technical-1322cd90adeb08627ff0.md) — Fonction · Suivi de trafic web sans cookies.
-Avantages · Conformité GDPR, CCPA et PECR.
-Gain · Analyser le trafic sans collecte de données personnelles.
+- [Plausible Analytics](../../watch/technical-1322cd90adeb08627ff0.md) — Fonction · Mesurer l’audience d’un site web sans cookies.
+Avantages · Conforme GDPR, script léger, hébergé dans l’UE ou auto-hébergé.
+Gain · Remplacer Google Analytics sans bannière de cookies.
 - [SeekerClaw](../../watch/technical-6a7363072642ee3e6fc9.md) — Contrôle des appareils Android via un agent AI en temps réel
 - [Stirling PDF](../../watch/technical-6b15eaf11d9b70cfb83f.md) — Fonction · Editer, signer, rediger, convertir PDF localement ou en ligne.
 Avantages · Outils de traitement PDF sans dépendance externe.
@@ -111,9 +145,9 @@ Gain · Automatiser workflows sans coder via interface graphique.
 Avantages · Gère les tâches sans connexion internet.
 Gain · Éviter de synchroniser avec des services en ligne.
 - [camofox-browser](../../watch/technical-05a714c23543244771cf.md) — Piloter un navigateur headless pour les tâches web des agents.
-- [H4X-Tools](../../watch/technical-1805682cce69c18558d8.md) — Fonction · Scrapes Instagram, effectue des recherches web, analyse des numéros de téléphone.
-Avantages · Modes authentifiés et anonymes, export en formats multiples.
-Gain · Lancer des tâches sans connexion, récupérer des données sans interface.
+- [H4X-Tools](../../watch/technical-1805682cce69c18558d8.md) — Fonction · Mener OSINT et reconnaissance depuis le terminal.
+Avantages · Boîte à outils modulaire Python : Instagram, recherche, collecte.
+Gain · Non établi par la source
 - [Open-Pomelli](../../watch/technical-e9402eee8021703f0e94.md) — Fonction · Analyse de site pour créer un Brand DNA et des créations on-brand.
 Avantages · Génération d'assets en 8 formats avec paramètres prédéfinis.
 Gain · Créer des vidéos animées directement depuis les assets générés.
@@ -126,7 +160,9 @@ Gain · Éviter de réexpliquer le contexte à chaque nouvelle session.
 - [Éditeur de propriétés de note (Frontmatter) - NotePlan](../../watch/technical-52638d59170c3cd934c2.md) — Fonction · Modifier les propriétés des notes sans modifier le frontmatter.
 Avantages · Accès direct aux métadonnées des notes.
 Gain · Éviter de modifier le contenu principal des notes.
-- [Firecrawl](../../watch/technical-08ba60d0377016e9eb0a.md) — Extraire des données web pour alimenter des applications IA.
+- [Firecrawl](../../watch/technical-08ba60d0377016e9eb0a.md) — Fonction · Convertir des sites web en Markdown pour agents IA.
+Avantages · Binaire local, serveur MCP et API, ou service hébergé.
+Gain · Brancher un agent sur le web sans écrire de scraper.
 - [Hister](../../watch/technical-ef6994e092dfd931bb79.md) — Fonction · Rechercher et stocker des contenus web de manière privée.
 Avantages · Indexation et organisation des ressources web.
 Gain · Accéder rapidement à des informations sans partage.
@@ -153,22 +189,22 @@ Gain · Visualiser les tâches sans outil externe.
 Avantages · Organisation des idées en style conversationnel.
 Gain · Éviter de structurer manuellement les notes.
 - [Superpowers](../../watch/technical-56f27bb0e80ff344bf72.md) — Facilite la planification et la révision du code avec un workflow structuré.
-- [Agent Skills Library](../../watch/agent-skills-library.md) — Fonction · Catalogue de compétences réutilisables pour agents.
-Avantages · Organise et classe des compétences IA.
-Gain · Réutiliser des prompts pour accélérer le développement.
+- [Agent Skills Library](../../watch/agent-skills-library.md) — Fonction · Rechercher et installer des skills pour ChatGPT et Claude.
+Avantages · Skills officielles classées par éditeur : Microsoft, Anthropic, AWS.
+Gain · Équiper un assistant d’une skill en un clic.
 - [Type For Obsidian Quick Capture](../../watch/type-for-obsidian-quick-capture.md) — Fonction · Capturer des notes dans Obsidian.
 Avantages · Intégration directe avec Obsidian.
 Gain · Éviter de saisir manuellement les notes.
-- [Kata Tracker Local-First Issue Tracker](../../watch/kata-tracker-local-first-issue-tracker.md) — Fonction · Suivi local des tâches et problèmes pour agents de code.
-Avantages · Gestion des projets sans dépendance réseau.
-Gain · Éviter la perte de données en cas de déconnexion.
+- [Kata Tracker Local-First Issue Tracker](../../watch/kata-tracker-local-first-issue-tracker.md) — Fonction · Suivre des tickets en local pour humains et agents.
+Avantages · Gestionnaire de tickets léger et local d’abord.
+Gain · Non établi par la source
 - [Awesome AI Companion](../../watch/awesome-ai-companion.md)
-- [Firecrawl PDF Inspector](../../watch/firecrawl-pdf-inspector.md) — Fonction · Analyse et extraction de texte de PDF avec détection de type.
-Avantages · Découvre automatiquement les PDF textuels ou numérisés.
-Gain · Éviter l'OCR inutile pour 54% des PDF sans perte de temps.
-- [Aliens Eye AI OSINT Platform](../../watch/aliens-eye-ai-osint-platform.md) — Fonction · Analyse d'empreintes numériques via IA.
-Avantages · Détection de risques de confidentialité.
-Gain · Éviter les fuites d'informations sensibles.
+- [Firecrawl PDF Inspector](../../watch/firecrawl-pdf-inspector.md) — Fonction · Classer les PDF et en extraire le texte en Markdown.
+Avantages · Détection texte ou scan en 10 à 50 ms, sans OCR.
+Gain · Éviter l’OCR payant pour les PDF déjà textuels.
+- [Aliens Eye AI OSINT Platform](../../watch/aliens-eye-ai-osint-platform.md) — Fonction · Rechercher un pseudonyme sur plus de 840 plateformes.
+Avantages · Apprentissage automatique et 25 signaux pour un niveau de confiance.
+Gain · Estimer si deux profils appartiennent à la même personne.
 - [Internet Scraping GitHub Repos Ecommartinez](../../watch/internet-scraping-github-repos-ecommartinez.md) — Fonction · Extraire des données de repos GitHub via internet.
 Avantages · Accès à des informations techniques et de veille.
 Gain · Éviter de rechercher manuellement des données GitHub.
@@ -194,7 +230,9 @@ Gain · Accéder rapidement aux outils pertinents.
 Avantages · Filtrer les données par projet ou requête.
 Gain · Comparer les coûts sans lancer un serveur.
 - [AI Open Source Tools Inventory](../../watch/ai-open-source-tools-inventory.md)
-- [AutoResearchClaw](../../watch/autoresearchclaw-autonomous-research.md)
+- [AutoResearchClaw](../../watch/autoresearchclaw-autonomous-research.md) — Fonction · Produire un article de recherche à partir d’une idée.
+Avantages · Agents d’expérience spécialisés : physique, biologie, statistiques.
+Gain · Rédiger un article avec ou sans copilotage humain.
 - [Inspiration Competitors Tools Watch](../../watch/inspiration-competitors-tools-watch.md) — Fonction · Centraliser les sites inspirants, concurrents et outils utiles.
 Avantages · Identifier les patterns, risques et opportunités d'intégration.
 Gain · Éviter la copie, analyser sans reproduire les identités visuelles.
@@ -204,13 +242,15 @@ Gain · Éviter l'interface addictive de X pour veille.
 - [Vibe Shit](../../watch/vibeshit-vibe-coding-directory.md) — Fonction · Identifier des outils IA, agents et projets open source.
 Avantages · Suivre les tendances sans dépendre exclusivement de GitHub.
 Gain · Éviter de rechercher manuellement des ressources inspirantes.
-- [Free Open Source Apps List](../../watch/free-open-source-apps-list-sn0wbrave.md)
+- [Free Open Source Apps List](../../watch/free-open-source-apps-list-sn0wbrave.md) — Fonction · Recenser les meilleures applications gratuites pour ordinateur.
+Avantages · Projet open source, liste mise à jour en continu.
+Gain · Non établi par la source
 - [GitHub Digital Life Topic](../../watch/github-digital-life-topic.md) — Fonction · Suivi des sujets GitHub liés à la vie numérique.
 Avantages · Filtrage des contenus en fonction des tags.
 Gain · Accéder rapidement aux ressources curatrices.
-- [NotePlan MCP Server](../../watch/noteplan-mcp-server.md) — Fonction · Connecte NotePlan à MCP pour notes, tâches et calendrier.
-Avantages · Intégration avec protocole MCP et outils IA.
-Gain · Automatiser transferts et synchronisations entre outils.
+- [NotePlan MCP Server](../../watch/noteplan-mcp-server.md) — Fonction · Connecter NotePlan à Claude, ChatGPT ou Codex via MCP.
+Avantages · Connecteur intégré à NotePlan, mis à jour avec l’app.
+Gain · Gérer notes, tâches et calendrier par conversation.
 - [Notion](../../watch/notion-les-7-docs-avant-de-coder-avec-ia.md) — Fonction · Structurer les 7 documents clés avant le développement IA.
 Avantages · Centraliser les besoins, données et contraintes du projet.
 Gain · Éviter les retours en arrière, accélérer la phase de préparation.

@@ -39,6 +39,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Suivi et analyse des tendances en intelligence artificielle.  
-Avantages · Collecte et organisation de connaissances spécialisées.  
-Gain · Accéder rapidement aux informations vérifiées et structurées.
+Fonction · Apprendre l’ingénierie de l’IA depuis zéro.
+Avantages · 435 leçons en Python, TypeScript et Rust, avec exercices.
+Gain · Pratiquer agents, LLM et MCP leçon par leçon.

@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Contrôle audio et apps via le Car Thing.
+Avantages · Gestion des boutons et paramètres via interface.
+Gain · Lancer des tâches sans config complexe.
 
 ## Identité
 

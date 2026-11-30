@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Coordonner 100+ agents via plusieurs topologies.  
-Avantages · Gérer des agents spécialisés en développement.  
-Gain · Lancer des tâches sans configuration complexe.
+Fonction · Coordonner un essaim d’agents autour de Claude Code.
+Avantages · Plus de 100 agents spécialisés, mémoire persistante avec RAG.
+Gain · Ajouter l’orchestration sans changer l’usage de Claude Code.
 
 ## Métadonnées
 
@@ -27,9 +27,9 @@ Gain · Lancer des tâches sans configuration complexe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.coding domain.ai.agents.orchestration domain.dev capability.automation.orchestrate source.raindrop source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA > Agents de développement ; Intelligence artificielle > Agents IA > Orchestration des agents ; Développement logiciel
-- Fonctions : Automatiser des actions > Coordonner des agents
+- Identifiants : domain.ai.agents.coding domain.ai.agents.orchestration domain.dev domain.ai.agents.memory capability.automation.orchestrate capability.memory source.raindrop source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Agents de développement ; Intelligence artificielle > Agents IA > Orchestration des agents ; Développement logiciel ; Intelligence artificielle > Agents IA > Mémoire des agents
+- Fonctions : Automatiser des actions > Coordonner des agents ; Conserver le contexte
 - Provenance : Raindrop ; X / Twitter
 - État : Actif
 

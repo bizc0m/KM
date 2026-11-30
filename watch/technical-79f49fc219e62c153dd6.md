@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Recherche locale dans des documents markdown et notes.
+Avantages · Combinaison de BM25, vector search et reranking LLM.
+Gain · Exporter des résultats pour des agents sans interface.
 
 ## Identité
 

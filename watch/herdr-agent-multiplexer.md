@@ -52,3 +52,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : integrer la nouveaute Raindrop KM Monitor `herdrdev/herdr`.
 - Risques : shell local, agents concurrents, secrets et contexte repo.
+
+## Intérêts
+
+Fonction · Faire tourner les agents de code dans des terminaux persistants.
+Avantages · Serveur en arrière-plan, plusieurs machines SSH dans une fenêtre.
+Gain · Repérer l’agent bloqué grâce à l’état de chaque panneau.

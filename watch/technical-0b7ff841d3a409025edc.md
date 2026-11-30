@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Builds statiques d'FFmpeg pour Windows et Linux.  
-Avantages · Patches intégrés pour l'intégration avec yt-dlp.  
-Gain · Éviter la compilation pour utiliser yt-dlp.
+Fonction · Télécharger des builds statiques de FFmpeg pour yt-dlp.
+Avantages · Windows et Linux, version master et dernière publication, avec correctifs.
+Gain · Non établi par la source
 
 ## Identité
 

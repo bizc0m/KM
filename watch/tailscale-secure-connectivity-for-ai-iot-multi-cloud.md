@@ -35,6 +35,6 @@ Veille Raindrop KM Monitor / connectivite Zero Trust et reseau prive.
 
 ## Intérêts
 
-Fonction · Connectivité sécurisée entre appareils AI, IoT et cloud.  
-Avantages · Réseau privé zero trust sans infrastructure complexe.  
-Gain · Éviter configuration manuelle, sécuriser communications automatiquement.
+Fonction · Relier appareils, serveurs et clouds en réseau privé.
+Avantages · Accès Zero Trust par identité, remplaçant VPN et bastions.
+Gain · Accéder en SSH ou K8s sans exposer de port public.

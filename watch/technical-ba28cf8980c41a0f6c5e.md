@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Exécuter des scripts, conteneurs, commandes SSH en workflow.
+Avantages · Définition de DAGs en YAML, sans base de données externe.
+Gain · Lancer des tâches sans modifier les scripts existants.
 
 ## Identité
 

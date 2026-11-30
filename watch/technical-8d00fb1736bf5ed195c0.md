@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Automate l'extraction et la transformation de données structurées.
+Avantages · Exécution isolée et réutilisable via des plans compilés.
+Gain · Intégrer directement des ressources applicatives dans les requêtes.
 
 ## Identité
 

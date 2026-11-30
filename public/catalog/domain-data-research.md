@@ -1,7 +1,11 @@
 # Recherche documentaire
 
-- [deep_research_from_scratch](../../watch/technical-c6da3fadca4d3b47a86c.md)
-- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md)
+- [deep_research_from_scratch](../../watch/technical-c6da3fadca4d3b47a86c.md) — Fonction · Créer un système de recherche approfondie avec agent.
+Avantages · Intégration de serveurs MCP et outils de recherche externes.
+Gain · Exécuter des recherches parallèles avec coordination d'agents.
+- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md) — Fonction · Recherche automatisée avec LLM pour rapports cités.
+Avantages · Filtrage contextuel Jev plus pertinent.
+Gain · Générer images inline avec Gemini pour visuels.
 - [geo-seo-claude](../../watch/technical-a3b183624a359158d2f2.md) — Fonction · Audit et optimisation SEO pour moteurs AI et moteurs traditionnels.
 Avantages · Analyse de citabilité, balayage de crawlers AI, détection de mentions de marque.
 Gain · Générer rapports PDF, optimiser pour plateformes spécifiques en 60 secondes.
@@ -15,4 +19,6 @@ Gain · Accéder rapidement à des informations sans partage.
 - [Last 30 Days Research Agent Skill](../../watch/mvanhorn-last30days-skill.md) — Fonction · Recherche des documents dans les 30 derniers jours.
 Avantages · Accès à des données récentes et actualisées.
 Gain · Éviter de consulter des sources obsolètes.
-- [AutoResearchClaw](../../watch/autoresearchclaw-autonomous-research.md)
+- [AutoResearchClaw](../../watch/autoresearchclaw-autonomous-research.md) — Fonction · Produire un article de recherche à partir d’une idée.
+Avantages · Agents d’expérience spécialisés : physique, biologie, statistiques.
+Gain · Rédiger un article avec ou sans copilotage humain.

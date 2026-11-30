@@ -1,12 +1,18 @@
 # Mémoire des agents
 
-- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md)
-- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md)
-- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md)
+- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md) — Fonction · Génère un système de connaissances personnalisé via un dialogue.
+Avantages · Structure de dossiers, fichiers et pipelines adaptés à votre domaine.
+Gain · Créer des notes, des templates et des hooks sans configuration manuelle.
+- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md) — Fonction · Donner une mémoire persistante aux agents de code via Obsidian.
+Avantages · Coffre Obsidian prêt, crochets Claude Code, Codex CLI, Gemini CLI.
+Gain · Reprendre une session sans réexpliquer objectifs et décisions.
+- [GPT Researcher](../../watch/technical-d2fc479804301a66d2d8.md) — Fonction · Recherche automatisée avec LLM pour rapports cités.
+Avantages · Filtrage contextuel Jev plus pertinent.
+Gain · Générer images inline avec Gemini pour visuels.
 - [RAGFlow](../../watch/technical-5ff4bf30ae94874f6dd3.md)
-- [agency-agents](../../watch/technical-1e83b6596b947b071d50.md) — Fonction · Profils d’agents Dev, design, marketing.
-Avantages · Consignes et livrables prédéfinis.
-Gain · Adapter au projet, lancer les tâches rapidement.
+- [agency-agents](../../watch/technical-1e83b6596b947b071d50.md) — Fonction · Installer des personas d’agents IA dans ses outils de code.
+Avantages · Catalogue filtrable par division, registre local des installations.
+Gain · Déployer un persona vers chaque outil depuis une app native.
 - [agentmemory](../../watch/technical-ea311829e667eb1acdcc.md) — Fonction · Capture · Recall · Continue · Inspect
 Avantages · Secret scrubbing · Recherche sémantique · Graph fusion · Export
 Gain · Productivité · Réutilisation · Contexte · Collaboration
@@ -43,18 +49,25 @@ Gain · Éviter de répéter des données sans lien.
 - [Référentiel de 50 serveurs MCP essentiels pour les agents IA](../../watch/technical-7b8e03d6451fa9dc855f.md) — Fonction · Conserver le contexte des agents IA via des serveurs MCP.
 Avantages · Compatibilité avec protocoles MCP et interfaces terminal.
 Gain · Éviter la perte de données contextuelles lors des interactions.
-- [AIRI AI Companion](../../watch/airi-ai-companion.md)
+- [Ruflo](../../watch/technical-1b635fdf72be259a562c.md) — Fonction · Coordonner un essaim d’agents autour de Claude Code.
+Avantages · Plus de 100 agents spécialisés, mémoire persistante avec RAG.
+Gain · Ajouter l’orchestration sans changer l’usage de Claude Code.
+- [AIRI AI Companion](../../watch/airi-ai-companion.md) — Fonction · Créer un personnage virtuel IA inspiré de Neuro-sama.
+Avantages · Mémoire, RAG et Live2D développés en sous-projets dédiés.
+Gain · Installer le compagnon via winget, Scoop ou Homebrew.
 - [EchoVessel Persona Memory Engine](../../watch/echovessel-persona-memory-engine.md) — Fonction · Créer des personas numériques avec mémoire et interaction.
 Avantages · Communication via Web et Discord avec messages vocaux.
 Gain · Lancer un daemon pour gérer les canaux et les tâches.
-- [Graft](../../watch/graft-codebase-context-for-coding-agents.md) — Fonction · Carte du code et apprentissages pour agents.
-Avantages · Réduit les appels d'API et les tokens utilisés.
-Gain · Éviter de redécouvrir le code pour chaque tâche.
+- [Graft](../../watch/graft-codebase-context-for-coding-agents.md) — Fonction · Donner aux agents de code une mémoire partagée d’équipe.
+Avantages · Index des fonctions et appelants, plus décisions passées de l’équipe.
+Gain · Reprendre un travail dans Claude Code, Cursor ou Codex sans réexpliquer.
 - [Memory Engineering](../../watch/memory-engineering-agent-past.md) — Fonction · Conserver le contexte des interactions passées.
 Avantages · Permet de maintenir une cohérence dans les dialogues.
 Gain · Éviter de répéter des informations déjà fournies.
 - [Awesome AI Companion](../../watch/awesome-ai-companion.md)
-- [Alook](../../watch/alook-ai-workforce-collaboration.md)
+- [Alook](../../watch/alook-ai-workforce-collaboration.md) — Fonction · Partager des agents de code locaux dans des salons d’équipe.
+Avantages · Identité persistante par agent : pseudonyme, boîte de réception, salons.
+Gain · Interroger un agent local depuis ordinateur ou téléphone.
 - [TencentDB Agent Memory](../../watch/tencentdb-agent-memory.md) — Fonction · Gère la mémoire commune entre agents pour éviter la répétition.
 Avantages · Extraction automatique de connaissances et de compétences.
 Gain · Importer des données et lancer des tâches sans reconfiguration.

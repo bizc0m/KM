@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des vidéos à partir de textes.
+Avantages · Utilise un encodeur textuel MLLM et un 3D VAE.
+Gain · Améliore l'alignement texte-vidéo et la qualité visuelle.
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.video capability.generate.video source.noteplan source.github source.x lifecycle.active
-- Sujets : Audio, vidéo et création > Vidéo
-- Fonctions : Générer des contenus > Générer une vidéo
+- Identifiants : domain.media.video domain.media.3d capability.generate.video capability.generate.3d source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Vidéo ; Audio, vidéo et création > Création 3D
+- Fonctions : Générer des contenus > Générer une vidéo ; Générer des contenus > Générer un objet 3D
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

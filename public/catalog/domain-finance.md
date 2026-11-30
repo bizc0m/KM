@@ -1,21 +1,27 @@
 # Analyse financière
 
-- [ai-hedge-fund](../../watch/technical-93b2cfb4f88278ad5c7f.md)
-- [ccxt](../../watch/technical-b311af1e723666baa9db.md)
-- [freqtrade](../../watch/technical-538bbf2ca517deb942ba.md)
+- [ai-hedge-fund](../../watch/technical-93b2cfb4f88278ad5c7f.md) — Fonction · Simuler des stratégies de trading avec des fonds virtuels.
+Avantages · Historique des sessions et suivi de la valeur nette.
+Gain · Tester des stratégies sans risque financier.
+- [ccxt](../../watch/technical-b311af1e723666baa9db.md) — Fonction · Connecter et trader sur 100+ exchanges cryptos.
+Avantages · API unifiée avec support WebSocket et REST.
+Gain · Exécuter des ordres en temps réel via une seule interface.
+- [freqtrade](../../watch/technical-538bbf2ca517deb942ba.md) — Fonction · Automate trades sur exchanges crypto via Python.
+Avantages · Backtesting et optimisation par machine learning.
+Gain · Lancer des stratégies sans risque financier.
 - [SeekerClaw](../../watch/technical-6a7363072642ee3e6fc9.md) — Contrôle des appareils Android via un agent AI en temps réel
 - [AI-Trader](../../watch/technical-696f5b09666c81fe3adc.md) — Fonction · Intégration instantanée des agents IA.
 Avantages · Signaux et stratégies prédéfinis.
 Gain · Lancer des trades en quelques secondes.
-- [Augur Trading Bot](../../watch/technical-1f02bc8ebd550362cbc2.md) — Fonction · Exécute des stratégies de trading sur des marchés de prévision.
-Avantages · Adapte aux plateformes comme Predict.fun et Polymarket.
-Gain · Lancer des tests sans risque avant de trader réellement.
+- [Augur Trading Bot](../../watch/technical-1f02bc8ebd550362cbc2.md) — Fonction · Cartographier des stratégies de trading pour Augur sur Ethereum.
+Avantages · Moteur partagé avec Predict.fun et Polymarket ; adaptateur non branché.
+Gain · Non établi par la source
 - [prediction-market-backtesting](../../watch/technical-c68d8c6560271f81a81f.md) — Fonction · Backtest de stratégies sur des marchés de prévision.
 Avantages · Simulations avec visualisation de performances.
 Gain · Exécuter des tests sans déployer de code.
-- [Better Fan Trading Bot](../../watch/technical-104ad8ef475db3f7384a.md) — Fonction · Exécute des trades sur des marchés de prédictions sportives et esports.
-Avantages · Intègre un moteur d'exécution partagé avec des contrôles de risque.
-Gain · Lancer des trades en mode simulation avant de déployer en live.
+- [Better Fan Trading Bot](../../watch/technical-104ad8ef475db3f7384a.md) — Fonction · Cartographier des stratégies de trading pour Better Fan.
+Avantages · Moteur partagé avec Predict.fun et Polymarket ; adaptateur non branché.
+Gain · Non établi par la source
 - [CloddsBot](../../watch/technical-d6a24343d25ffd74d14c.md) — Fonction · Terminal de trading AI pour marchés prédictifs, crypto et futures.
 Avantages · Intégration Solana et EVM avec 1000+ marchés.
 Gain · Exécuter des ordres en un clic via 21 plateformes.
@@ -40,9 +46,9 @@ Gain · Lancer des trades en mode simulation avant déploiement réel.
 - [Kelly Weather Trading Bot](../../watch/technical-3de5fe321bc7be772fd3.md) — Fonction · Bot de trading météo sur Polymarket.
 Avantages · Analyse prédictions NWS et simulateur de trades.
 Gain · Lancer des trades avec seuils et balances définis.
-- [Minitrade](../../watch/technical-13c3b19f7eae9306c512.md) — Fonction · Backtest et exécution d'ordres automatisés.
-Avantages · Interface web et notifications mobiles.
-Gain · Lancer des stratégies sans configuration complexe.
+- [Minitrade](../../watch/technical-13c3b19f7eae9306c512.md) — Fonction · Tester et exécuter des stratégies de trading personnelles.
+Avantages · Backtest multi-actifs basé sur Backtesting.py, interface web.
+Gain · Passer automatiquement les ordres d’une stratégie testée.
 - [NautilusTrader](../../watch/technical-f9593f1f67353de2f728.md) — Fonction · Exécution et backtest de stratégies multi-actifs.
 Avantages · Intégration modulaire de n'importe quelle API.
 Gain · Déployer des stratégies en live sans reimplémentation.

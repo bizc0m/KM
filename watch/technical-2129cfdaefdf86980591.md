@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Convertir caractères japonais hankaku et zenkaku en Python.
+Avantages · Conversion rapide en Cython, réglable par type de caractère.
+Gain · Normaliser du texte japonais avant analyse.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.unclassified compatibility.language.python source.noteplan source.github source.x lifecycle.active
 - Sujets : À qualifier
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Génère des images via des modèles de diffusion basés sur des transformateurs.
+Avantages · Performances élevées sur des benchmarks ImageNet avec FID réduit.
+Gain · Éviter la configuration complexe pour des modèles pré-entraînés.
 
 ## Identité
 

@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Editeur hexadécimal avec analyse et débogage.
+Avantages · Détection automatique de formats et encodages.
+Gain · Modifier et visualiser des données sans toucher le fichier source.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.dev.ui source.noteplan source.github source.x lifecycle.active
-- Sujets : Développement logiciel > Conception d’interfaces
+- Identifiants : domain.dev.ui domain.dev.quality source.noteplan source.github source.x lifecycle.active
+- Sujets : Développement logiciel > Conception d’interfaces ; Développement logiciel > Qualité du code
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

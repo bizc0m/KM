@@ -38,6 +38,6 @@ Veille outil privacy / recherche fuites dark web.
 
 ## Intérêts
 
-Fonction · Recherche de fuites de données dans le dark web.  
-Avantages · Alertes en temps réel sur des données compromises.  
-Gain · Éviter les risques de fuites de données personnelles.
+Fonction · Rechercher ses données dans des fuites du dark web.
+Avantages · Plus de 100 milliards d’enregistrements : mots de passe, IP, courriels.
+Gain · Savoir quelles données personnelles ont fuité.

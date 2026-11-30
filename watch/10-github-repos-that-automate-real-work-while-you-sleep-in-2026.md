@@ -39,6 +39,6 @@ Veille Raindrop KM Monitor.
 
 ## Intérêts
 
-Fonction · Surveille des dépôts GitHub pour automatiser des tâches.  
-Avantages · Intègre des outils pour suivre et analyser des projets.  
-Gain · Éviter de vérifier manuellement les mises à jour des repos.
+Fonction · Lister dix dépôts GitHub d’agents et d’automatisation.
+Avantages · Étoiles et usage indiqués pour chaque dépôt cité.
+Gain · Repérer des agents libres à évaluer.

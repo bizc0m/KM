@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Facilite le logging avec des fonctionnalités avancées sans configuration complexe
+Fonction · Journaliser les événements d’une application Python.
+Avantages · Un seul objet logger, utilisable dès l’import.
+Gain · Remplacer les print de débogage par de vrais journaux.
 
 ## Identité
 

@@ -53,6 +53,6 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Orchestre des agents AI en équipe et workflows événementiels.  
-Avantages · Gestion centralisée des agents, contrôle précis des flux.  
-Gain · Déployer des automatisations complexes sans code complexe.
+Fonction · Construire des systèmes multi-agents en Python.
+Avantages · Crews pour l’autonomie par rôles, Flows pour le contrôle événementiel.
+Gain · Combiner agents autonomes et appels LLM précis dans un projet.

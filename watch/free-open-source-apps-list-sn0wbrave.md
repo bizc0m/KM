@@ -29,3 +29,9 @@ Veille outil / annuaire applications gratuites open source.
 ## Sources
 
 - https://x.com/sn0wbrave/status/2070657216835633364](https://x.com/sn0wbrave/status/2070657216835633364
+
+## Intérêts
+
+Fonction · Recenser les meilleures applications gratuites pour ordinateur.
+Avantages · Projet open source, liste mise à jour en continu.
+Gain · Non établi par la source

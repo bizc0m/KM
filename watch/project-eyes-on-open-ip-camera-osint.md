@@ -57,9 +57,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Scanner massif de caméras IP via moteurs de recherche et Insecam.  
-Avantages · Détection automatique de type de flux et géolocalisation précise.  
-Gain · Lancer une reconnaissance sans configuration complexe en quelques secondes.
+Fonction · Non établi par la source
+Avantages · Requêtes sur Yahoo, Bing, Mojeek et DuckDuckGo, plus annuaire Insecam.
+Gain · Non établi par la source
 
 ## Aperçus
 

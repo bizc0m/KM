@@ -36,3 +36,9 @@ Veille Raindrop KM Monitor.
 
 - Objectif : integrer le backlog Raindrop KM Monitor sans copier de contenu brut.
 - Risques : Risque sensible : exposition de donnees, secrets, comptes, traces personnelles, claims non verifies ou automatisations non cadrees.
+
+## Intérêts
+
+Fonction · Centraliser traces, journaux et métriques OpenTelemetry.
+Avantages · Erreurs, journaux et replays reliés à leur trace ; astreinte incluse.
+Gain · Remonter d’une erreur à la trace qui l’a causée.

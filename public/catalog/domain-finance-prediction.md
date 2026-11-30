@@ -1,15 +1,17 @@
 # Marchés prédictifs
 
-- [ccxt](../../watch/technical-b311af1e723666baa9db.md)
-- [Augur Trading Bot](../../watch/technical-1f02bc8ebd550362cbc2.md) — Fonction · Exécute des stratégies de trading sur des marchés de prévision.
-Avantages · Adapte aux plateformes comme Predict.fun et Polymarket.
-Gain · Lancer des tests sans risque avant de trader réellement.
+- [ccxt](../../watch/technical-b311af1e723666baa9db.md) — Fonction · Connecter et trader sur 100+ exchanges cryptos.
+Avantages · API unifiée avec support WebSocket et REST.
+Gain · Exécuter des ordres en temps réel via une seule interface.
+- [Augur Trading Bot](../../watch/technical-1f02bc8ebd550362cbc2.md) — Fonction · Cartographier des stratégies de trading pour Augur sur Ethereum.
+Avantages · Moteur partagé avec Predict.fun et Polymarket ; adaptateur non branché.
+Gain · Non établi par la source
 - [prediction-market-backtesting](../../watch/technical-c68d8c6560271f81a81f.md) — Fonction · Backtest de stratégies sur des marchés de prévision.
 Avantages · Simulations avec visualisation de performances.
 Gain · Exécuter des tests sans déployer de code.
-- [Better Fan Trading Bot](../../watch/technical-104ad8ef475db3f7384a.md) — Fonction · Exécute des trades sur des marchés de prédictions sportives et esports.
-Avantages · Intègre un moteur d'exécution partagé avec des contrôles de risque.
-Gain · Lancer des trades en mode simulation avant de déployer en live.
+- [Better Fan Trading Bot](../../watch/technical-104ad8ef475db3f7384a.md) — Fonction · Cartographier des stratégies de trading pour Better Fan.
+Avantages · Moteur partagé avec Predict.fun et Polymarket ; adaptateur non branché.
+Gain · Non établi par la source
 - [Crypto.com Predictions Trading Bot](../../watch/technical-c7981ee6b566fce67d68.md) — Fonction · Exécute des stratégies de trading sur des marchés de prédictions.
 Avantages · Intégré à Crypto.com, supporte plusieurs plateformes.
 Gain · Lancer des trades en mode simulation avant de déployer.

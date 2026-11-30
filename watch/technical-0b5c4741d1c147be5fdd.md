@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Assistant IA sur appareils personnels, intégré aux chats.  
-Avantages · Modèles et outils interchangeables via plugins.  
-Gain · Configurer et lancer des tâches sans service externe.
+Fonction · Héberger un assistant IA personnel joignable par messageries.
+Avantages · Discord, iMessage, Slack, Telegram, WhatsApp ; données sur son matériel.
+Gain · Changer de modèle sans reconfigurer l’assistant.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Configurer et lancer des tâches sans service externe.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA
+- Identifiants : domain.ai.agents domain.communication.messaging source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA ; Communication et publication > Messagerie
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

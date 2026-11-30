@@ -32,6 +32,6 @@ Veille Raindrop KM Monitor / ressource de marque et assets publics.
 
 ## Intérêts
 
-Fonction · Surveillance de marques et assets publics.  
-Avantages · Intégration d'API pour accès aux données.  
-Gain · Automatiser la veille et l'analyse des marques.
+Fonction · Rechercher logos, couleurs et éléments de marque.
+Avantages · Bibliothèque de millions de logos, accessible par API.
+Gain · Intégrer les données de marque dans une app.

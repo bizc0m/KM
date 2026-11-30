@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Communiquer avec des appareils IoT via des protocoles industriels.
+Avantages · Supporte Modbus, Bacnet, PLC et autres protocoles courants.
+Gain · Connecter et échanger des données sans configuration complexe.
 
 ## Identité
 

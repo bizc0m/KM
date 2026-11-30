@@ -1,27 +1,66 @@
 # Développement logiciel
 
-- [agent-browser](../../watch/technical-401c6af5b51d16a5ed2f.md)
-- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md)
-- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md)
-- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md)
-- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md)
-- [agent-skills](../../watch/technical-dae9f02535f7c22f84f1.md)
-- [ccxt](../../watch/technical-b311af1e723666baa9db.md)
-- [CogKit](../../watch/technical-d19bb531a3fa1cced1d5.md)
-- [fastlane](../../watch/technical-026d3ff8cb1d2ae22fa5.md)
-- [GSAP](../../watch/technical-f017fa6f1c553ef834f0.md)
-- [ImHex](../../watch/technical-520e4da6a7c1579f99e5.md)
-- [impeccable](../../watch/technical-ec673bd7694d3a658bba.md)
-- [MonitorControl](../../watch/technical-0e18a14e639bd2136bf6.md)
+- [agent-browser](../../watch/technical-401c6af5b51d16a5ed2f.md) — Fonction · Automate le navigateur via des commandes CLI pour les agents AI.
+Avantages · Capture la page en texte compact avec des références d'éléments.
+Gain · Interagir directement sur les éléments via leurs références sans interface graphique.
+- [agent-desktop](../../watch/technical-23746973c38c4e68bc89.md) — Fonction · Faire opérer des apps de bureau par un agent IA.
+Avantages · Arbre d’accessibilité en JSON, sans captures d’écran ; CLI et bibliothèque C.
+Gain · Cliquer ou saisir dans une app via une référence d’élément.
+- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md) — Fonction · Extraire des données et automatiser des tâches web.
+Avantages · Gère HTTP, Puppeteer, Playwright et proxy.
+Gain · Lancer des crawlers sans config complexe.
+- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Extraire des données structurées ou contrôler un navigateur.
+Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md) — Fonction · Automatiser des actions sur le navigateur.
+Avantages · Intégration avec NotePlan et GitHub.
+Gain · Exécuter des tâches sans interface graphique.
+- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md) — Fonction · Donner une mémoire persistante aux agents de code via Obsidian.
+Avantages · Coffre Obsidian prêt, crochets Claude Code, Codex CLI, Gemini CLI.
+Gain · Reprendre une session sans réexpliquer objectifs et décisions.
+- [agent-skills](../../watch/technical-dae9f02535f7c22f84f1.md) — Fonction · Automatise workflows de développement avec des compétences prédéfinies.
+Avantages · Commandes slash pour déclencher des étapes de développement.
+Gain · Lancer des tâches sans configuration manuelle.
+- [ccxt](../../watch/technical-b311af1e723666baa9db.md) — Fonction · Connecter et trader sur 100+ exchanges cryptos.
+Avantages · API unifiée avec support WebSocket et REST.
+Gain · Exécuter des ordres en temps réel via une seule interface.
+- [CogKit](../../watch/technical-d19bb531a3fa1cced1d5.md) — Fonction · Outils de finetuning et inférence pour CogView4 et CogVideoX.
+Avantages · Optimisation du training avec caching et mémoire efficace.
+Gain · Déployer modèles via CLI, API ou interface Gradio.
+- [fastlane](../../watch/technical-026d3ff8cb1d2ae22fa5.md) — Fonction · Automatiser compilation et publication d’apps iOS et Android.
+Avantages · Captures d’écran, profils de provisionnement et publication gérés.
+Gain · Publier une app sans étapes manuelles répétitives.
+- [GSAP](../../watch/technical-f017fa6f1c553ef834f0.md) — Fonction · Animer CSS, SVG, canvas, React, Vue, WebGL, etc.
+Avantages · Contrôle précis, performances élevées, compatibilité croisée.
+Gain · Intégrer des animations sans dépendances, sans code complexe.
+- [ImHex](../../watch/technical-520e4da6a7c1579f99e5.md) — Fonction · Editeur hexadécimal avec analyse et débogage.
+Avantages · Détection automatique de formats et encodages.
+Gain · Modifier et visualiser des données sans toucher le fichier source.
+- [impeccable](../../watch/technical-ec673bd7694d3a658bba.md) — Fonction · Analyse et améliore l'interface de vos outils de codage.
+Avantages · Détecte 62 règles de qualité et accessibilité.
+Gain · Appliquer des corrections sans API ou clé.
+- [koreader](../../watch/technical-8001043f001541f36f95.md) — Fonction · Lire des documents sur des lecteurs e-ink et appareils mobiles.
+Avantages · Supporte divers formats avec optimisation pour les écrans noirs.
+Gain · Accéder à des bibliothèques et outils externes sans réinstallation.
+- [LiteParse](../../watch/technical-8ba92212f68080ea31a0.md) — Fonction · Parser des PDF, DOCX, XLSX, PPTX et images.
+Avantages · OCR intégré Tesseract, API standard pour serveurs OCR.
+Gain · Générer des captures d'écran, exporter en JSON/Markdown.
+- [MonitorControl](../../watch/technical-0e18a14e639bd2136bf6.md) — Fonction · Régler luminosité, volume et contraste d’écrans externes sur Mac.
+Avantages · Protocole DDC, affichage natif OSD, touches Apple.
+Gain · Régler un écran externe au clavier, sans ses boutons.
 - [Motion](../../watch/technical-d0d951d500e0a6ae2a0e.md)
 - [mypy](../../watch/technical-9bb481e842fecd6c2088.md)
 - [node-qrcode](../../watch/technical-e4d3b81674545d24dce2.md)
 - [opencode](../../watch/technical-ffccace0ba14fd154d90.md)
-- [Pasteboard Viewer](../../watch/technical-1d1f56d738ca1db480ae.md)
+- [Pasteboard Viewer](../../watch/technical-1d1f56d738ca1db480ae.md) — Fonction · Inspecter le contenu des presse-papiers système sur Mac.
+Avantages · Aperçu en direct du texte, RTF, images et types Quick Look.
+Gain · Vérifier les données qu’une app place dans NSPasteboard.
 - [Playwright Python](../../watch/technical-ec8eeed6bdfe52f370a1.md)
 - [qlib](../../watch/technical-c750f525fc3dfb26b9af.md)
 - [react/react](../../watch/technical-3d9501686f55868429dd.md)
-- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md)
+- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md) — Fonction · Installer les bonnes pratiques Remotion pour agents de code.
+Avantages · Compatible Claude Code, Codex, Cursor, Kimi Code et OpenCode.
+Gain · Ajouter les skills Remotion à un projet en une commande.
 - [TwinDesk](../../watch/technical-f7e87bae1ea9b74959c4.md)
 - [uv](../../watch/technical-30e283a9b3f70e35d81a.md)
 - [zustand](../../watch/technical-75279b216fe826400d21.md)
@@ -36,9 +75,9 @@ Gain · Lancer le streaming ou la téléchargement sans configuration.
 Avantages · Instructions, scripts et ressources prédéfinis.
 Gain · Exécuter des tâches répétitives avec précision.
 - [BAML](../../watch/technical-b79207044bee1b2d7073.md) — Crée des agents fiables avec des types statiques.
-- [Browser-Use](../../watch/browser-use-web-automation.md) — Fonction · Automatise la navigation web avec des agents AI.
-Avantages · Supporte des navigateurs furtifs et des proxies résidentiels.
-Gain · Exécuter des tâches sans installer Chrome.
+- [Browser-Use](../../watch/browser-use-web-automation.md) — Fonction · Faire exécuter des actions web par un agent IA.
+Avantages · Le modèle écrit du Python piloté via Chrome DevTools Protocol.
+Gain · Automatiser une réservation en ligne de bout en bout.
 - [Cal.diy](../../watch/technical-cb5d126cbda2eedef29e.md) — Fonction · Gère les rendez-vous et les calendriers en local.
 Avantages · Aucune dépendance commerciale, licence MIT.
 Gain · Lancer un serveur sans compte ou licence.
@@ -115,7 +154,9 @@ Gain · Automatiser la gestion des captures d'écran.
 - [tygo](../../watch/technical-b19b418d3fe93785fa21.md) — Fonction · Génère des typings TypeScript à partir de fichiers Go.
 Avantages · Conserve commentaires et structure des types.
 Gain · Éviter de réécrire les types en TypeScript.
-- [Bun](../../watch/technical-1f8d61fe04f2cb529ec1.md) — Exécute des scripts JavaScript et TypeScript rapidement.
+- [Bun](../../watch/technical-1f8d61fe04f2cb529ec1.md) — Fonction · Exécuter, tester et empaqueter du JavaScript et TypeScript.
+Avantages · Runtime remplaçant Node.js, écrit en Rust sur JavaScriptCore.
+Gain · Non établi par la source
 - [open-grok-bot](../../watch/technical-dfc871508eb563893ba5.md) — Crée des personas bots avec des modèles spécifiques
 - [posy](../../watch/technical-eb37530b4bcfa1e9bde8.md) — Fonction · Installer Python et gérer les dépendances.
 Avantages · Utilise un résolveur basé sur PubGrub.
@@ -166,9 +207,6 @@ Gain · Éviter de configurer manuellement les dépendances.
 - [CUAWright](../../watch/technical-302726d10970209e8855.md) — Fonction · Automatiser navigateurs et apps desktop via terminal.
 Avantages · Scripts réutilisables et logs persistants.
 Gain · Exécuter tâches complexes sans session navigateur.
-- [LocalSend](../../watch/technical-2654a48caa01902c8b1d.md) — Fonction · Partage de fichiers et messages entre appareils locaux.
-Avantages · Communication sécurisée via HTTPS et API REST.
-Gain · Éviter les serveurs externes pour transférer des données.
 - [PROQCIMA](../../watch/technical-252f85e1a80b7d2702ca.md) — Fonction · Financer la recherche en informatique quantique.
 Avantages · Développement de technologies de pointe en France.
 Gain · Accélérer l'innovation dans le domaine quantique.
@@ -188,15 +226,15 @@ Gain · Éviter les problèmes de précision GPS sans configuration complexe.
 - [react-native-screens](../../watch/technical-86557885f3c8aeb4655f.md) — Fonction · Gère la navigation native dans React Native.
 Avantages · Intégré à react-navigation et Expo.
 Gain · Éviter les crashes sur Android avec override.
-- [react-native-svg](../../watch/technical-0d363f6aa6eaa85ad3ca.md) — Fonction · Affiche SVG sur iOS, Android, web.
-Avantages · Conversion facile SVG vers code.
-Gain · Lancer graphismes sans réécriture.
-- [Répertoire de ressources design](../../watch/technical-0c43c4b9eb7d7f87237a.md) — Fonction · Ressources UI prêtes à l'emploi pour React.
-Avantages · Accélère le développement avec des composants réutilisables.
-Gain · Éviter de recréer des éléments UI complexes.
-- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Écrire, corriger et exécuter du code via un terminal.
-Avantages · Support multi-fournisseurs et mode serveur HTTP.
-Gain · Automatiser des tâches via des pipelines ou des scripts.
+- [react-native-svg](../../watch/technical-0d363f6aa6eaa85ad3ca.md) — Fonction · Afficher des SVG dans React Native.
+Avantages · iOS, Android, macOS, Windows et web ; éléments SVG courants.
+Gain · Convertir un code SVG existant en composant React Native.
+- [Répertoire de ressources design](../../watch/technical-0c43c4b9eb7d7f87237a.md) — Fonction · Recenser plus de 400 ressources de design pour développeurs.
+Avantages · Polices, icônes, photos, bibliothèques d’interface React, Vue, Svelte.
+Gain · Trouver une ressource graphique par catégorie.
+- [shai](../../watch/technical-0879775e9d9de16c47b9.md) — Fonction · Programmer en binôme avec un agent dans le terminal.
+Avantages · Écrit en Rust ; mode sans interface pour scripts.
+Gain · Enchaîner plusieurs appels de l’agent dans un script shell.
 - [Spec Kit](../../watch/technical-f4e0adf84666b0c986e7.md) — Fonction · Structurer des processus, templates et résultats pour agents de codage.
 Avantages · Processus prédéfinis pour développement, réparation de bugs et évaluation d'idées.
 Gain · Lancer des tâches sans configuration, adapter au projet directement.
@@ -215,7 +253,9 @@ Avantages · Mappage à 6 frameworks de sécurité.
 Gain · Exécuter des tâches de sécurité en quelques secondes.
 - [camofox-browser](../../watch/technical-05a714c23543244771cf.md) — Piloter un navigateur headless pour les tâches web des agents.
 - [Free Claude Code](../../watch/technical-2ee41fd0d683c0958502.md) — Utilise des modèles d'IA pour le développement
-- [notfair-nextjs-blog](../../watch/technical-1fca81e0d4c208d8ff35.md) — Afficher des articles NotFair avec Next.js et un API privé
+- [notfair-nextjs-blog](../../watch/technical-1fca81e0d4c208d8ff35.md) — Fonction · Afficher des articles NotFair sur un blog Next.js.
+Avantages · Récupération côté serveur par clé privée, rien poussé vers le site.
+Gain · Non établi par la source
 - [Langchain](../../watch/technical-5ea1d4fd1ccb4341a6ba.md) — Fonction · Gère les agents AI pour tâches spécifiques.
 Avantages · Intégration de modèles et outils préconfigurés.
 Gain · Automatiser les workflows sans codage.
@@ -261,9 +301,9 @@ Gain · Éviter les frais d'API pour collecter des données.
 - [Pake](../../watch/technical-fd14133ed8619a60ddb0.md) — Fonction · Convertir un site web en application desktop en un clic.
 Avantages · Utilise Rust Tauri pour une faible consommation de mémoire.
 Gain · Lancer une application sans configuration complexe.
-- [Ruflo](../../watch/technical-1b635fdf72be259a562c.md) — Fonction · Coordonner 100+ agents via plusieurs topologies.
-Avantages · Gérer des agents spécialisés en développement.
-Gain · Lancer des tâches sans configuration complexe.
+- [Ruflo](../../watch/technical-1b635fdf72be259a562c.md) — Fonction · Coordonner un essaim d’agents autour de Claude Code.
+Avantages · Plus de 100 agents spécialisés, mémoire persistante avec RAG.
+Gain · Ajouter l’orchestration sans changer l’usage de Claude Code.
 - [Spec Kit](../../watch/technical-03c3b9b214032004d035.md) — Fonction · Structurer les spécifications de codage dans un terminal.
 Avantages · Intégration avec NotePlan et X/Twitter.
 Gain · Automatiser la gestion des tâches de développement.
@@ -271,38 +311,42 @@ Gain · Automatiser la gestion des tâches de développement.
 - [Vibe Coding et Spec Kit](../../watch/technical-9379cc03e3266df7017b.md) — Fonction · Structurer la collaboration pour améliorer la précision du code.
 Avantages · Précision accrue grâce à la structuration des tâches.
 Gain · Réduire les erreurs en organisant les interactions entre les agents.
-- [Devin Desktop Agent App](../../watch/devin-desktop-agent-app.md) — Fonction · Interface de bureau pour agents Devin.
-Avantages · Gestion des tâches et interactions IA.
-Gain · Éviter la configuration manuelle des agents.
-- [Espanso Text Expander](../../watch/espanso-text-expander.md) — Fonction · Remplace des mots-clés par du texte ou des actions.
-Avantages · Fonctionne sur Windows, macOS et Linux.
-Gain · Exécuter des scripts ou des commandes en temps réel.
-- [OpenBot AI Coworkers](../../watch/openbot-ai-coworkers.md) — Fonction · Créer et gérer des bots avec des outils et des fichiers.
-Avantages · Gestion des accès et des permissions par bot.
-Gain · Lancer des tâches sans configuration complexe.
-- [BetterDisplay MacOS Display Control](../../watch/betterdisplay-macos-display-control.md) — Fonction · Gère les affichages macOS avec scaling, ajustements de couleur et contrôle DDC.
-Avantages · Support HDR/XDR, 3D LUTs, gestion des écrans virtuels et PIP.
-Gain · Configurer les displays sans débrancher, ajuster la luminosité en logiciel.
-- [AXorcist macOS Accessibility](../../watch/axorcist-macos-accessibility.md) — Fonction · Interroger, cliquer et inspecter l'interface d'applications macOS.
-Avantages · API type-safe, recherche flexible et gestion d'attributs.
-Gain · Exécuter des actions sans code complexe, gagner du temps.
-- [MacOS26 Agent Desktop Harness](../../watch/macos26-agent-desktop-harness.md) — Fonction · Exécute des tâches via des API LLM et Apple Intelligence.
-Avantages · Gère des projets, code, calendrier et apps macOS.
-Gain · Lancer des tâches sans compilation, avec API prédéfinies.
-- [Open Lovable Firecrawl Site Cloning](../../watch/open-lovable-firecrawl-site-cloning.md)
-- [Spec Kit Vibe Coding Specification Workflow](../../watch/spec-kit-vibe-coding-specification-workflow.md) — Fonction · Documente les spécifications avant le code.
-Avantages · Intègre des outils de veille et de validation.
-Gain · Éviter les erreurs de conception en amont.
+- [Devin Desktop Agent App](../../watch/devin-desktop-agent-app.md) — Fonction · Gérer des agents locaux ou distants depuis une application.
+Avantages · Sessions, automatisations, revue de sécurité et wiki réunis.
+Gain · Planifier, relire et livrer avec plusieurs agents.
+- [Espanso Text Expander](../../watch/espanso-text-expander.md) — Fonction · Remplacer un mot-clé tapé par un texte prédéfini.
+Avantages · Multiplateforme, entièrement local, écrit en Rust.
+Gain · Insérer extraits de code et scripts dans toute application.
+- [OpenBot AI Coworkers](../../watch/openbot-ai-coworkers.md) — Fonction · Héberger un espace de travail pour collègues IA.
+Avantages · Modèles au choix, agents existants, approbation avant envoi.
+Gain · Reprendre la main quand un agent attend une validation.
+- [BetterDisplay MacOS Display Control](../../watch/betterdisplay-macos-display-control.md) — Fonction · Régler finement les écrans connectés à un Mac.
+Avantages · Mise à l’échelle HiDPI, LUT 3D, luminosité XDR/HDR, écrans virtuels.
+Gain · Piloter un écran externe par DDC ou HDMI-CEC.
+- [AXorcist macOS Accessibility](../../watch/axorcist-macos-accessibility.md) — Fonction · Piloter l’interface des apps macOS via l’accessibilité en Swift.
+Avantages · Requêtes chaînables et approximatives pour lire, cliquer, inspecter.
+Gain · Automatiser ou tester une app macOS depuis Swift ou CLI.
+- [MacOS26 Agent Desktop Harness](../../watch/macos26-agent-desktop-harness.md) — Fonction · Piloter n’importe quelle app Mac par un agent IA.
+Avantages · Accessibilité, Xcode, AppleScript, JXA ; 23 fournisseurs de LLM.
+Gain · Automatiser une app macOS sans script écrit à la main.
+- [Open Lovable Firecrawl Site Cloning](../../watch/open-lovable-firecrawl-site-cloning.md) — Fonction · Construire une app React en discutant avec une IA.
+Avantages · Exemple ouvert par Firecrawl, LLM au choix.
+Gain · Prototyper une app web sans partir de zéro.
+- [Spec Kit Vibe Coding Specification Workflow](../../watch/spec-kit-vibe-coding-specification-workflow.md) — Fonction · Cadrer un développement IA par spécifications avant le code.
+Avantages · Étapes constitution, spécification, clarification, plan, tâches, implémentation.
+Gain · Utiliser la méthode avec Claude Code, Cursor ou Copilot.
 - [Web Page To Desktop App Converter](../../watch/vous-cherchez-une-facon-simple-et-rapide-de-transformer-n-importe-quel.md) — Fonction · Convertir un site web en application bureau.
 Avantages · Intégration avec l'IA Claude pour l'analyse.
 Gain · Automatiser la création d'applications sans codage.
-- [Aider AI Pair Programming](../../watch/aider-ai-pair-programming.md)
-- [Claude Task Master](../../watch/claude-task-master-ai-task-management.md) — Fonction · Gère les tâches via des API d'IA dans un éditeur.
-Avantages · Intègre des modèles comme Claude, OpenAI, Gemini.
-Gain · Lancer des tâches sans config complexe.
-- [OpenHands](../../watch/openhands-ai-development.md) — Fonction · Gère des agents de développement sur des backends locaux ou distants.
-Avantages · Intègre des outils comme GitHub, Slack et Notion.
-Gain · Lancer des tâches automatiques sans configuration complexe.
+- [Aider AI Pair Programming](../../watch/aider-ai-pair-programming.md) — Fonction · Programmer en binôme avec un LLM dans le terminal.
+Avantages · Carte du code, commits Git automatiques, LLM locaux ou distants.
+Gain · Annuler une modification de l’IA avec les commandes Git habituelles.
+- [Claude Task Master](../../watch/claude-task-master-ai-task-management.md) — Fonction · Gérer les tâches d’un développement assisté par IA.
+Avantages · Commandes CLI et outils MCP, compatible Cursor et autres éditeurs.
+Gain · Suivre les dépendances entre tâches pendant le développement.
+- [OpenHands](../../watch/openhands-ai-development.md) — Fonction · Héberger un centre de contrôle pour agents de code.
+Avantages · Compatible OpenHands, Claude Code, Codex, Gemini et agents ACP.
+Gain · Automatiser rapports Slack et découpage d’issues GitHub en tâches.
 - [PromptSpy](../../watch/promptspy-ai-android-malware.md) — Fonction · Analyse comportementale d'applications Android via IA.
 Avantages · Détection d'appels vers API IA pour evasion.
 Gain · Éviter les malwares adaptatifs via surveillance réseau.
@@ -317,13 +361,15 @@ Gain · Éviter l'envoi de données vers le cloud.
 - [Vibe Shit](../../watch/vibeshit-vibe-coding-directory.md) — Fonction · Identifier des outils IA, agents et projets open source.
 Avantages · Suivre les tendances sans dépendre exclusivement de GitHub.
 Gain · Éviter de rechercher manuellement des ressources inspirantes.
-- [Free Open Source Apps List](../../watch/free-open-source-apps-list-sn0wbrave.md)
+- [Free Open Source Apps List](../../watch/free-open-source-apps-list-sn0wbrave.md) — Fonction · Recenser les meilleures applications gratuites pour ordinateur.
+Avantages · Projet open source, liste mise à jour en continu.
+Gain · Non établi par la source
 - [Lovable Build For The Web 20x Faster](../../watch/lovable-build-for-the-web-20x-faster.md) — Fonction · Génère des applications web via IA.
 Avantages · Intégre déploiement et hébergement.
 Gain · Éviter les étapes de configuration manuelle.
 - [macUSB Bootable USB Creator macOS](../../watch/macusb-bootable-usb-creator-macos.md) — Fonction · Créer un USB bootable pour macOS.
 Avantages · Supporte les versions récentes de macOS.
 Gain · Éviter l'installation via le mode recovery.
-- [Parall Mac App Multi Instance](../../watch/parall-mac-app-multi-instance.md) — Fonction · Surveille l'activité de l'application Parall sur macOS.
-Avantages · Multi-instance supporté pour plusieurs utilisateurs.
-Gain · Éviter les conflits d'accès entre instances.
+- [Parall Mac App Multi Instance](../../watch/parall-mac-app-multi-instance.md) — Fonction · Lancer plusieurs instances d’une même app sur Mac.
+Avantages · Icônes Dock et comptes séparés selon les apps compatibles.
+Gain · Garder sessions travail, personnelle et client ouvertes côte à côte.

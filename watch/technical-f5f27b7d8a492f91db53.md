@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Donner des exemples de mots homographes avec leurs contextes.
+Avantages · Équilibrage des occurrences par prononciation et domaine.
+Gain · Identifier le sens d'un mot homophone dans un texte.
 
 ## Identité
 

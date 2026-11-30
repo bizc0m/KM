@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Client email self-hosted avec agent AI.  
-Avantages · Isolation par boîte mail et stockage R2.  
-Gain · Générer des réponses en temps réel via Workers AI.
+Fonction · Héberger sa messagerie avec un agent IA sur Cloudflare.
+Avantages · Boîte isolée en Durable Object, base SQLite, pièces jointes dans R2.
+Gain · Faire lire la boîte et rédiger des réponses par l’agent.
 
 ## Identité
 
@@ -29,8 +29,8 @@ Gain · Générer des réponses en temps réel via Workers AI.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents domain.infrastructure.database domain.communication.messaging source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA ; Infrastructure > Bases de données ; Communication et publication > Messagerie
+- Identifiants : domain.ai.agents domain.communication domain.infrastructure.database source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA ; Communication et publication ; Infrastructure > Bases de données
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

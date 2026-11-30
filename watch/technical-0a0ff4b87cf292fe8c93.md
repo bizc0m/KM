@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Récupère des données utilisateur TikTok sans connexion. Télécharge l'image de profil.
+Fonction · Récupérer les informations publiques d’un compte TikTok.
+Avantages · Sans connexion ni clé d’API ; abonnés, vidéos, mentions j’aime.
+Gain · Non établi par la source
 
 ## Identité
 

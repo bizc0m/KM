@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Exécute des stratégies de trading sur des marchés de prévision.  
-Avantages · Adapte aux plateformes comme Predict.fun et Polymarket.  
-Gain · Lancer des tests sans risque avant de trader réellement.
+Fonction · Cartographier des stratégies de trading pour Augur sur Ethereum.
+Avantages · Moteur partagé avec Predict.fun et Polymarket ; adaptateur non branché.
+Gain · Non établi par la source
 
 ## Métadonnées
 

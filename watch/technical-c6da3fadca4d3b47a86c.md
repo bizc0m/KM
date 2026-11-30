@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Créer un système de recherche approfondie avec agent.
+Avantages · Intégration de serveurs MCP et outils de recherche externes.
+Gain · Exécuter des recherches parallèles avec coordination d'agents.
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.infrastructure domain.data.research domain.ai.agents.integration capability.research compatibility.protocol.mcp source.noteplan source.github source.x lifecycle.active
-- Sujets : Infrastructure ; Données et connaissances > Recherche documentaire ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents
-- Fonctions : Rechercher des documents
+- Identifiants : domain.infrastructure domain.data.research domain.ai.agents.integration domain.ai.agents.orchestration capability.research capability.automation.orchestrate compatibility.protocol.mcp source.noteplan source.github source.x lifecycle.active
+- Sujets : Infrastructure ; Données et connaissances > Recherche documentaire ; Intelligence artificielle > Agents IA > Connecteurs et outils des agents ; Intelligence artificielle > Agents IA > Orchestration des agents
+- Fonctions : Rechercher des documents ; Automatiser des actions > Coordonner des agents
 - Compatibilités : Protocoles > MCP
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif

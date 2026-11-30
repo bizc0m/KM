@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Afficher des articles NotFair avec Next.js et un API privé
+Fonction · Afficher des articles NotFair sur un blog Next.js.
+Avantages · Récupération côté serveur par clé privée, rien poussé vers le site.
+Gain · Non établi par la source
 
 ## Métadonnées
 
@@ -25,8 +27,8 @@ Afficher des articles NotFair avec Next.js et un API privé
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.media.image domain.dev.web source.noteplan source.github source.x lifecycle.active
-- Sujets : Audio, vidéo et création > Images et graphisme ; Développement logiciel > Développement web
+- Identifiants : domain.media.image domain.dev.web domain.infrastructure source.noteplan source.github source.x lifecycle.active
+- Sujets : Audio, vidéo et création > Images et graphisme ; Développement logiciel > Développement web ; Infrastructure
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

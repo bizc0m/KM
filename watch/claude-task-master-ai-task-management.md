@@ -53,6 +53,6 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 ## Intérêts
 
-Fonction · Gère les tâches via des API d'IA dans un éditeur.  
-Avantages · Intègre des modèles comme Claude, OpenAI, Gemini.  
-Gain · Lancer des tâches sans config complexe.
+Fonction · Gérer les tâches d’un développement assisté par IA.
+Avantages · Commandes CLI et outils MCP, compatible Cursor et autres éditeurs.
+Gain · Suivre les dépendances entre tâches pendant le développement.

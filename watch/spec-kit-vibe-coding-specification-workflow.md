@@ -38,6 +38,6 @@ Veille outil dev / workflow specification avant code.
 
 ## Intérêts
 
-Fonction · Documente les spécifications avant le code.  
-Avantages · Intègre des outils de veille et de validation.  
-Gain · Éviter les erreurs de conception en amont.
+Fonction · Cadrer un développement IA par spécifications avant le code.
+Avantages · Étapes constitution, spécification, clarification, plan, tâches, implémentation.
+Gain · Utiliser la méthode avec Claude Code, Cursor ou Copilot.

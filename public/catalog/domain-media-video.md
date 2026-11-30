@@ -1,47 +1,82 @@
 # Vidéo
 
-- [BindWeave](../../watch/technical-fa71f92dbb3617f853df.md)
-- [CogVideo & CogVideoX](../../watch/technical-7f0fab5ea6c7bf3c66b8.md)
-- [ComfyUI-LTXVideo](../../watch/technical-788ada22f51fe2f2fa47.md)
-- [DOVER](../../watch/technical-b8310aeb0f869a64166e.md)
-- [EchoShot](../../watch/technical-de2f95b61d2c02d5ce4d.md)
-- [editly](../../watch/technical-4363f9e6c05405225725.md)
-- [FireRed-OpenStoryline](../../watch/technical-78dddd0d96a910917d94.md)
-- [Helios](../../watch/technical-9f2d613fa72208f070af.md)
-- [HuMo](../../watch/technical-d758de2fa9fb5f8a8a0a.md)
-- [HunyuanVideo](../../watch/technical-c68e0c3a6fae281f326e.md)
-- [IINA](../../watch/technical-ddaf6a4e47052c78f577.md)
-- [LTX-2](../../watch/technical-fa120014620b12d49e58.md)
+- [BindWeave](../../watch/technical-fa71f92dbb3617f853df.md) — Fonction · Génère des vidéos cohérentes avec un sujet.
+Avantages · Intègre des modalités via alignement et ancrage.
+Gain · Lancer la génération sans recalcul de features.
+- [CogVideo & CogVideoX](../../watch/technical-7f0fab5ea6c7bf3c66b8.md) — Fonction · Générer des vidéos à partir de texte ou d'images.
+Avantages · Supporte la génération de vidéos à résolution variable.
+Gain · Créer des vidéos en quelques secondes avec un GPU.
+- [ComfyUI-LTXVideo](../../watch/technical-788ada22f51fe2f2fa47.md) — Fonction · Génère des vidéos à partir d'images ou de textes avec LTX-2.
+Avantages · Intègre des modèles pré-entraînés et des workflows prêts à l'emploi.
+Gain · Lancer des tâches de génération sans configuration complexe.
+- [DOVER](../../watch/technical-b8310aeb0f869a64166e.md) — Fonction · Évalue la qualité vidéo en séparant aspects esthétique et technique.
+Avantages · Prédit des scores fusionnés via des normes ITU.
+Gain · Comparer rapidement une vidéo à des bases de données existantes.
+- [EchoShot](../../watch/technical-de2f95b61d2c02d5ce4d.md) — Fonction · Génère des vidéos de portraits avec plusieurs scènes.
+Avantages · Contrôle via des prompts personnalisés.
+Gain · Créer des vidéos sans montage manuel.
+- [editly](../../watch/technical-4363f9e6c05405225725.md) — Fonction · Créer des vidéos avec des clips, images, textes et sons.
+Avantages · Édition déclarative avec transitions et effets.
+Gain · Générer des vidéos sans coder, avec des paramètres prédéfinis.
+- [FireRed-OpenStoryline](../../watch/technical-78dddd0d96a910917d94.md) — Fonction · Édite des vidéos via des instructions naturelles.
+Avantages · Génère des scripts et musique en fonction du thème.
+Gain · Appliquer des compétences d'édition sans coder.
+- [Helios](../../watch/technical-9f2d613fa72208f070af.md) — Fonction · Génère des vidéos longues en temps réel sans anti-drift.
+Avantages · 19,5 FPS sur GPU H100 sans optimisations standard.
+Gain · Exécuter des tâches vidéo sans dépendre de techniques classiques.
+- [HuMo](../../watch/technical-d758de2fa9fb5f8a8a0a.md) — Fonction · Générer des vidéos humaines via textes, images et audio.
+Avantages · Synchronisation audio-vidéo et préservation des sujets.
+Gain · Créer des vidéos sans image de référence en utilisant audio et texte.
+- [HunyuanVideo](../../watch/technical-c68e0c3a6fae281f326e.md) — Fonction · Génère des vidéos à partir de textes.
+Avantages · Utilise un encodeur textuel MLLM et un 3D VAE.
+Gain · Améliore l'alignement texte-vidéo et la qualité visuelle.
+- [IINA](../../watch/technical-ddaf6a4e47052c78f577.md) — Fonction · Lire des vidéos et musiques avec des sous-titres et listes de lecture.
+Avantages · Support avancé pour les gestes et la barre tactile.
+Gain · Configurer rapidement l'interface et les contrôles.
+- [LTX-2](../../watch/technical-fa120014620b12d49e58.md) — Fonction · Génère vidéo et audio synchronisés.
+Avantages · Modèle unique avec fidélité haute.
+Gain · Créer des clips sans étape intermédiaire.
 - [LTX-Video](../../watch/technical-ce7290d953bccb2d84d8.md)
 - [LTX-Video (Legacy)](../../watch/technical-8c429240f3eff91a1b36.md)
 - [LTX-Video-Trainer](../../watch/technical-c5c0bf6589cc8ba1d595.md)
 - [Lynx](../../watch/technical-552480b4f83f4b977645.md)
 - [MoCha](../../watch/technical-bfbf509a4b3bf34e42fa.md)
 - [moviepy](../../watch/technical-8850110282c0b220a399.md)
+- [MuseTalk](../../watch/technical-240047400ae5b10cd237.md) — Fonction · Synchroniser les lèvres d’une vidéo sur un audio en temps réel.
+Avantages · Plus de 30 images par seconde sur NVIDIA Tesla V100.
+Gain · Doubler une vidéo dans une autre langue.
 - [OpenShorts.app](../../watch/technical-9d73bfe0d8c7ab5fcbad.md)
 - [Opus 5.5 Video Prompts](../../watch/technical-900a21d15cb137a3898f.md)
 - [Prompt Relay](../../watch/technical-917d0189f02f4a95ace6.md)
 - [remotion](../../watch/technical-c8e0d0b7ca0f7e400713.md)
-- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md)
+- [Remotion Agent Skills](../../watch/technical-0a09b687d088cc7fc778.md) — Fonction · Installer les bonnes pratiques Remotion pour agents de code.
+Avantages · Compatible Claude Code, Codex, Cursor, Kimi Code et OpenCode.
+Gain · Ajouter les skills Remotion à un projet en une commande.
 - [RF-Solver-Edit](../../watch/technical-4c623ce305ac3d1576ec.md)
 - [SteadyDancer](../../watch/technical-8317f5fa97f4954a5d4f.md)
 - [TalkVerse](../../watch/technical-b9a75739439a1096d99d.md)
 - [Time-to-Move](../../watch/technical-e0c736c548ec8d5fa375.md)
 - [VACE](../../watch/vace-video-creation-editing.md)
-- [Wan2.1](../../watch/technical-20e40e65da16af4ff766.md)
+- [Wan2.1](../../watch/technical-20e40e65da16af4ff766.md) — Fonction · Générer des vidéos avec des modèles ouverts Wan2.1.
+Avantages · Suite de modèles vidéo de fondation ; rapport technique publié.
+Gain · Non établi par la source
 - [Wan2.2](../../watch/technical-4f061292f12439d8c314.md)
-- [youtube-dl](../../watch/technical-200f4f9f3b7e9e0f30c9.md)
+- [youtube-dl](../../watch/technical-200f4f9f3b7e9e0f30c9.md) — Fonction · Télécharger des vidéos de YouTube et d’autres plateformes.
+Avantages · Sélection de format, modèle de nom de fichier, configuration persistante.
+Gain · Récupérer une vidéo en ligne de commande.
 - [yt-dlp](../../watch/technical-511a5089717fad8aad51.md)
-- [AiToEarn](../../watch/technical-252e5a55f7318a7eec1e.md) — Fonction · Créer, publier et monétiser du contenu sur 14 plateformes.
-Avantages · Automatisation de la publication et des interactions.
-Gain · Publier directement sans configuration complexe.
+- [AiToEarn](../../watch/technical-252e5a55f7318a7eec1e.md) — Fonction · Créer, publier et monétiser du contenu par agent IA.
+Avantages · Publication sur TikTok, YouTube, Instagram, X, LinkedIn et plateformes chinoises.
+Gain · Non établi par la source
 - [AlphaTablets](../../watch/technical-ca3c69add82754901cf6.md) — Fonction · Représentation 3D des plans via des rectangles avec canaux alpha.
 Avantages · Combinaison des avantages des représentations 2D et 3D.
 Gain · Reconstruction précise de plans 3D à partir de vidéos monoculaires.
-- [J.A.R.V.I.S.](../../watch/technical-175145cf9f61d50d798d.md) — Fonction · Envoie d'e-mails, reconnaissance optique de texte, recherche YouTube, gestion de tâches.
-Avantages · Intégration d'API pour les nouvelles dynamiques.
-Gain · Lancer des tâches sans interface graphique.
-- [lobster](../../watch/technical-0ebd1f1b56ff3fc73866.md) — Rechercher et visionner des films et séries en ligne
+- [J.A.R.V.I.S.](../../watch/technical-175145cf9f61d50d798d.md) — Fonction · Commander un assistant Python à la voix.
+Avantages · Reconnaissance vocale, synthèse pyttsx3, Wikipedia, navigateur, courriel.
+Gain · Non établi par la source
+- [lobster](../../watch/technical-0ebd1f1b56ff3fc73866.md) — Fonction · Rechercher et regarder des films ou séries depuis le terminal.
+Avantages · Linux, Mac, Windows, Android ; téléchargement et reprise de lecture.
+Gain · Non établi par la source
 - [LongCat-Video](../../watch/technical-3794fe05156a712cb6fd.md) — Convertir du texte ou des images en vidéos longues.
 - [MeltKit](../../watch/technical-6a483fbc42057e7dc8d1.md) — Fonction · Exporte vidéos et images pour fonds d'écran animés.
 Avantages · Intégre calendrier NotePlan pour planification.
@@ -98,9 +133,9 @@ Gain · Créer des vidéos sans script, en utilisant la voix de l'utilisateur.
 Avantages · Proxy backend pour intégration flexible avec des API personnalisées.
 Gain · Déployer des agents sans dépendance à un fournisseur spécifique.
 - [Open AI Design Agent](../../watch/technical-34d5505e0a9890ad64f6.md) — Orchestre 200+ modèles AI pour générer des campagnes graphiques
-- [Pixelrelay](../../watch/technical-140649096e6d8069b2f4.md) — Fonction · Route AI image/video via webhook, BYOK, self-hosted.
-Avantages · Webhooks-first, failover automatique, jobs persistants.
-Gain · Lancer des tâches sans polling, gérer les erreurs transparentement.
+- [Pixelrelay](../../watch/technical-140649096e6d8069b2f4.md) — Fonction · Router la génération d’images et vidéos IA sur 35 modèles.
+Avantages · API unique par webhook, clés personnelles, bascule automatique.
+Gain · Changer de fournisseur sans modifier l’application.
 - [Seedance 2.5 API](../../watch/technical-4f09686ddcb30b511532.md) — Génère des vidéos AI à partir de textes et d'images
 - [seedance-2-generator](../../watch/technical-ad3b72610e20f4f2c9a6.md) — Fonction · Génère et édite des vidéos AI avec Seedance 2.0 et Mini.
 Avantages · Interface responsive et gestion des crédits intégrée.
@@ -111,7 +146,9 @@ Gain · Générer des images avec un seul commande.
 - [tiktok-timestamp](../../watch/technical-73a929f1ca2e1edf16a9.md) — Fonction · Extraire l'horodatage d'URL TikTok.
 Avantages · Fonctionne sur vidéos supprimées.
 Gain · Accéder à l'horodatage sans télécharger la vidéo.
-- [TikTok-User-Info-Scraper](../../watch/technical-0a0ff4b87cf292fe8c93.md) — Récupère des données utilisateur TikTok sans connexion.
+- [TikTok-User-Info-Scraper](../../watch/technical-0a0ff4b87cf292fe8c93.md) — Fonction · Récupérer les informations publiques d’un compte TikTok.
+Avantages · Sans connexion ni clé d’API ; abonnés, vidéos, mentions j’aime.
+Gain · Non établi par la source
 - [Veo 3.1 Studio Generator](../../watch/technical-75510e336991262df5d4.md) — Fonction · Générer, éditer et gérer des vidéos AI haute fidélité.
 Avantages · Interface responsive et gestion des crédits intégrée.
 Gain · Lancer des tâches de génération sans configuration complexe.
@@ -141,18 +178,21 @@ Gain · Créer des animations en quelques secondes sans codage.
 - [vidsrc](../../watch/technical-4d7ca480ccb1704faf5b.md) — Fonction · Lire des frames de vidéos en tant que tableaux NumPy.
 Avantages · Utilise l'interface DirectShow IMediaDet.
 Gain · Accéder directement aux frames sans conversion intermédiaire.
+- [AtomicParsley](../../watch/technical-1d0990eb5e5220fd6837.md) — Fonction · Lire et écrire les métadonnées de fichiers MPEG-4.
+Avantages · Métadonnées de style iTunes, en ligne de commande.
+Gain · Étiqueter des fichiers vidéo ou audio par script.
 - [FreeTube](../../watch/technical-91d6b06125ea90507740.md) — Fonction · Jouer des vidéos YouTube sans publicités.
 Avantages · Bloque le suivi de Google via les cookies.
 Gain · Lancer des vidéos directement depuis le navigateur.
 - [immich-app/immich](../../watch/technical-bfefa0db462ca5c030a2.md) — Fonction · Gère photos et vidéos en local ou en cloud.
 Avantages · Sauvegarde automatique et reconnaissance faciale.
 Gain · Accéder aux données sans internet, partager en public.
-- [Répertoire de ressources design](../../watch/technical-0c43c4b9eb7d7f87237a.md) — Fonction · Ressources UI prêtes à l'emploi pour React.
-Avantages · Accélère le développement avec des composants réutilisables.
-Gain · Éviter de recréer des éléments UI complexes.
-- [SysMocap](../../watch/technical-265f4b5b46b161719305.md) — Fonction · Capture de mouvement en temps réel via vidéo.
-Avantages · Support VRM et FBX avec détection automatique.
-Gain · Lancer la capture sans configuration manuelle.
+- [Répertoire de ressources design](../../watch/technical-0c43c4b9eb7d7f87237a.md) — Fonction · Recenser plus de 400 ressources de design pour développeurs.
+Avantages · Polices, icônes, photos, bibliothèques d’interface React, Vue, Svelte.
+Gain · Trouver une ressource graphique par catégorie.
+- [SysMocap](../../watch/technical-265f4b5b46b161719305.md) — Fonction · Animer un avatar 3D par capture de mouvement vidéo.
+Avantages · Windows, macOS et Linux ; import de modèles par glisser-déposer.
+Gain · Animer un VTuber avec une simple webcam.
 - [youtube-dlc](../../watch/technical-350bc4fbd59269522ae3.md) — Fonction · Télécharger des vidéos depuis YouTube et d'autres plateformes.
 Avantages · Gestion des listes de lecture et filtres de contenu.
 Gain · Éviter de télécharger des vidéos inutiles via des filtres.
@@ -170,6 +210,9 @@ Gain · Éviter la fragmentation des outils et créer des scènes cohérentes.
 - [text-to-video-ai](../../watch/technical-cc687e91ee3b0302f92e.md) — Fonction · Génère des vidéos à partir de textes via des modèles AI.
 Avantages · Intègre des outils comme EdgeTTS, Whisper, Veo3 et Pexels.
 Gain · Créer des vidéos sans installation, directement via API.
+- [Liste de startups AI](../../watch/technical-0c47943ed87a19d125dc.md) — Fonction · Recenser des startups IA indépendantes par catégorie.
+Avantages · Marketing, agents, code, audio, vidéo, image ; ajouts par PR.
+Gain · Non établi par la source
 - [Open-Pomelli](../../watch/technical-e9402eee8021703f0e94.md) — Fonction · Analyse de site pour créer un Brand DNA et des créations on-brand.
 Avantages · Génération d'assets en 8 formats avec paramètres prédéfinis.
 Gain · Créer des vidéos animées directement depuis les assets générés.
@@ -198,13 +241,15 @@ Gain · Créer du contenu visuel sans outil externe.
 - [AnyV2V Video Editing Framework](../../watch/anyv2v-video-editing-framework.md) — Fonction · Éditer des vidéos avec une seule image.
 Avantages · Pas de formation ni de finetuning requis.
 Gain · Modifier directement la première image pour lancer l'édition.
-- [Kiwi Edit Video Editing](../../watch/kiwi-edit-video-editing.md)
+- [Kiwi Edit Video Editing](../../watch/kiwi-edit-video-editing.md) — Fonction · Retoucher une vidéo par instruction en langage naturel.
+Avantages · Encodeur MLLM et DiT vidéo, guidage par image de référence.
+Gain · Remplacer, ajouter ou retirer un objet dans une vidéo.
 - [LosslessCut Video Audio Editing](../../watch/losslesscut-video-audio-editing.md) — Fonction · Couper, trimmer, fusionner vidéos/sons sans perte.
 Avantages · Gère formats complexes via FFmpeg.
 Gain · Exporter sans re-encoder, sauvegarder espace.
-- [OBS Shaderfilter](../../watch/obs-shaderfilter.md) — Fonction · Applique des shaders HLSL aux sources OBS.
-Avantages · Paramètres dynamiques avec annotations.
-Gain · Éviter de coder un vertex shader complet.
+- [OBS Shaderfilter](../../watch/obs-shaderfilter.md) — Fonction · Appliquer ses propres shaders aux sources OBS Studio.
+Avantages · Effets simples, comme ombres portées, écrits en code shader.
+Gain · Ajouter un effet visuel à une source sans autre logiciel.
 - [Veejay Live Video Sampler](../../watch/veejay-live-video-sampler.md) — Fonction · Traitement vidéo en temps réel, échantillonnage, enregistrement.
 Avantages · Gestion de multiples instances et automatisation VIMS.
 Gain · Contrôler plusieurs VeeJay comme un système de performance.
@@ -220,11 +265,15 @@ Gain · Créer des contenus vidéo sans outil externe.
 - [Here are 10 AI video editor GitHub repos worth bookmarking:](../../watch/here-are-10-ai-video-editor-github-repos-worth-bookmarking.md) — Fonction · Monter une vidéo avec IA.
 Avantages · Générer des scénarios et storyboard.
 Gain · Éviter la phase de planification manuelle.
-- [OpenMontage Agentic Video Production System](../../watch/calesthio-openmontage.md)
-- [Uncensored Open Source Image And Video AI Tool](../../watch/sansursuz-k-s-tlamas-z-ac-k-kaynakl-bir-yapay-zeka-goruntu-ve-video-ol.md) — Fonction · Analyse et gère des images et vidéos via IA.
-Avantages · Outils de création et de surveillance intégrés.
-Gain · Éviter la recherche manuelle de ressources.
-- [MoneyPrinterTurbo](../../watch/moneyprinterturbo-ai-short-video.md)
+- [OpenMontage Agentic Video Production System](../../watch/calesthio-openmontage.md) — Fonction · Produire des vidéos avec un assistant de code IA.
+Avantages · Recherche, script, génération d’éléments, montage et composition finale.
+Gain · Décrire une vidéo en langage naturel et obtenir le montage.
+- [Uncensored Open Source Image And Video AI Tool](../../watch/sansursuz-k-s-tlamas-z-ac-k-kaynakl-bir-yapay-zeka-goruntu-ve-video-ol.md) — Fonction · Générer images et vidéos avec plus de 200 modèles.
+Avantages · Plateforme ouverte : synchronisation labiale, contrôle cinématique, sans filtrage.
+Gain · Non établi par la source
+- [MoneyPrinterTurbo](../../watch/moneyprinterturbo-ai-short-video.md) — Fonction · Générer une vidéo courte à partir d’un thème ou mot-clé.
+Avantages · Script, recherche d’images, sous-titres et musique générés automatiquement.
+Gain · Obtenir une vidéo HD sans monter les éléments soi-même.
 - [PromptSpy](../../watch/promptspy-ai-android-malware.md) — Fonction · Analyse comportementale d'applications Android via IA.
 Avantages · Détection d'appels vers API IA pour evasion.
 Gain · Éviter les malwares adaptatifs via surveillance réseau.

@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Automate trades sur exchanges crypto via Python.
+Avantages · Backtesting et optimisation par machine learning.
+Gain · Lancer des stratégies sans risque financier.
 
 ## Identité
 

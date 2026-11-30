@@ -55,3 +55,9 @@ Note : metadata volatile, a reverifier avant decision produit ou execution local
 
 - Objectif : integrer GoSearch depuis Raindrop KM Monitor.
 - Risques : doxxing, stalking et collecte de donnees personnelles.
+
+## Intérêts
+
+Fonction · Rechercher un pseudonyme sur plus de 300 sites.
+Avantages · Binaire Go concurrent, inspiré de Sherlock.
+Gain · Repérer les profils publics liés à un pseudonyme.

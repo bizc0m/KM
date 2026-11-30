@@ -1,7 +1,11 @@
 # Notes et organisation
 
-- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md)
-- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md)
+- [arscontexta](../../watch/technical-e0115360a6844a263ba2.md) — Fonction · Génère un système de connaissances personnalisé via un dialogue.
+Avantages · Structure de dossiers, fichiers et pipelines adaptés à votre domaine.
+Gain · Créer des notes, des templates et des hooks sans configuration manuelle.
+- [obsidian-mind](../../watch/technical-187af07c5c79815c0323.md) — Fonction · Donner une mémoire persistante aux agents de code via Obsidian.
+Avantages · Coffre Obsidian prêt, crochets Claude Code, Codex CLI, Gemini CLI.
+Gain · Reprendre une session sans réexpliquer objectifs et décisions.
 - [SideNotes](../../watch/technical-863adbb8c03ef3ea3d6b.md)
 - [Cline](../../watch/technical-533d51d9d3dea76fea8f.md) — Fonction · Exécute des commandes en terminal et modifie du code.
 Avantages · Gère les erreurs de syntaxe et les imports manquants.
@@ -32,9 +36,9 @@ Gain · Éviter de structurer manuellement les notes.
 - [Type For Obsidian Quick Capture](../../watch/type-for-obsidian-quick-capture.md) — Fonction · Capturer des notes dans Obsidian.
 Avantages · Intégration directe avec Obsidian.
 Gain · Éviter de saisir manuellement les notes.
-- [NotePlan MCP Server](../../watch/noteplan-mcp-server.md) — Fonction · Connecte NotePlan à MCP pour notes, tâches et calendrier.
-Avantages · Intégration avec protocole MCP et outils IA.
-Gain · Automatiser transferts et synchronisations entre outils.
+- [NotePlan MCP Server](../../watch/noteplan-mcp-server.md) — Fonction · Connecter NotePlan à Claude, ChatGPT ou Codex via MCP.
+Avantages · Connecteur intégré à NotePlan, mis à jour avec l’app.
+Gain · Gérer notes, tâches et calendrier par conversation.
 - [Obsidian Web Clipper](../../watch/obsidian-web-clipper.md) — Fonction · Capture et organise les captures web vers Obsidian.
 Avantages · Intégre les captures dans le système de notes existant.
 Gain · Éviter de recopier manuellement les informations.

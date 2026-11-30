@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Assigner des tâches aux agents AI sur un espace de travail.  
-Avantages · Gestion des tâches avec des outils et runtimes prédéfinis.  
-Gain · Lancer des tâches sans recontextualiser, avec suivi en temps réel.
+Fonction · Assigner des tickets à des agents de code comme à des collègues.
+Avantages · Suivi de progression, blocages signalés, retour en revue ; auto-hébergeable.
+Gain · Piloter Claude Code et Codex depuis un même tableau.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Lancer des tâches sans recontextualiser, avec suivi en temps réel.
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents source.noteplan source.github source.x lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA
+- Identifiants : domain.ai.agents.coding capability.code.assist source.noteplan source.github source.x lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Agents de développement
+- Fonctions : Assister le développement
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

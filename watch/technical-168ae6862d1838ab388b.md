@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Découper et analyser du japonais en Python.
+Avantages · Surcouche Cython de MeCab, dictionnaire UniDic facile à installer.
+Gain · Tokeniser du japonais sans compiler MeCab soi-même.
 
 ## Identité
 
@@ -29,8 +29,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.unclassified source.noteplan source.github source.x lifecycle.active
+- Identifiants : domain.unclassified compatibility.language.python source.noteplan source.github source.x lifecycle.active
 - Sujets : À qualifier
+- Compatibilités : Langages > Python
 - Provenance : NotePlan Calendar ; GitHub ; X / Twitter
 - État : Actif
 

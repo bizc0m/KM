@@ -1,15 +1,35 @@
 # Audio
 
-- [CosyVoice](../../watch/technical-4dbf8b61c8b24b3bf369.md)
-- [DeskThing](../../watch/technical-a43c7bed70343513b48b.md)
-- [editly](../../watch/technical-4363f9e6c05405225725.md)
-- [FireRed-OpenStoryline](../../watch/technical-78dddd0d96a910917d94.md)
-- [HuMo](../../watch/technical-d758de2fa9fb5f8a8a0a.md)
-- [Kokoro](../../watch/technical-aa11653c4d25a0e989a1.md)
-- [LTX-2](../../watch/technical-fa120014620b12d49e58.md)
+- [CosyVoice](../../watch/technical-4dbf8b61c8b24b3bf369.md) — Fonction · Synthèse vocale textuelle multilingue.
+Avantages · Support 9 langues et 18 dialectes chinois.
+Gain · Générer du speech sans frontend module.
+- [DeskThing](../../watch/technical-a43c7bed70343513b48b.md) — Fonction · Contrôle audio et apps via le Car Thing.
+Avantages · Gestion des boutons et paramètres via interface.
+Gain · Lancer des tâches sans config complexe.
+- [editly](../../watch/technical-4363f9e6c05405225725.md) — Fonction · Créer des vidéos avec des clips, images, textes et sons.
+Avantages · Édition déclarative avec transitions et effets.
+Gain · Générer des vidéos sans coder, avec des paramètres prédéfinis.
+- [eSpeak NG](../../watch/technical-0c0f874561d298dc518f.md) — Fonction · Synthétiser la parole à partir de texte, hors ligne.
+Avantages · Plus de 100 langues, synthèse par formants, empreinte réduite.
+Gain · Lire du texte à voix haute à vitesse élevée.
+- [FireRed-OpenStoryline](../../watch/technical-78dddd0d96a910917d94.md) — Fonction · Édite des vidéos via des instructions naturelles.
+Avantages · Génère des scripts et musique en fonction du thème.
+Gain · Appliquer des compétences d'édition sans coder.
+- [HuMo](../../watch/technical-d758de2fa9fb5f8a8a0a.md) — Fonction · Générer des vidéos humaines via textes, images et audio.
+Avantages · Synchronisation audio-vidéo et préservation des sujets.
+Gain · Créer des vidéos sans image de référence en utilisant audio et texte.
+- [Kokoro](../../watch/technical-aa11653c4d25a0e989a1.md) — Fonction · Convertit du texte en audio via un modèle TTS.
+Avantages · Modèle léger avec 82M de paramètres, qualité comparable.
+Gain · Génère et enregistre des fichiers audio sans dépendances externes.
+- [LTX-2](../../watch/technical-fa120014620b12d49e58.md) — Fonction · Génère vidéo et audio synchronisés.
+Avantages · Modèle unique avec fidélité haute.
+Gain · Créer des clips sans étape intermédiaire.
 - [LTX-Video (Legacy)](../../watch/technical-8c429240f3eff91a1b36.md)
 - [moonlight-qt](../../watch/technical-9f9a1fce536e61f94e79.md)
 - [moviepy](../../watch/technical-8850110282c0b220a399.md)
+- [MuseTalk](../../watch/technical-240047400ae5b10cd237.md) — Fonction · Synchroniser les lèvres d’une vidéo sur un audio en temps réel.
+Avantages · Plus de 30 images par seconde sur NVIDIA Tesla V100.
+Gain · Doubler une vidéo dans une autre langue.
 - [pinyin-to-ipa](../../watch/technical-f57d7abfe4ccf7114148.md)
 - [pyopenjtalk](../../watch/technical-730c4fe9b7d1ccd6c608.md)
 - [StyleTTS2](../../watch/technical-b1d87499edb0ad1e43f4.md)
@@ -35,16 +55,18 @@ Gain · Éviter l'entraînement de modèles vocaux complets.
 - [faster-whisper](../../watch/technical-f5a99e06873448a9f3ba.md) — Fonction · Transcription audio avec CTranslate2.
 Avantages · Plus rapide et moins gourmand en mémoire.
 Gain · Lancer la transcription sans installer FFmpeg.
-- [huashu-md-html](../../watch/technical-02e627709adedd541e23.md) — Convertir des fichiers vers markdown et générer des html ou docx.
-- [J.A.R.V.I.S.](../../watch/technical-175145cf9f61d50d798d.md) — Fonction · Envoie d'e-mails, reconnaissance optique de texte, recherche YouTube, gestion de tâches.
-Avantages · Intégration d'API pour les nouvelles dynamiques.
-Gain · Lancer des tâches sans interface graphique.
+- [huashu-md-html](../../watch/technical-02e627709adedd541e23.md) — Fonction · Convertir tout fichier en Markdown, puis en HTML ou DOCX.
+Avantages · Basé sur markitdown, Pandoc et trafilatura ; quatre thèmes HTML.
+Gain · Produire un DOCX éditorial depuis du Markdown en une commande.
+- [J.A.R.V.I.S.](../../watch/technical-175145cf9f61d50d798d.md) — Fonction · Commander un assistant Python à la voix.
+Avantages · Reconnaissance vocale, synthèse pyttsx3, Wikipedia, navigateur, courriel.
+Gain · Non établi par la source
 - [OmniVoice Studio](../../watch/technical-5ba505eac127e82e4362.md) — Fonction · Cloner, synthétiser, traduire et transcrire des voix.
 Avantages · Fonctionnalités audio-vidéo sans connexion internet.
 Gain · Éviter l'export vers des services externes.
-- [Open-LLM-VTuber](../../watch/technical-00898489ed72fd55e12d.md) — Fonction · Créer un avatar interactif avec IA et Live2D.
-Avantages · Support multiplateforme et mode offline.
-Gain · Lancer des conversations en temps réel sans connexion.
+- [Open-LLM-VTuber](../../watch/technical-00898489ed72fd55e12d.md) — Fonction · Converser à la voix avec un LLM via un avatar.
+Avantages · Interruption vocale, avatar Live2D, exécution locale multiplateforme.
+Gain · Parler à un modèle local sans clavier.
 - [Outils open source pour remplacer des SaaS](../../watch/technical-4df736e310f1a98e2c76.md) — Fonction · Synthétise la voix et génère des vidéos.
 Avantages · Intégre NotePlan et X pour planification.
 Gain · Créer des démos sans abonnement SaaS.
@@ -80,6 +102,9 @@ Gain · Lancer des tâches de rendu sans configuration complexe.
 - [AI Creator Academy](../../watch/technical-21a78e48d74a8e6ab07f.md) — Fonction · Créer des services vendables avec IA générative.
 Avantages · Modules structurés avec pricing et clients.
 Gain · Lancer des projets sans coder, avec modèles prêts.
+- [AtomicParsley](../../watch/technical-1d0990eb5e5220fd6837.md) — Fonction · Lire et écrire les métadonnées de fichiers MPEG-4.
+Avantages · Métadonnées de style iTunes, en ligne de commande.
+Gain · Étiqueter des fichiers vidéo ou audio par script.
 - [mutagen](../../watch/technical-5a9ba13528ab94de7bad.md) — Fonction · Gère les métadonnées audio avec Python.
 Avantages · Supporte divers formats et ID3v2.
 Gain · Modifier tags sans changer le fichier audio.
@@ -89,6 +114,9 @@ Gain · Créer une vidéo complète en quelques étapes sans visage réel.
 - [text-to-video-ai](../../watch/technical-cc687e91ee3b0302f92e.md) — Fonction · Génère des vidéos à partir de textes via des modèles AI.
 Avantages · Intègre des outils comme EdgeTTS, Whisper, Veo3 et Pexels.
 Gain · Créer des vidéos sans installation, directement via API.
+- [Liste de startups AI](../../watch/technical-0c47943ed87a19d125dc.md) — Fonction · Recenser des startups IA indépendantes par catégorie.
+Avantages · Marketing, agents, code, audio, vidéo, image ; ajouts par PR.
+Gain · Non établi par la source
 - [Pipecat](../../watch/technical-70340542d5688b508dea.md) — Fonction · Synthétise des voix à partir de texte.
 Avantages · Intégration avec NotePlan et X/Twitter.
 Gain · Créer des assistants vocaux sans coder.
@@ -102,7 +130,9 @@ Gain · Lancer tâches sans config, réutiliser modèles.
 - [YuE2Mac](../../watch/technical-0db5ad8aef9f75ba7077.md) — Fonction · Créer une chanson complète à partir de paroles et d'un style.
 Avantages · Génère un son 48 kHz stereo sans connexion internet.
 Gain · Exporter en M4A ou modifier le score ABC directement.
-- [AIRI AI Companion](../../watch/airi-ai-companion.md)
+- [AIRI AI Companion](../../watch/airi-ai-companion.md) — Fonction · Créer un personnage virtuel IA inspiré de Neuro-sama.
+Avantages · Mémoire, RAG et Live2D développés en sous-projets dédiés.
+Gain · Installer le compagnon via winget, Scoop ou Homebrew.
 - [EchoVessel Persona Memory Engine](../../watch/echovessel-persona-memory-engine.md) — Fonction · Créer des personas numériques avec mémoire et interaction.
 Avantages · Communication via Web et Discord avec messages vocaux.
 Gain · Lancer un daemon pour gérer les canaux et les tâches.

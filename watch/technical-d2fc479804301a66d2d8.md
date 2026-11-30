@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Recherche automatisée avec LLM pour rapports cités.
+Avantages · Filtrage contextuel Jev plus pertinent.
+Gain · Générer images inline avec Gemini pour visuels.
 
 ## Identité
 
@@ -31,9 +31,9 @@ Gain · Non établi par la source
 ## Ontologie
 
 - Version : 1.1
-- Identifiants : domain.ai.agents.memory domain.data.research capability.research source.x source.github lifecycle.active
-- Sujets : Intelligence artificielle > Agents IA > Mémoire des agents ; Données et connaissances > Recherche documentaire
-- Fonctions : Rechercher des documents
+- Identifiants : domain.ai.agents.memory domain.data.research domain.ai.llm domain.media.image capability.research capability.generate.image source.x source.github lifecycle.active
+- Sujets : Intelligence artificielle > Agents IA > Mémoire des agents ; Données et connaissances > Recherche documentaire ; Intelligence artificielle > Modèles de langage ; Audio, vidéo et création > Images et graphisme
+- Fonctions : Rechercher des documents ; Générer des contenus > Générer une image
 - Provenance : X / Twitter ; GitHub
 - État : Actif
 

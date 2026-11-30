@@ -52,6 +52,6 @@
 
 ## Intérêts
 
-Fonction · Remplace des mots-clés par du texte ou des actions.  
-Avantages · Fonctionne sur Windows, macOS et Linux.  
-Gain · Exécuter des scripts ou des commandes en temps réel.
+Fonction · Remplacer un mot-clé tapé par un texte prédéfini.
+Avantages · Multiplateforme, entièrement local, écrit en Rust.
+Gain · Insérer extraits de code et scripts dans toute application.

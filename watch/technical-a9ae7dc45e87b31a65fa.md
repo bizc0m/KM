@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Thème moderne pour l'administration Django.
+Avantages · Interface responsive avec mode sombre et personnalisation.
+Gain · Configurer rapidement l'admin avec des composants prêts à l'emploi.
 
 ## Identité
 

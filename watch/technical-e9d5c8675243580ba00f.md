@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Gère les couches de canaux avec Redis.
+Avantages · Supporte des configurations shardées et SSL.
+Gain · Éviter la perte de données avec des connexions Sentinel.
 
 ## Identité
 

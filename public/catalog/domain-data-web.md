@@ -1,12 +1,26 @@
 # Collecte web
 
-- [Crawlab](../../watch/technical-6056740628cf01a1e192.md)
-- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md)
-- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md)
-- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md)
-- [scrapy-playwright](../../watch/technical-2e317194feb446319292.md)
-- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md)
-- [trafilatura](../../watch/technical-aa8ca5206f8b696337e9.md)
+- [Crawlab](../../watch/technical-6056740628cf01a1e192.md) — Fonction · Gestion de spiders via interface web.
+Avantages · Support multi-langues et frameworks.
+Gain · Lancer des tâches sans configuration MongoDB.
+- [crawlee](../../watch/technical-58c0429fbd3fbdeb924d.md) — Fonction · Extraire des données et automatiser des tâches web.
+Avantages · Gère HTTP, Puppeteer, Playwright et proxy.
+Gain · Lancer des crawlers sans config complexe.
+- [crawlee-python](../../watch/technical-37abca5ae9be9ed91364.md) — Fonction · Extraire des données structurées ou contrôler un navigateur.
+Avantages · Intégration de Playwright, BeautifulSoup et proxy rotation.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [Crawlee-python](../../watch/technical-84665a8eb6724cf52290.md) — Fonction · Automatiser des actions sur le navigateur.
+Avantages · Intégration avec NotePlan et GitHub.
+Gain · Exécuter des tâches sans interface graphique.
+- [scrapy-playwright](../../watch/technical-2e317194feb446319292.md) — Fonction · Gère les requêtes avec Playwright dans Scrapy.
+Avantages · Traite les pages nécessitant JavaScript.
+Gain · Éviter d'implémenter manuellement le rendu.
+- [spider-rs/spider](../../watch/technical-a6c0816f71eb3b27ed5d.md) — Fonction · Crawler et scraper web en Rust avec rendu JavaScript.
+Avantages · Streaming en temps réel et gestion de proxies intégrée.
+Gain · Lancer des tâches de scraping sans configuration complexe.
+- [trafilatura](../../watch/technical-aa8ca5206f8b696337e9.md) — Fonction · Extraire texte et métadonnées depuis le Web.
+Avantages · Reconnaissance de headers, footers et boilerplate.
+Gain · Exporter en JSON, CSV ou HTML sans manipulation manuelle.
 - [mcp-retrieval](../../watch/technical-91de4f59eb790e03de9e.md)
 - [mcp-webresearch](../../watch/technical-6b0d6844a1825aa4d5da.md)
 - [research-mcp](../../watch/technical-ffc05a5b982c09b92791.md)
@@ -30,7 +44,9 @@ Gain · Lancer la génération sans configuration complexe.
 - [Ominis-OSINT](../../watch/technical-4d65fd0e0a726a41e3d2.md) — Fonction · Recherche web et analyse de mentions.
 Avantages · Résultats complets avec métadonnées et URLs.
 Gain · Éviter de scraper manuellement les pages.
-- [TikTok-User-Info-Scraper](../../watch/technical-0a0ff4b87cf292fe8c93.md) — Récupère des données utilisateur TikTok sans connexion.
+- [TikTok-User-Info-Scraper](../../watch/technical-0a0ff4b87cf292fe8c93.md) — Fonction · Récupérer les informations publiques d’un compte TikTok.
+Avantages · Sans connexion ni clé d’API ; abonnés, vidéos, mentions j’aime.
+Gain · Non établi par la source
 - [Uscrapper Vanta](../../watch/technical-9068e1e4bc2dea6a7322.md) — Fonction · Extraire emails, liens, noms, géolocations, numéros.
 Avantages · Crawl et scrape dans le même domaine.
 Gain · Générer un rapport pour analyser les données.
@@ -40,17 +56,19 @@ Gain · Identifier contacts et localiser serveurs ciblés.
 - [Cabal Stealth Checker](../../watch/technical-736ba7730a16f99e6717.md) — Fonction · Vérifie si un IP est un proxy, VPN, TOR ou serveur.
 Avantages · Détecte anonymat, type de réseau et fournisseur.
 Gain · Analyser rapidement un IP sans interface graphique.
-- [H4X-Tools](../../watch/technical-2005809e9644ca2d23ec.md) — Fonction · Extraire des données depuis GitHub, Twitter, NotePlan.
-Avantages · Gère les avertissements et améliore le scraping Git.
-Gain · Lancer l'extraction sans configuration complexe.
+- [H4X-Tools](../../watch/technical-2005809e9644ca2d23ec.md) — Fonction · Obtenir géolocalisation et informations réseau d’une adresse IP.
+Avantages · Données ASN, géolocalisation, opérateur mobile et détection d’anonymisation.
+Gain · Non établi par la source
 - [camofox-browser](../../watch/technical-05a714c23543244771cf.md) — Piloter un navigateur headless pour les tâches web des agents.
-- [H4X-Tools](../../watch/technical-1805682cce69c18558d8.md) — Fonction · Scrapes Instagram, effectue des recherches web, analyse des numéros de téléphone.
-Avantages · Modes authentifiés et anonymes, export en formats multiples.
-Gain · Lancer des tâches sans connexion, récupérer des données sans interface.
+- [H4X-Tools](../../watch/technical-1805682cce69c18558d8.md) — Fonction · Mener OSINT et reconnaissance depuis le terminal.
+Avantages · Boîte à outils modulaire Python : Instagram, recherche, collecte.
+Gain · Non établi par la source
 - [Open-Pomelli](../../watch/technical-e9402eee8021703f0e94.md) — Fonction · Analyse de site pour créer un Brand DNA et des créations on-brand.
 Avantages · Génération d'assets en 8 formats avec paramètres prédéfinis.
 Gain · Créer des vidéos animées directement depuis les assets générés.
-- [Firecrawl](../../watch/technical-08ba60d0377016e9eb0a.md) — Extraire des données web pour alimenter des applications IA.
+- [Firecrawl](../../watch/technical-08ba60d0377016e9eb0a.md) — Fonction · Convertir des sites web en Markdown pour agents IA.
+Avantages · Binaire local, serveur MCP et API, ou service hébergé.
+Gain · Brancher un agent sur le web sans écrire de scraper.
 - [Osintgram v2.0](../../watch/technical-e95daab6824047f93490.md) — Fonction · Collecte de données publiques d’un compte Instagram via son pseudo.
 Avantages · Analyse des interactions et métadonnées des publications.
 Gain · Éviter de scraper manuellement les informations du compte.

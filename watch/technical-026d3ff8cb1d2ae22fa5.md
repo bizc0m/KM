@@ -8,9 +8,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Automatiser compilation et publication d’apps iOS et Android.
+Avantages · Captures d’écran, profils de provisionnement et publication gérés.
+Gain · Publier une app sans étapes manuelles répétitives.
 
 ## Identité
 

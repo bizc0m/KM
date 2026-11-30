@@ -10,7 +10,9 @@ actif
 
 ## Intérêts
 
-Gérer les attributs étendus de fichiers sans manipuler directement le système de fichiers.
+Fonction · Lire et modifier les attributs étendus de fichiers en Python.
+Avantages · Bibliothèque et commande xattr en ligne de commande.
+Gain · Inspecter les métadonnées étendues d’un fichier.
 
 ## Identité
 

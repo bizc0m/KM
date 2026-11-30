@@ -10,9 +10,9 @@ actif
 
 ## Intérêts
 
-Fonction · Non établi par la source
-Avantages · Non établi par la source
-Gain · Non établi par la source
+Fonction · Régler luminosité, volume et contraste d’écrans externes sur Mac.
+Avantages · Protocole DDC, affichage natif OSD, touches Apple.
+Gain · Régler un écran externe au clavier, sans ses boutons.
 
 ## Identité
 
