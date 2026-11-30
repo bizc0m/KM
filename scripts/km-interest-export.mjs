@@ -19,7 +19,9 @@ const section=(text,name)=>text.match(new RegExp('## '+name+'[ \\t]*\\n+([\\s\\S
 const clean=t=>String(t).replace(/<[^>]+>/g,' ').replace(/!\[[^\]]*\]\([^)]*\)/g,' ').replace(/\[([^\]]*)\]\([^)]*\)/g,'$1').replace(/https?:\/\/\S+/g,' ').replace(/```[\s\S]*?```/g,m=>m.slice(0,400)).replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim();
 export const evidenceFile=p=>path.join(cacheDir,crypto.createHash('sha256').update(p).digest('hex').slice(0,24)+'.txt');
 const paths=JSON.parse(await fs.readFile('public/index.json','utf8')).rows.map(r=>r.path).filter(p=>/^(watch|resources|books)\/[a-zA-Z0-9_./-]+\.md$/.test(p)&&!p.includes('..')).sort();
-const pending=[];for(const p of paths){const t=await fs.readFile(p,'utf8').catch(()=>'');if(t&&interestNeedsReview(section(t,'Intérêts')))pending.push(p);}
+// Fiches already reviewed (answered or without readable evidence) are not exported again.
+const handledFile=path.join(cacheDir,'..','interest-handled.json');const handled=new Set(JSON.parse(await fs.readFile(handledFile,'utf8').catch(()=>'[]')));
+const pending=[];for(const p of paths){if(handled.has(p))continue;const t=await fs.readFile(p,'utf8').catch(()=>'');if(t&&interestNeedsReview(section(t,'Intérêts')))pending.push(p);}
 const batch=[];
 for(const p of pending.slice(offset,offset+limit)){
  const text=await fs.readFile(p,'utf8');const primary=ownedRepositories(text)[0]||'';let evidence='',origin='fiche';
@@ -30,9 +32,10 @@ for(const p of pending.slice(offset,offset+limit)){
  if(!evidence)evidence=clean(['Résumé','Resume court','Capacités documentées','Usages documentés','Limites'].map(n=>section(text,n)).filter(Boolean).join('\n'));
  // Generated boilerplate (« … est une fiche KM de veille … ») is not evidence about the tool.
  if(/est une fiche KM de veille/i.test(evidence))evidence='';
- if(blocked(evidence)||evidence.length<80){batch.push({path:p,title:text.match(/^# (.+)/m)?.[1]||p,origin:'aucune',current:section(text,'Intérêts'),evidence:''});continue;}
+ if(blocked(evidence)||evidence.length<80){batch.push({path:p,title:text.match(/^# (.+)/m)?.[1]||p,origin:'aucune',current:section(text,'Intérêts'),evidence:''});handled.add(p);continue;}
  await fs.writeFile(evidenceFile(p),evidence,{mode:0o600});
  batch.push({path:p,title:text.match(/^# (.+)/m)?.[1]||p,origin,current:section(text,'Intérêts'),evidence:evidence.slice(0,3500)});
 }
+await fs.writeFile(handledFile,JSON.stringify([...handled]),{mode:0o600});
 await fs.writeFile(out,JSON.stringify({offset,limit,pendingTotal:pending.length,items:batch},null,1));
 console.log(JSON.stringify({pendingTotal:pending.length,exported:batch.length,out}));

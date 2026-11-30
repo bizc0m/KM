@@ -28,7 +28,9 @@ export function interestLines(value){
 const GAIN_VERB = /^(?:s['’]|se\s+)?[a-zàâçéèêëîïôûùüÿœ-]{3,}(?:er|ir|re|oir)\b/i;
 // Nouns ending like infinitives; a line starting with them is not an action.
 const NOT_VERBS = new Set("structure mémoire memoire architecture infrastructure dossier fichier clavier panier atelier premier entier cadre registre centre titre lettre nombre ordre livre membre loisir avenir plaisir miroir tiroir espoir montre notre votre autre entre contre interpreteur filtre chiffre poudre".split(" "));
-const startsWithVerb = text => { const first = norm(text).split(" ")[0] === "s" ? norm(text).split(" ")[1] : norm(text).split(" ")[0]; return GAIN_VERB.test(text) && !NOT_VERBS.has(first) && !NOT_VERBS.has(String(text).trim().split(/\s+/)[0].toLowerCase()); };
+// Short infinitives the suffix rule cannot tell apart from nouns like « gère ».
+const SHORT_VERBS = /^(être|lire|dire|voir|avoir|fuir|rire|élire|relire|revoir|prévoir)\b/i;
+const startsWithVerb = text => { if (SHORT_VERBS.test(String(text).trim())) return true; const first = norm(text).split(" ")[0] === "s" ? norm(text).split(" ")[1] : norm(text).split(" ")[0]; return GAIN_VERB.test(text) && !NOT_VERBS.has(first) && !NOT_VERBS.has(String(text).trim().split(/\s+/)[0].toLowerCase()); };
 const VAGUE_GAIN = /\b(productivite|efficacite|collaboration|gain de temps|performance accrue)\b/;
 
 // One line is publishable when it is documented-length, untruncated and link-free.
@@ -73,8 +75,9 @@ export function namedEntities(text){
 
 // A statement is grounded when every product name it cites appears in the resource's own source.
 export function groundedIn(statement,source){
- const hay=norm(source);if(!hay)return false;
- return namedEntities(statement).every(name=>hay.includes(norm(name)));
+ // No cited name: nothing to check (non-Latin sources normalise to an empty string).
+ const names=namedEntities(statement);if(!names.length)return true;
+ const hay=norm(source);return names.every(name=>hay.includes(norm(name)));
 }
 
 // Keeps valid grounded lines; an unsupported or malformed line alone becomes UNKNOWN_LINE.

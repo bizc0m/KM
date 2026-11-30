@@ -28,5 +28,6 @@ for(const {path:p,interest} of answers){
   await fs.writeFile(p,after);}
  report.written++;knownLines(text)===3?report.full++:report.partial++;
 }
+if(!dryRun){const hf=path.join(base,'pipeline/interest-handled.json');const h=new Set(JSON.parse(await fs.readFile(hf,'utf8').catch(()=>'[]')));for(const a of answers)h.add(a.path);await fs.writeFile(hf,JSON.stringify([...h]),{mode:0o600});}
 if(!dryRun&&report.written){execFileSync(process.execPath,['scripts/build-search-v1.12-html.mjs'],{stdio:'ignore'});execFileSync(process.execPath,['scripts/km-verify-placement.mjs'],{stdio:'inherit'});}
 console.log(JSON.stringify({...report,backup:dryRun?null:dest},null,1));
