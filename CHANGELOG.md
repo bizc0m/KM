@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-30 - Fiches : texte ancré et affichage trois lignes
+
+Objectif : corriger les fiches à texte vide ou emprunté (exemple Crawlee) et afficher les trois lignes sans troncature.
+
+Fichiers touchés :
+- `scripts/km-interest-text.mjs` : validateur par ligne (Gain = verbe à l'infinitif, sans liste fermée ; listes « · » refusées) ; ligne non étayée seule remplacée par « Non établi par la source » ; contrôle d'ancrage des noms de produits dans la source propre.
+- `scripts/km-requalify-primary.mjs` : capacités et intérêt vérifiés contre le README/la page du dépôt principal ; faits non étayés déplacés vers « Capacités à vérifier » ; cache par empreinte d'analyse (`grounding-cache.json`).
+- `scripts/km-rewrite-interests.mjs` : conversion des fiches existantes (`--only`, `--limit`, `--dry-run`), sauvegarde avant écriture.
+- `scripts/km-card-presentation.mjs`, `scripts/km-detail-content.mjs`, `scripts/build-search-v1.12-html.mjs` : carte = ligne Fonction seule ; fiche = trois lignes complètes ; « Intérêt à qualifier » masqué ; capacités sous « Sources et détails ».
+
 ## v0.5 - 2026-08-13
 
 Objectif : rendre l'acces GitHub visible directement dans la colonne corpus.

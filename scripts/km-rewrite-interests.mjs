@@ -1,46 +1,67 @@
+// Converts existing fiches to the three-line interest (Fonction · / Avantages · / Gain ·) with the local LLM.
+// Usage: node scripts/km-rewrite-interests.mjs [--only watch/x.md] [--limit N] [--dry-run]
+// Evidence = the fiche's own primary repository README/page when it has one, never child pages.
+// Each line is kept only if valid and grounded; others stay « Non établi par la source ».
+// Capacités not grounded in that page move to « Capacités à vérifier » (shown under Sources et détails).
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
-import {INTEREST_PROMPT,validInterest,interestNeedsReview} from './km-interest-text.mjs';
+import {INTEREST_PROMPT,validInterest,interestNeedsReview,normalizeInterest,knownLines,groundedIn} from './km-interest-text.mjs';
 import {loadPublicPage} from './km-source-crawl.mjs';
 import {blocked} from './km-technical-policy.mjs';
 import {findProductImages} from './km-product-media.mjs';
 import {ownedRepositories} from './km-tool-fiches.mjs';
 const base=path.join(os.homedir(),'Library/Application Support/KM');
-const backups=path.join(base,'backups');
-const dest=path.join(backups,'rewrite-interests-'+Date.now());await fs.mkdir(dest,{recursive:true,mode:0o700});
-const files=JSON.parse(await fs.readFile('public/index.json','utf8')).rows.map(r=>r.path).filter(p=>/^(watch|resources|books)\/[a-zA-Z0-9_./-]+\.md$/.test(p)&&!p.includes('..')); 
-const reviewOnly=process.argv.includes('--review-only');
-let done=0,review=0,selected=0;
-const progress=()=>fs.writeFile(path.join(base,'pipeline/interests-progress.json'),JSON.stringify({version:'three-lines-v1',total:files.length,selected,done,review,at:new Date().toISOString()}),{mode:0o600});
+const arg=name=>{const i=process.argv.indexOf(name);return i>0?process.argv[i+1]:undefined;};
+const only=arg('--only'),limit=Number(arg('--limit')||Infinity),dryRun=process.argv.includes('--dry-run');
+const MODEL=process.env.KM_OLLAMA_MODEL||'qwen3:8b';
+const dest=path.join(base,'backups','rewrite-interests-'+Date.now());if(!dryRun)await fs.mkdir(dest,{recursive:true,mode:0o700});
+const files=JSON.parse(await fs.readFile('public/index.json','utf8')).rows.map(r=>r.path).filter(p=>/^(watch|resources|books)\/[a-zA-Z0-9_./-]+\.md$/.test(p)&&!p.includes('..')&&(!only||p===only));
+const section=(text,name)=>text.match(new RegExp('## '+name+'\\n\\n([\\s\\S]*?)(?=\\n## |$)'))?.[1]?.trim();
+const setSection=(text,name,body)=>{const re=new RegExp('\\n## '+name+'[ \\t]*\\n[\\s\\S]*?(?=\\n## |$)'),next='\n## '+name+'\n\n'+body.trim()+'\n';return re.test(text)?text.replace(re,next):text.trimEnd()+'\n'+next;};
+const dropSection=(text,name)=>text.replace(new RegExp('\\n## '+name+'[ \\t]*\\n[\\s\\S]*?(?=\\n## |$)'),'');
+let done=0,review=0,selected=0,unreachable=0,movedFacts=0;const results=[];
+const progress=()=>dryRun?null:fs.writeFile(path.join(base,'pipeline/interests-progress.json'),JSON.stringify({version:'three-lines-v2',total:files.length,selected,done,review,unreachable,movedFacts,at:new Date().toISOString()}),{mode:0o600});
 await progress();
+async function generate(evidence){
+ for(let attempt=0;attempt<2;attempt++)try{
+  const r=await fetch('http://127.0.0.1:11434/api/generate',{method:'POST',headers:{'content-type':'application/json'},signal:AbortSignal.timeout(120000),body:JSON.stringify({model:MODEL,stream:false,think:false,system:INTEREST_PROMPT,prompt:JSON.stringify({source:evidence,correction:attempt?'Respecte exactement trois lignes Fonction · / Avantages · / Gain ·, 3 à 12 mots par ligne, Gain commence par un verbe à l’infinitif.':''}),options:{temperature:0,num_predict:260,num_ctx:6144}})});
+  if(!r.ok)throw Error('model_http_'+r.status);
+  const candidate=normalizeInterest((await r.json()).response.trim(),evidence);
+  if(candidate&&!blocked(candidate)&&knownLines(candidate)===3)return candidate;
+  if(attempt===1)return candidate&&!blocked(candidate)?candidate:'';
+ }catch(e){if(attempt===1)throw e;}
+ return '';
+}
 for(const name of files){
- const file=name;let current=await fs.readFile(file,'utf8'),source='';
- const existing=current.match(/## Intérêts\n\n([\s\S]*?)(?=\n## |$)/)?.[1]?.trim();if(!interestNeedsReview(existing))continue;
- if(reviewOnly&&!interestNeedsReview(existing))continue;selected++;
- source=current; // Current documented facts, never historical raw notes.
-
- // Only pre-existing filtered summaries and facts; no raw NotePlan text.
- let evidence=source.split('## Sources')[0];
- {const primary=ownedRepositories(current)[0];if(primary)try{const page=await loadPublicPage(primary);if(blocked(page.text)||!page.text.trim())continue;evidence=page.text.slice(0,12000);}catch{continue;}}
- let text='Intérêt à vérifier';
- if(!blocked(evidence))for(let attempt=0;attempt<2;attempt++)try{
-  const r=await fetch('http://127.0.0.1:11434/api/generate',{method:'POST',headers:{'content-type':'application/json'},signal:AbortSignal.timeout(60000),body:JSON.stringify({model:'qwen3:8b',stream:false,think:false,system:INTEREST_PROMPT,prompt:JSON.stringify({source:evidence,correction:attempt?'Respecte exactement trois lignes Fonction · / Avantages · / Gain ·, 3 à 12 mots par ligne.':''}),options:{temperature:0,num_predict:260,num_ctx:4096}})});
-  if(!r.ok)throw Error('model');const candidate=(await r.json()).response.trim();
-  if(validInterest(candidate)&&!blocked(candidate)){text=candidate;break;}
- }catch{}
- if(!validInterest(text)){review++;await progress();continue;}
- await fs.mkdir(path.dirname(path.join(dest,name)),{recursive:true});await fs.writeFile(path.join(dest,name),current,{mode:0o600});
- const before=current;
- current=current.replace(/## Intérêts\n\n[\s\S]*?(?=\n## |$)/,'## Intérêts\n\n'+text+'\n');
- if(!/## Intérêts/.test(current))current+='\n## Intérêts\n\n'+text+'\n';
- if(!/## Aperçus/.test(current)){const url=ownedRepositories(current)[0]||current.match(/https:\/\/[^\s<>]+/)?.[0];if(url){const images=await findProductImages(url);if(images.length)current+='\n## Aperçus\n\n'+images.map(i=>'!['+i.alt.replace(/[\[\]]/g,'')+']('+i.url+')\n\n[Origine]('+i.source+')').join('\n\n')+'\n';}}
- if(await fs.readFile(file,'utf8')!==before){review++;continue;}
- await fs.writeFile(file,current,{mode:0o600});done++;if(text==='Intérêt à vérifier')review++;
- await fs.writeFile(path.join(base,'pipeline/interests-progress.json'),JSON.stringify({total:files.length,selected,done,review,at:new Date().toISOString()}),{mode:0o600});
+ if(selected>=limit)break;
+ let current=await fs.readFile(name,'utf8');
+ const existing=section(current,'Intérêts')||'';if(!interestNeedsReview(existing))continue;
+ selected++;
+ // No raw NotePlan text: fallback evidence is the fiche's filtered summary before its sources.
+ let evidence=current.split('## Sources')[0],primaryLoaded=false;
+ const primary=ownedRepositories(current)[0];
+ if(primary){try{const page=await loadPublicPage(primary);if(blocked(page.text)||!page.text.trim()){review++;continue;}evidence=page.text.slice(0,16000);primaryLoaded=true;}catch{unreachable++;review++;await progress();continue;}}
+ if(blocked(evidence)){review++;continue;}
+ let candidate='';try{candidate=await generate(evidence);}catch(e){console.error(name,e.message);review++;await progress();continue;}
+ const before=current,old=validInterest(existing)?existing:normalizeInterest(existing);
+ if(candidate&&validInterest(candidate)&&knownLines(candidate)>knownLines(old||''))current=setSection(current,'Intérêts',candidate);
+ // Ground existing capacities against the primary page only; unverifiable ones are kept, not deleted.
+ if(primaryLoaded){const facts=(section(current,'Capacités documentées')||'').split('\n').map(l=>l.replace(/^-\s*/,'').trim()).filter(Boolean);
+  if(facts.length){const ok=facts.filter(f=>groundedIn(f,evidence)),bad=facts.filter(f=>!groundedIn(f,evidence));
+   if(bad.length){movedFacts+=bad.length;current=ok.length?setSection(current,'Capacités documentées',ok.map(f=>'- '+f).join('\n')):dropSection(current,'Capacités documentées');const prior=(section(current,'Capacités à vérifier')||'').split('\n').filter(Boolean);current=setSection(current,'Capacités à vérifier',[...new Set([...prior,...bad.map(f=>'- '+f)])].join('\n'));}}}
+ if(!/## Aperçus/.test(current)){const url=primary||current.match(/https:\/\/[^\s<>]+/)?.[0];if(url){const images=await findProductImages(url);if(images.length)current=current.trimEnd()+'\n\n## Aperçus\n\n'+images.map(i=>'!['+i.alt.replace(/[\[\]]/g,'')+']('+i.url+')\n\n[Origine]('+i.source+')').join('\n\n')+'\n';}}
+ const after=section(current,'Intérêts')||'';results.push({file:name,known:knownLines(after),interest:after});
+ if(current===before){review++;await progress();continue;}
+ if(dryRun){done++;console.log('---',name,'\n'+after);continue;}
+ if(await fs.readFile(name,'utf8')!==before){review++;continue;} // concurrent edit: never overwrite
+ await fs.mkdir(path.dirname(path.join(dest,name)),{recursive:true});await fs.writeFile(path.join(dest,name),before,{mode:0o600});
+ await fs.writeFile(name,current,{mode:0o600});done++;if(interestNeedsReview(after))review++;
+ await progress();
  if(done===1||done%10===0)execFileSync(process.execPath,['scripts/build-search-v1.12-html.mjs'],{stdio:'ignore'});
 }
-execFileSync(process.execPath,['scripts/build-search-v1.12-html.mjs'],{stdio:'ignore'});
-execFileSync(process.execPath,['scripts/km-verify-placement.mjs'],{stdio:'inherit'});
-await progress();console.log(JSON.stringify({selected,done,review}));
+if(!dryRun){execFileSync(process.execPath,['scripts/build-search-v1.12-html.mjs'],{stdio:'ignore'});execFileSync(process.execPath,['scripts/km-verify-placement.mjs'],{stdio:'inherit'});}
+await progress();
+const full=results.filter(r=>r.known===3).length,partial=results.filter(r=>r.known>0&&r.known<3).length;
+console.log(JSON.stringify({selected,done,review,unreachable,movedFacts,full,partial,none:results.length-full-partial,backup:dryRun?null:dest}));

@@ -1,4 +1,4 @@
-import {interestLines} from './km-interest-text.mjs';
+import {interestLines,UNKNOWN_LINE} from './km-interest-text.mjs';
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const generic=/^(agent de |outil[s]? (de |pour |d')|bibliotheque de |collection de |gestion de |utilisation de |depot github |archive |configuration de )/i;
 export function cardTitle(item){
@@ -18,3 +18,7 @@ export function cardInterest(item){
  const sentence=text.match(/^.*?[.!?](?:\s|$)/)?.[0]?.trim()||text;
  return sentence.split(/\s+/).length<=22?sentence:'';
 }
+
+// Card shows only the established Fonction line; the fiche shows the three lines.
+export function interestRows(item){const rows=interestLines(item.raw?String(item.raw).match(/## Intérêts\n\n([\s\S]*?)(?=\n## |$)/)?.[1]||'':item.summary);return rows.length===3&&rows.some(r=>r.text!==UNKNOWN_LINE)?rows:[];}
+export function cardFunction(item){const rows=interestRows(item);if(rows.length)return rows[0].text===UNKNOWN_LINE?'':rows[0].label+' · '+rows[0].text;const text=cardInterest(item);return text.includes('\n')?'':text;}
