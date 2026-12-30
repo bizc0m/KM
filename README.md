@@ -138,3 +138,11 @@ KM sert a centraliser les fiches, ressources, themes, process, veille et archive
 - Fichiers touches : `search-v1.10.html`, `scripts/build-search-v1.10-html.mjs`, `README.md`.
 - Risques : aucun risque fonctionnel connu.
 - Rollback possible : revenir a `search-v1.9.html` ou supprimer `search-v1.10.html` et son generateur.
+
+## Guide des interfaces
+
+Les groupes de thèmes servent de raccourcis vers les pages de la bibliothèque.
+
+![Trouver une page](docs/screenshots/accueil/trouver-une-page-0eb547.png)
+
+[Consulter le guide · 2 vues](docs/guide-interfaces.md)
